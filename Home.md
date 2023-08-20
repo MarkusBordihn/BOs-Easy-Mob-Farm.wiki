@@ -2,8 +2,6 @@
 
 The Easy Mob Farm is a versatile solution designed to simplify the process of capturing various animals and mobs in Minecraft while efficiently collecting their valuable loot. This mod offers a range of catching items and mob farms that enhance gameplay by adding an entertaining twist to mob farming.
 
-![Easy Mob Farm](link_to_image)
-
 ## 🔮 Features
 
 Discover the outstanding features of the Easy Mob Farm mod:
