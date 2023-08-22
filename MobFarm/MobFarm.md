@@ -3,7 +3,7 @@
 The Easy Mob Farm mod offers a range of mob farms tailored to different biomes and mob types.
 This ensures that your farming efforts are attuned to the specific needs of each mob.
 
-## Mob Farm Tiers
+## Mob Farm Tiers 🏆
 
 There are different tiers of mob farms available, each tiers provides faster processing and allows to process different kind of mobs.
 
@@ -25,7 +25,7 @@ The Netherite Mob Farm is the fourth tier of mob farms available, it is able to 
 
 It's the hardest to craft and most expensive mob farm, but it's also the fastest one and is able to process all mobs even from other mods.
 
-## Mob Farm Types
+## Mob Farm Types 🏞️
 
 A diverse array of mob farms awaits, each distinguished by its unique set of features and advantages.
 These farms are tailor-made for specific biomes, catering to the nuances of each environment, and some are further specialized for particular mobs.
@@ -87,7 +87,7 @@ The Swamp Farm is able to process hostile mobs from the swamp biome.
 
 ![Example swamp farm][swamp_farm]
 
-### 🪄 Creative Mob Farm
+### Creative Mob Farm 🪄
 
 The creative mob farm knows no bounds and is primarily designed for testing purposes.
 In theory, it can accommodate a wide range of living entities, although it's worth noting that not all of these entities yield loot upon processing.
