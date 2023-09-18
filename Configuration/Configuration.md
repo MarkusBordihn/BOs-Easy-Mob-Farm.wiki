@@ -60,6 +60,7 @@ This will allow you to drop specific items from mobs that would not normally dro
 - `cowDropRawBeef`: A boolean value that determines whether cows should drop raw beef.
 - `chickenDropEggs`: A boolean value that determines whether chickens should drop eggs.
 - `sheepDropRawMutton`: A boolean value that determines whether sheep should drop raw mutton.
+- `witherDropNetherStar`: A boolean value that determines whether the wither should drop a nether star.
 
 ## Loot Tables 📦
 
