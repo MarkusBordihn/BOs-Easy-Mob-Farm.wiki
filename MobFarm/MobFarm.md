@@ -33,10 +33,6 @@ However, amidst this specialization, there also exists a category of universal m
 
 It's important to bear in mind that not every mob yields loot upon processing, rendering it less practical to process every single mob that comes your way.
 
-### Universal Mob Farms
-
-TBD
-
 ### Specific Mob Farms
 
 #### 🐄🌿 Animal Plains Farm
@@ -100,11 +96,11 @@ For every new mob introduction, both a catch item and a dedicated mob farm must 
 It's worth noting that the majority of mobs are designed to seamlessly integrate with the creative farm from the get-go.
 This means you can leverage the creative mob catcher and the creative farm for testing purposes without much hassle.
 
-[animal_plains_farm]: animal_plains_farm.png
-[bee_hive_farm]: bee_hive_farm.png
-[desert_farm]: desert_farm.png
-[jungle_farm]: jungle_farm.png
-[monster_plains_cave_farm]: monster_plains_cave_farm.png
-[nether_fortress_farm]: nether_fortress_farm.png
-[ocean_farm]: ocean_farm.png
-[swamp_farm]: swamp_farm.png
+[animal_plains_farm]: images/animal_plains_farm.png
+[bee_hive_farm]: images/bee_hive_farm.png
+[desert_farm]: images/desert_farm.png
+[jungle_farm]: images/jungle_farm.png
+[monster_plains_cave_farm]: images/monster_plains_cave_farm.png
+[nether_fortress_farm]: images/nether_fortress_farm.png
+[ocean_farm]: images/ocean_farm.png
+[swamp_farm]: images/swamp_farm.png

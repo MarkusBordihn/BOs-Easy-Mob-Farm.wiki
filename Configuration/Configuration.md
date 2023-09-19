@@ -17,6 +17,7 @@ In the general section you can adjust the general behavior of the mod.
 - `logFullStorage`: A boolean value that determines whether a message should be logged in the logfile when a mob farm's storage is full.
 - `lootPreviewRolls`: An integer value that determines how many times the loot preview should be rolled when a mob is killed. A higher value will result in a more accurate loot preview but will also take longer to calculate and requires more server resources.
 - `playDropSound`: A boolean value that determines whether a sound should be played when a mob drops an item.
+- `damageWeaponItem`: A boolean value that determines whether the weapon item should be damaged for player killed drops.
 - `generalAllowedMobs`: A list of strings that specifies which mobs are allowed to be caught by all mob farms and mob catching items.
 - `generalDeniedMobs`: A list of strings that specifies which mobs are not allowed to be caught by all mob farms and mob catching items.
 
