@@ -55,6 +55,10 @@ The insect net is used to capture smaller insects and bees.
 
 The urn is used to catch the standard monsters from a plains cave biome.
 
+#### 🌷 Poppy Bouquet
+
+The poppy bouquet is used to catch an iron golem.
+
 #### 🍶 Witch Bottle
 
 The witch bottle is used to capture magical creatures and witches as well.

@@ -83,10 +83,18 @@ The Swamp Farm is able to process hostile mobs from the swamp biome.
 
 ![Example swamp farm][swamp_farm]
 
-### Creative Mob Farm 🪄
+### Special Mob Farms 🪄
+
+#### Creative Mob Farm 🪄
 
 The creative mob farm knows no bounds and is primarily designed for testing purposes.
 In theory, it can accommodate a wide range of living entities, although it's worth noting that not all of these entities yield loot upon processing.
+
+#### Iron Golem Farm 🪄
+
+The iron golem farm is a special farm that is able to process iron golems.
+The mob farm is automatically filtered unwanted drops like poppies and only processes iron ingots.
+So it's a great way to get a lot of iron ingots with a little effort and without the need to build a huge iron farm.
 
 ## Support for additional mods ℹ️
 
