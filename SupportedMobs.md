@@ -27,7 +27,7 @@ List of currently supported mobs and their corresponding catch item and mob farm
 | minecraft:hoglin           |                                 |                                                             |                |
 | minecraft:horse            | Collar small                    | Animal Plains Farms                                         |                |
 | minecraft:husk             | Urn small                       | Desert Farm                                                 |                |
-| minecraft:iron_golem       |                                 |                                                             |                |
+| minecraft:iron_golem       | Poppy Bouquet                   | Iron Golem Farm                                             |                |
 | minecraft:lama             |                                 |                                                             |                |
 | minecraft:magma_cube       |                                 | Nether Fortress Farm                                        | Big Magma Cube |
 | minecraft:mooshroom        |                                 |                                                             |                |
@@ -102,3 +102,9 @@ List of currently supported mobs and their corresponding catch item and mob farm
 | productivebees:yellow_black_carpenter_bee | Insect net   | Bee Hive Farm |
 
 **Note: If a mob is missing a catch item, mob farm or both it's WIP and could not be used without a netherite items and farm or the creative items.**
+
+## Adding Support for Additional Mobs
+
+You can easily add support for additional mobs through the configuration file.
+The configuration file allows you to add support for additional mobs by specifying the catch item and mob farm for the mob.
+Please keep in mind that even if you add support for a mob it might not work as expected if the mob is not properly implemented or missing the required loot tables.

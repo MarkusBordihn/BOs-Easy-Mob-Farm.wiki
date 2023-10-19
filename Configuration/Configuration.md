@@ -13,15 +13,27 @@ Please make sure to use the same configuration file for the client and server, o
 
 In the general section you can adjust the general behavior of the mod.
 
-- `informOwnerAboutFullStorage`: A boolean value that determines whether the owner of a mob farm should be informed when the farm's storage is full.
+- `informOwnerAboutFullStorage`: A boolean value that determines whether the owner of a mob farm should be informed when the farm's storage is full over a chat message.
 - `logFullStorage`: A boolean value that determines whether a message should be logged in the logfile when a mob farm's storage is full.
 - `lootPreviewRolls`: An integer value that determines how many times the loot preview should be rolled when a mob is killed. A higher value will result in a more accurate loot preview but will also take longer to calculate and requires more server resources.
 - `playDropSound`: A boolean value that determines whether a sound should be played when a mob drops an item.
 - `damageWeaponItem`: A boolean value that determines whether the weapon item should be damaged for player killed drops.
-- `generalAllowedMobs`: A list of strings that specifies which mobs are allowed to be caught by all mob farms and mob catching items.
-- `generalDeniedMobs`: A list of strings that specifies which mobs are not allowed to be caught by all mob farms and mob catching items.
+- `generalAllowedMobs`: A list of strings that specifies which mobs are allowed to be process/caught by all mob farms and mob catching items.
+- `generalDeniedMobs`: A list of strings that specifies which mobs are not allowed to be processed/caught by all mob farms and mob catching items.
 
-### Creative Mob Farm 🪄📄
+### General Mob Farm Settings 📄
+
+In this section you can adjust the behavior of the different mob farms like copper, iron, gold and netherite.
+Each mob farm has the same configuration options like `...FarmProcessTime`, `...FarmDropSound`, `...FarmAllowedMobs` and `...DeniedMobs`.
+
+- `...FarmProcessTime`: An integer value that determines how long it takes for a mob to be processed by the farm.
+- `...FarmDropSound`: A string value that specifies the sound that should be played when a mob drops an item in a farm, e.g. `minecraft:entity.chicken.egg`. use an empty string to disable the sound.
+- `...FarmAllowedMobs`: A list of strings that specifies which mobs are allowed to be processed by the farm.
+- `...FarmDeniedMobs`: A list of strings that specifies which mobs are not allowed to be processed by the farm.
+
+### Special Mob Farms 📄
+
+#### Creative Mob Farm 🪄📄
 
 The creative mob farm is a special mob farm that can be used to catch any mob in the game.
 It is not craftable and can only be obtained in creative mode or by using the `/give` command.
@@ -29,16 +41,15 @@ It is not craftable and can only be obtained in creative mode or by using the `/
 - `creativeMobFarmProcessTime`: An integer value that determines how long it takes for a mob to be caught by a creative mob farm.
 - `creativeMobFarmDropSound`: A string value that specifies the sound that should be played when a mob drops an item.
 
-### Mob Farm Settings 📄
+#### Iron Golem Farm 📄
 
-In this section you can adjust the behavior of the different mob farms like copper, iron, gold and netherite.
-Each mob farm has the same configuration options like `...FarmProcessTime`, `...FarmDropSound`, `...FarmAllowedMobs` and `...DeniedMobs`.
+The iron golem farm is a special mob farm that can be used to process iron golems.
 
-- `...FarmProcessTime`: An integer value that determines how long it takes for a mob to be caught by the farm.
-- `...FarmDropSound`: A string value that specifies the sound that should be played when a mob drops an item in a farm, e.g. `minecraft:entity.chicken.egg`. use an empty string to disable the sound.
-- `...FarmAllowedMobs`: A list of strings that specifies which mobs are allowed to be caught by the farm.
-- `...DeniedMobs`: A list of strings that specifies which mobs are not allowed to be caught by the farm.
-- `...ProcessTime`: An integer value that determines how long in seconds it takes for a mob to be caught by the farm.
+- `ironGolemFarmProcessTime`: An integer value that determines how long it takes for an iron golem to be caught by an iron golem farm.
+- `ironGolemFarmDropSound`: A string value that specifies the sound that should be played when an iron golem drops an item.
+- `ironGolemFarmAllowedMobs`: A list of strings that specifies which mobs are allowed to be processed by the farm. Default value is `["minecraft:iron_golem"]`.
+- `ironGolemFarmDeniedMobs`: A list of strings that specifies which mobs are not allowed to be processed by the farm.
+- `ironGolemFarmFilterPoppy`: A boolean value that determines whether poppies should be filtered from the drops of an iron golem.
 
 ### Mob Catching Items 📄
 
@@ -56,14 +67,29 @@ Each mob catching item has the same configuration options like `...MobCatchingLu
 In this section you can adjust the behavior of specific drops from mobs like egg drops from chicken.
 This will allow you to drop specific items from mobs that would not normally drop them or only drop them in specific situations.
 
-- `beeDropHoneycomb`: A boolean value that determines whether bees should drop honeycombs.
-- `blazeDropBlazeRod`: A boolean value that determines whether blazes should drop blaze rods.
-- `cowDropRawBeef`: A boolean value that determines whether cows should drop raw beef.
-- `chickenDropEggs`: A boolean value that determines whether chickens should drop eggs.
-- `sheepDropRawMutton`: A boolean value that determines whether sheep should drop raw mutton.
-- `witherDropNetherStar`: A boolean value that determines whether the wither should drop a nether star.
+#### Forced Drops 📄
+
+In this section you can adjust the behavior of specific drops from mobs like egg drops from chicken which are not normally dropped by the mob or not dropped in specific situations.
+
+- `forceBeeDropHoneycomb`: A boolean value that determines whether bees should drop honeycombs.
+- `forceBlazeDropBlazeRod`: A boolean value that determines whether blazes should drop blaze rods.
+- `forceChickenDropEggs`: A boolean value that determines whether chickens should drop eggs.
+- `forceEndermanDropEnderPearl`: A boolean value that determines whether enderman should drop ender pearls.
+- `forceSlimeDropSlime`: A boolean value that determines whether slimes should drop slime balls regardless of their size.
+- `forceWitherDropNetherStar`: A boolean value that determines whether the wither should drop a nether star.
+
+#### Disabled Drops 📄
+
+In this section you can adjust the behavior of specific drops from mobs like poppy drops from iron golem.
+
+- `disableChickenDropRawChicken`: A boolean value that determines whether chickens should drop raw chicken.
+- `disableCowDropRawBeef`: A boolean value that determines whether cows should drop raw beef.
+- `disableIronGolemDropPoppies`: A boolean value that determines whether iron golems should drop poppies.
+- `disableSheepDropRawMutton`: A boolean value that determines whether sheep should drop raw mutton.
 
 ## Loot Tables 📦
 
 The mod is using the provided loot tables from the mods to determine which items should be dropped by a mob.
 This means if you adjust the loot tables over data files these changes are automatically considered by this mod as well.
+
+Note: Player killed drops are only enabled if you put a corresponding sword in the mob farm's weapon slot.
