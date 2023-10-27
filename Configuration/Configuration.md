@@ -67,16 +67,25 @@ Each mob catching item has the same configuration options like `...MobCatchingLu
 In this section you can adjust the behavior of specific drops from mobs like egg drops from chicken.
 This will allow you to drop specific items from mobs that would not normally drop them or only drop them in specific situations.
 
-#### Forced Drops 📄
+#### Forced Drop Chances 📄
 
 In this section you can adjust the behavior of specific drops from mobs like egg drops from chicken which are not normally dropped by the mob or not dropped in specific situations.
 
-- `forceBeeDropHoneycomb`: A boolean value that determines whether bees should drop honeycombs.
-- `forceBlazeDropBlazeRod`: A boolean value that determines whether blazes should drop blaze rods.
-- `forceChickenDropEggs`: A boolean value that determines whether chickens should drop eggs.
-- `forceEndermanDropEnderPearl`: A boolean value that determines whether enderman should drop ender pearls.
-- `forceSlimeDropSlime`: A boolean value that determines whether slimes should drop slime balls regardless of their size.
-- `forceWitherDropNetherStar`: A boolean value that determines whether the wither should drop a nether star.
+You can specify a chance for each item to be dropped by a mob.
+This is needed in some specific cases where the item is not normally dropped by the mob or only dropped in specific situations.
+This also allows to get mob drops similar to the Bedrock Edition in some cases.
+
+For example:
+
+- A value of 200 will result in a 0.5% chance (1 of 200) to drop the item.
+- A value of 100 will result in a 1% chance (1 of 100) to drop the item.
+- A value of 50 will result in a 2% chance (1 of 50) to drop the item.
+- A value of 20 will result in a 5% chance (1 of 20) to drop the item.
+- A value of 10 will result in a 10% chance (1 of 10) to drop the item.
+- A value of 5 will result in a 20% chance (1 of 5) to drop the item.
+- A value of 2 will result in a 50% chance (1 of 2) to drop the item.
+- A value of 1 will result in a 100% chance (1 of 1) to drop the item.
+- A value of 0 will disable the forced drop.
 
 #### Disabled Drops 📄
 
