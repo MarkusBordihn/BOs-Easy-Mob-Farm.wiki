@@ -9,7 +9,7 @@ Some mods are supported by default, but others require you to add them manually.
 List of currently supported mobs and their corresponding catch item and mob farm.
 
 | Mob Name                   | Catch Item                      | Mob Farm                                                    | Requires       |
-| -------------------------- | ------------------------------- | ----------------------------------------------------------- | -------------- |
+|----------------------------|---------------------------------|-------------------------------------------------------------|----------------|
 | minecraft:bee              | Insect net                      | Bee Hive Farm                                               |                |
 | minecraft:blaze            | Create: Blaze Burner            | Nether Fortress Farm                                        | Weapon         |
 | minecraft:cave_spider      | Urn small                       | Monster Plains Cave Farm                                    |                |
@@ -60,14 +60,15 @@ List of currently supported mobs and their corresponding catch item and mob farm
 | minecraft:zombie_villager  | Urn small                       | Desert Farm, Monster Plains Cave Farm,Swamp Farm            |                |
 | minecraft:zombified_piglin |                                 | Nether Fortress Farm                                        |
 
-**Note: If a mob is missing a catch item, mob farm or both it's WIP and could not be used without a netherite items and farm or the creative items.**
+**Note: If a mob is missing a catch item, mob farm or both it's WIP and could not be used without a
+netherite items and farm or the creative items.**
 
 ## Supported Mobs (from other Mods)
 
 List of currently supported mobs and their corresponding catch item and mob farm.
 
 | Mob Name                                  | Catch Item   | Mob Farm      |
-| ----------------------------------------- | ------------ | ------------- |
+|-------------------------------------------|--------------|---------------|
 | aquaculture:atlantic_cod                  | Fishing bowl | Ocean Farm    |
 | aquaculture:atlantic_halibut              | Fishing bowl | Ocean Farm    |
 | aquaculture:atlantic_herring              | Fishing bowl | Ocean Farm    |
@@ -101,10 +102,13 @@ List of currently supported mobs and their corresponding catch item and mob farm
 | productivebees:sweat_bee                  | Insect net   | Bee Hive Farm |
 | productivebees:yellow_black_carpenter_bee | Insect net   | Bee Hive Farm |
 
-**Note: If a mob is missing a catch item, mob farm or both it's WIP and could not be used without a netherite items and farm or the creative items.**
+**Note: If a mob is missing a catch item, mob farm or both it's WIP and could not be used without a
+netherite items and farm or the creative items.**
 
 ## Adding Support for Additional Mobs
 
 You can easily add support for additional mobs through the configuration file.
-The configuration file allows you to add support for additional mobs by specifying the catch item and mob farm for the mob.
-Please keep in mind that even if you add support for a mob it might not work as expected if the mob is not properly implemented or missing the required loot tables.
+The configuration file allows you to add support for additional mobs by specifying the catch item
+and mob farm for the mob.
+Please keep in mind that even if you add support for a mob it might not work as expected if the mob
+is not properly implemented or missing the required loot tables.
