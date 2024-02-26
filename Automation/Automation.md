@@ -1,7 +1,8 @@
 # Mob Farm Automation 🤖
 
 The mob farm operates autonomously, handling its own automation.
-It utilizes its back side as the input and the bottom as the output for both inserting and extracting items.
+It utilizes its back side as the input and the bottom as the output for both inserting and
+extracting items.
 
 ![Automation exmaple](images/automation_example.png)
 
@@ -16,9 +17,11 @@ Here you can connect a hopper, pipe or a cable to insert the corresponding items
 
 ### Processing
 
-The mob farm has a built-in item filter to make sure that only the items that are needed for the mob farm are inserted.
+The mob farm has a built-in item filter to make sure that only the items that are needed for the mob
+farm are inserted.
 
-With the above input example, the mob farm will automatically fill the items into the following item slots:
+With the above input example, the mob farm will automatically fill the items into the following item
+slots:
 
 ![Automation input](images/automation_mob_farm.png)
 
@@ -32,8 +35,11 @@ Here you can connect a hopper, pipe or a cable to extract the corresponding item
 ## Collection of Experience
 
 The mob farm needs at least one glass bottle and a sword to collect the experience from the mobs.
-If you insert a glass bottle and a sword into the mob farm, the mob farm will collect the experience from the mobs and fill the glass bottle with the collected experience.
+If you insert a glass bottle and a sword into the mob farm, the mob farm will collect the experience
+from the mobs and fill the glass bottle with the collected experience.
 
-If there is an output connected to the mob farm, the mob farm will insert the collected experience bottle into the output.
+If there is an output connected to the mob farm, the mob farm will insert the collected experience
+bottle into the output.
 
-In the case you want to automated this process, make sure that you insert enough glass bottles into the mob farm or recycle the glass bottles from the output.
+In the case you want to automated this process, make sure that you insert enough glass bottles into
+the mob farm or recycle the glass bottles from the output.
