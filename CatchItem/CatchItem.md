@@ -1,8 +1,11 @@
 # Mob Catching Items
 
-Various types of catching items are at your disposal, each boasting its own set of distinctive features and advantages.
-However, it's important to note that not all catching items are universally applicable to all mobs; certain items are exclusive to specific mob categories.
-Conversely, there are also catching items that have been designed to accommodate all types of mobs, providing a versatile and comprehensive approach to mob capturing.
+Various types of catching items are at your disposal, each boasting its own set of distinctive
+features and advantages.
+However, it's important to note that not all catching items are universally applicable to all mobs;
+certain items are exclusive to specific mob categories.
+Conversely, there are also catching items that have been designed to accommodate all types of mobs,
+providing a versatile and comprehensive approach to mob capturing.
 
 ## Catching Items
 
@@ -13,11 +16,13 @@ They are more expensive to craft and requires more luck to catch a mob.
 
 #### 🪢Golden Lasso - Tier 1
 
-The golden lasso is the first tier of catching items available, it is able to catch all natural mobs.
+The golden lasso is the first tier of catching items available, it is able to catch all natural
+mobs.
 
 #### 🪢Ender Lasso - Tier 2
 
-The ender lasso is the second tier of catching items available, it is able to catch all basic hostile mobs.
+The ender lasso is the second tier of catching items available, it is able to catch all basic
+hostile mobs.
 
 #### 🪢Netherite Lasso - Tier 3
 
@@ -69,9 +74,13 @@ The creative mob catching items could catch all kind of living entities.
 
 ## Mod Support
 
-The mod seamlessly incorporates support for mob catching items from various other mods and items, thereby expanding the avenues for capturing and incorporating them within the Easy Mob Farm. However, it's important to acknowledge that this support does have its limitations; there might be instances where certain mobs don't render correctly within the farm when utilizing such items.
+The mod seamlessly incorporates support for mob catching items from various other mods and items,
+thereby expanding the avenues for capturing and incorporating them within the Easy Mob Farm.
+However, it's important to acknowledge that this support does have its limitations; there might be
+instances where certain mobs don't render correctly within the farm when utilizing such items.
 
-Additionally, it's important to mention that the display of potential loot drops for catching items from other mods might not be feasible due to technical constraints.
+Additionally, it's important to mention that the display of potential loot drops for catching items
+from other mods might not be feasible due to technical constraints.
 
 The following mods are currently supported:
 
@@ -85,8 +94,11 @@ The following mods are currently supported:
 
 ## Support for additional mods ℹ️
 
-Expanding the roster of mobs for the appropriate catch item and mob farm is a straightforward process through the configuration file.
+Expanding the roster of mobs for the appropriate catch item and mob farm is a straightforward
+process through the configuration file.
 For every new mob introduction, both a catch item and a dedicated mob farm must be defined.
 
-It's worth noting that the majority of mobs are designed to seamlessly integrate with the creative farm from the get-go.
-This means you can leverage the creative mob catcher and the creative farm for testing purposes without much hassle.
+It's worth noting that the majority of mobs are designed to seamlessly integrate with the creative
+farm from the get-go.
+This means you can leverage the creative mob catcher and the creative farm for testing purposes
+without much hassle.
