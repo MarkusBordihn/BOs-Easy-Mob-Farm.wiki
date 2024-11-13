@@ -1,0 +1,110 @@
+# 🕸️ Mob Capture
+
+Mob Capture Items allow players to capture various mobs based on specific conditions such as health,
+size, and item durability. Each Mob Capture Item is tailored for different mob types and gameplay
+strategies, making them essential tools in mob farming and management.
+
+## 📦 List of Mob Capture
+
+1. **Enduring Capture Net**
+2. **Ironbound Containment Cage**
+3. **Mystic Binding Crystal**
+4. **Creative Mob Catcher**
+
+### 🥅 Enduring Capture Net
+
+![Enduring Capture Net](images/enduring_capture_net.png)
+
+The **Enduring Capture Net** is a durable and versatile tool for capturing smaller mobs. Designed
+with moderate durability and size limits, it’s ideal for capturing average-sized mobs in the early
+to mid-game.
+
+- **Item ID**: `enduring_capture_net`
+- **Max Durability**: 64
+- **Capture Requirements**:
+    - **Required Health**: Mob must be at 50% health or below.
+    - **Max Entity Height**: 1.4 blocks
+    - **Max Entity Width**: 0.9 blocks
+
+> **Tip**: Use the Enduring Capture Net for capturing smaller passive or hostile mobs within these
+> size constraints.
+
+### 🛠️ Ironbound Containment Cage
+
+![Ironbound Containment Cage](images/ironbound_containment_cage.png)
+
+The **Ironbound Containment Cage** offers a strong containment option for larger mobs with a tougher
+capture requirement. With a moderate durability level, it’s an effective choice for tougher or
+larger mobs but requires the target to be at low health.
+
+- **Item ID**: `ironbound_containment_cage`
+- **Max Durability**: 32
+- **Capture Requirements**:
+    - **Required Health**: Mob must be at 25% health or below.
+    - **Max Entity Height**: 2.0 blocks
+    - **Max Entity Width**: 1.5 blocks
+
+> **Tip**: Use this cage for capturing larger mobs with a significant health reduction requirement.
+> Great for mid- to high-level mob capturing needs.
+
+### 🔮 Mystic Binding Crystal
+
+![Mystic Binding Crystal](images/mystic_binding_crystal.png)
+
+The **Mystic Binding Crystal** is a powerful and mystical capture item designed for very large or
+special mobs. It’s ideal for end-game players looking to capture challenging or unique mobs due to
+its large size allowance and low health requirement.
+
+- **Item ID**: `mystic_binding_crystal`
+- **Max Durability**: 32
+- **Capture Requirements**:
+    - **Required Health**: Mob must be at 25% health or below.
+    - **Max Entity Height**: 4.0 blocks
+    - **Max Entity Width**: 3.0 blocks
+
+> **Tip**: The Mystic Binding Crystal is perfect for capturing massive mobs or special boss-like
+> entities. Due to its size limits, it can handle mobs that other capture items cannot.
+
+### ✨ Creative Mob Catcher
+
+![Creative Mob Catcher](images/creative_mob_catcher.png)
+
+The **Creative Mob Catcher** is an unlimited-use capture item intended for creative mode or
+administrative purposes. It bypasses all capture requirements, allowing players to instantly capture
+any mob without restrictions.
+
+- **Item ID**: `creative_mob_catcher`
+- **Max Durability**: Unlimited
+- **Capture Requirements**:
+    - **Required Health**: No health requirement.
+    - **Max Entity Height**: No height limit.
+    - **Max Entity Width**: No width limit.
+    - **Durability Cost**: None
+
+> **Note**: This item is available only in creative mode or through administrative commands and is
+> perfect for map creators or administrators needing to manage mobs freely.
+
+## 🛠️ Usage Instructions
+
+1. **Equip the Mob Capture Item** of your choice.
+2. **Right-click** on a mob to attempt capture.
+    - The mob’s health and size must meet the item’s requirements.
+3. **Check Durability**: If the item has durability, each capture attempt will consume durability
+   based on the item’s specifications.
+
+## ⚙️ Technical Properties
+
+| Item                       | Max Durability | Required Health (%) | Max Entity Height | Max Entity Width |
+|----------------------------|----------------|---------------------|-------------------|------------------|
+| Enduring Capture Net       | 64             | 50%                 | 1.4 blocks        | 0.9 blocks       |
+| Ironbound Containment Cage | 32             | 25%                 | 2.0 blocks        | 1.5 blocks       |
+| Mystic Binding Crystal     | 32             | 25%                 | 4.0 blocks        | 3.0 blocks       |
+| Creative Mob Catcher       | Unlimited      | None                | No limit          | No limit         |
+
+## ⚡ Tips for Using Mob Capture Items
+
+- **Use the Enduring Capture Net** for smaller, weaker mobs early in the game.
+- **Upgrade to the Ironbound Containment Cage** when you need to capture tougher, larger mobs.
+- **Unlock the full potential of the Mystic Binding Crystal** to capture end-game or rare mobs.
+- **Leverage the Creative Mob Catcher** in map-making or admin scenarios where full control over
+  mobs is required.
