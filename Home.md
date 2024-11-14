@@ -54,8 +54,8 @@ boss-like entities.
 *Visit the [Mob Capture Items Page](MobCatcher.md) to explore each item’s properties and
 usage.*
 
-This Wiki serves as your go-to resource for mastering the Easy Mob Farm Mod. 
-Each section is packed with valuable details, configuration tips, and practical insights to help 
+This Wiki serves as your go-to resource for mastering the Easy Mob Farm Mod.
+Each section is packed with valuable details, configuration tips, and practical insights to help
 you make the most out of your mob farming adventures in Minecraft!
 
 [logo]: images/logo_header.png
