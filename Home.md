@@ -1,46 +1,61 @@
-# Easy Mob Farm
+# 📖 Easy Mob Farm Mod Wiki
 
 ![Easy Mob Farm Logo][logo]
 
-The Easy Mob Farm is a versatile solution designed to simplify the process of capturing various
-animals and mobs in Minecraft while efficiently collecting their valuable loot. This mod offers a
-range of catching items and mob farms that enhance gameplay by adding an entertaining twist to mob
-farming.
+Welcome to the **Easy Mob Farm Mod Wiki**! Here, you’ll find comprehensive information on all
+aspects of the mod, from setting up your Mob Farm to using Mob Capture Items. Dive into each section
+to learn about unique features, configurations, and how to maximize your mob farming experience in
+Minecraft.
 
-## 🔮 Features
+## 📋 [Mob Capture Card](MobCaptureCard.md)
 
-Discover the outstanding features of the Easy Mob Farm mod:
+Mob Capture Cards are unique items that allow players to **capture** and **store mobs** in a card
+format. These cards can be used in Mob Farms or other mob-related systems for a variety of purposes.
 
-- **Server Friendly Performance:** The mod is optimized to ensure optimal performance on both the
-  client and server sides, making it an excellent choice for multiplayer environments.
+- **Overview**: Learn how Mob Capture Cards function and how to obtain them through drops and
+  fishing.
+- **Card Properties**: Discover the unique properties of each card, including mob type, rarity, and
+  special variants.
+- **Usage**: Instructions for using Mob Capture Cards within Mob Farms.
+- **Configuration**: Customize drop rates and card rarities with configuration files.
+- **Custom Cards**: Create custom cards with unique designs to suit your playstyle or mod pack.
 
-- **Loot Drops on Player Kill:** The mod supports loot drops triggered by player kills using
-  specific weapons, such as swords. This adds an extra layer of strategy to your mob hunting
-  endeavors.
+*For more details, visit the [Mob Capture Card Page](MobCaptureCard.md).*
 
-- **Visible Loot Preview:** Get a glimpse of the possible loot drops from each captured mob,
-  allowing you to plan your farming operations more effectively.
+## 🏭 [Mob Farm](MobFarm.md)
 
-- **Diverse Mob Farms:** Enjoy the convenience of unique mob farms tailored to different biomes and
-  mob types. This ensures that your farming efforts are attuned to the specific needs of each mob.
+The Mob Farm is a versatile and powerful tool for automating loot collection from animals and mobs
+in Minecraft. This section covers everything you need to know about setting up and upgrading your
+Mob Farm for efficient use.
 
-- **Customizable Drop Settings:** Tailor your farming experience by enabling or disabling specific
-  drops from mobs. For example, you can choose whether or not to collect egg drops from chickens.
+- **Key Features**: A list of the main features, such as automatic loot collection, upgradability,
+  and server-friendly performance.
+- **Tier Levels**: Details on each tier of the Mob Farm, from basic to high efficiency.
+- **Setup**: Step-by-step instructions to place and use your Mob Farm effectively.
+- **Upgrades**: A guide to various upgrades, including enhancements for loot, speed, and special
+  filters.
+- **Automation**: Tips on using redstone and hoppers for full automation of your Mob Farm setup.
 
-- **Automatic Farm Notifications:** The mod takes care of notifying you when your farms are full,
-  preventing potential hopper lag or other performance issues.
+*For more information, check out the [Mob Farm Page](MobFarm.md).*
 
-- **Effortless Mob Handling:** Capture and release mobs with ease using the intuitive mechanics
-  provided by the mod.
+## 🕸️ [Mob Capture Items](MobCatcher.md)
 
-- **Configurable Mob Lists:** Fine-tune your mob farming experience by configuring the list of
-  supported mobs for each farm and mob catching item.
+Mob Capture Items offer players different ways to capture mobs based on health, size, and
+durability. Each item is crafted for specific uses, from capturing small passive mobs to large
+boss-like entities.
 
-Whether you're looking to streamline your loot-gathering endeavors or seeking a more interactive mob
-farming experience, the Easy Mob Farm mod offers a range of features to cater to your needs. Embrace
-the world of efficient and entertaining mob farming today!
+- **Enduring Capture Net**: A durable net for capturing smaller mobs, suitable for early gameplay.
+- **Ironbound Containment Cage**: A strong containment item, perfect for capturing larger mobs with
+  specific health requirements.
+- **Mystic Binding Crystal**: An end-game capture item for very large or unique mobs.
+- **Creative Mob Catcher**: An unlimited-use tool for creative and administrative tasks, bypassing
+  all capture requirements.
 
-> **Note:** Additionally, there is a creative version of the mod that effortlessly accommodates
-> custom animals and monsters, eliminating any unnecessary complexities.
+*Visit the [Mob Capture Items Page](MobCatcher.md) to explore each item’s properties and
+usage.*
 
-[logo]: logo_header.png
+This Wiki serves as your go-to resource for mastering the Easy Mob Farm Mod.
+Each section is packed with valuable details, configuration tips, and practical insights to help
+you make the most out of your mob farming adventures in Minecraft!
+
+[logo]: images/logo_header.png
