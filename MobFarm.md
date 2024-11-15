@@ -54,7 +54,8 @@ Upgrade your Mob Farm to maximize loot quality, speed, and efficiency.
 
 - **💰 Loot Enhancement**: Increases the quantity of drops from mobs.
 - **🍀 Luck Enhancement**: Improves the quality and rarity of drops.
-- **⏩ Speed Enhancement**: Boosts the processing speed, allowing the farm to work faster.
+- **⏩ Speed Enhancement**: Boosts the processing speed by 6 ticks/sec, allowing the farm to work
+  faster.
 
 *Note:* General enhancements stack, so combining them amplifies their effects!
 
@@ -63,7 +64,7 @@ Upgrade your Mob Farm to maximize loot quality, speed, and efficiency.
 These specialized upgrades bring unique benefits for specific use cases. They don’t stack, but
 they’re perfect for targeted loot collection.
 
-- **🧪 Experience Enhancement**: Adds experience bottle drops.
+- **🧪 Experience Enhancement**: Adds experience bottle drops for mobs
 - **🐑 Sheep Enchantment**: Shears sheep for wool drops.
 - **🗡️ Sword Enchantment**: Enables mob drops as if killed by a player, giving player-based loot!
 
@@ -94,3 +95,39 @@ out!
 The Mob Farm can be seamlessly automated with hoppers and other redstone components. Connect output
 slots to a hopper system to automatically transfer loot to your storage—hands-free collection for
 the ultimate farming setup!
+
+Here's an improved version with more context and a clearer emoji:
+
+Here's an improved version with more context and a more descriptive emoji:
+
+Here's an improved and expanded version with more context and a clearer emoji:
+
+## 🏗️ How to Use Give Commands
+
+To obtain a Mob Farm with a specific tier level directly in-game, you can use the `/give` command.
+This command allows you to summon a customized Mob Farm item with the exact tier level and model you
+want.
+
+### Command Syntax
+
+Use the following command format to get a Mob Farm with a particular tier and design:
+
+```
+/give @p easy_mob_farm:<Mob_Farm_Name>{TierLevel:<Tier_Level>,CustomModelData:<Model_Data>}
+```
+
+- **`<Mob_Farm_Name>`**: The type of Mob Farm you want, such as `jungle_farm`, `desert_farm`, etc.
+- **`<Tier_Level>`**: The tier level of the Mob Farm, ranging from basic to advanced tiers.
+- **`<Model_Data>`**: Custom model data for visual differentiation between tiers.
+
+### Example Command
+
+To summon a Jungle-themed Mob Farm at Tier 1, use:
+
+```
+/give @p easy_mob_farm:jungle_farm{TierLevel:1,CustomModelData:1}
+```
+
+This command grants the player a Jungle Mob Farm with a basic Tier 1 design.
+Adjust the `TierLevel` and `CustomModelData` values to get higher-tier versions or different model
+appearances.
