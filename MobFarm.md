@@ -64,9 +64,18 @@ Upgrade your Mob Farm to maximize loot quality, speed, and efficiency.
 These specialized upgrades bring unique benefits for specific use cases. They don’t stack, but
 they’re perfect for targeted loot collection.
 
-- **🧪 Experience Enhancement**: Adds experience bottle drops for mobs
+- **🧪 Experience Enhancement**: Adds experience bottle drops (only for mobs with >= 3 XP).
 - **🐑 Sheep Enchantment**: Shears sheep for wool drops.
 - **🗡️ Sword Enchantment**: Enables mob drops as if killed by a player, giving player-based loot!
+
+### Bee Enhancements
+
+These upgrades are specifically designed for bee farming, enhancing the farm’s capabilities for
+bee-related drops.
+
+- **🐝 Honey Extractor Enhancement**:  Extracts honey bottles from processed bees.
+- **🍯 Honey Harvester Frame Enhancement**: Collects honeycombs from processed bees.
+- **🌼 Pollen Trap Enhancement**: Collects pollen to generate flowers or dyes.
 
 ### 📦 Output Slot Upgrades
 
