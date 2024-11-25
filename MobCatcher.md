@@ -65,6 +65,24 @@ its large size allowance and low health requirement.
 > **Tip**: The Mystic Binding Crystal is perfect for capturing massive mobs or special boss-like
 > entities. Due to its size limits, it can handle mobs that other capture items cannot.
 
+### 🪢 Void Binding Chain
+
+![Void Binding Chain](images/void_binding_chain.png)
+
+The **Void Binding Chain** is a legendary capture tool forged with void energy, designed to subdue
+the largest and most powerful creatures in existence. This item is tailored for end-game players who
+need to capture colossal mobs or bosses that surpass ordinary size limits.
+
+- **Item ID**: `void_binding_chain`
+- **Max Durability**: 16
+- **Capture Requirements**:
+    - **Required Health**: Mob must be at 10% health or below.
+    - **Max Entity Height**: 6.0 blocks
+    - **Max Entity Width**: 4.0 blocks
+
+> **Tip**: Use the Void Binding Chain strategically to capture massive mobs like the Netherite
+> Monstrosity. Its durability is limited, so plan your captures carefully!
+
 ### ✨ Creative Mob Catcher
 
 ![Creative Mob Catcher](images/creative_mob_catcher.png)
@@ -99,6 +117,7 @@ any mob without restrictions.
 | Enduring Capture Net       | 64             | 50%                 | 1.4 blocks        | 0.9 blocks       |
 | Ironbound Containment Cage | 32             | 25%                 | 2.0 blocks        | 1.5 blocks       |
 | Mystic Binding Crystal     | 32             | 25%                 | 4.0 blocks        | 3.0 blocks       |
+| Void Binding Chain         | 16             | 20%                 | 6.0 blocks        | 4.0 blocks       |
 | Creative Mob Catcher       | Unlimited      | None                | No limit          | No limit         |
 
 ## ⚡ Tips for Using Mob Capture Items

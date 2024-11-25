@@ -99,17 +99,29 @@ to block out specific categories or add specific items for fine-tuned filtering.
 *Tip:* Add any specific item you want in the filter slots to customize exactly what gets filtered
 out!
 
+## 🌟 Special Mob Farms
+
+### 🍀 Lucky Drop Farm
+
+![Lucky Drop Farm](images/lucky_drop_farm.png)
+
+The Lucky Drop Farm is a one-of-a-kind Mob Farm that specializes in generating rare and valuable
+drops.
+However, it comes with a twist: the farm damages the mob during processing, and there’s
+always a chance the mob might break free!
+
+The rarity of the drops is influenced by both the mob’s rarity and the farm’s tier, making it an
+excellent choice for adventurous players looking to maximize their rewards.
+
+⚠️ Warning: The Lucky Drop Farm is a high-risk, high-reward setup.
+Careful planning and management are essential to make the most of its powerful potential
+while avoiding surprises! 🎲
+
 ## 🔄 Automation
 
 The Mob Farm can be seamlessly automated with hoppers and other redstone components. Connect output
 slots to a hopper system to automatically transfer loot to your storage—hands-free collection for
 the ultimate farming setup!
-
-Here's an improved version with more context and a clearer emoji:
-
-Here's an improved version with more context and a more descriptive emoji:
-
-Here's an improved and expanded version with more context and a clearer emoji:
 
 ## 🏗️ How to Use Give Commands
 
