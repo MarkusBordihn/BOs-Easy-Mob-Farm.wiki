@@ -7,7 +7,7 @@ aspects of the mod, from setting up your Mob Farm to using Mob Capture Items. Di
 to learn about unique features, configurations, and how to maximize your mob farming experience in
 Minecraft.
 
-## 📋 [Mob Capture Card](MobCaptureCard.md)
+## 📋 [Mob Capture Card](../MobCaptureCard)
 
 Mob Capture Cards are unique items that allow players to **capture** and **store mobs** in a card
 format. These cards can be used in Mob Farms or other mob-related systems for a variety of purposes.
@@ -20,9 +20,9 @@ format. These cards can be used in Mob Farms or other mob-related systems for a 
 - **Configuration**: Customize drop rates and card rarities with configuration files.
 - **Custom Cards**: Create custom cards with unique designs to suit your playstyle or mod pack.
 
-*For more details, visit the [Mob Capture Card Page](MobCaptureCard.md).*
+*For more details, visit the [Mob Capture Card Page](../MobCaptureCard).*
 
-## 🏭 [Mob Farm](MobFarm.md)
+## 🏭 [Mob Farm](../MobFarm)
 
 The Mob Farm is a versatile and powerful tool for automating loot collection from animals and mobs
 in Minecraft. This section covers everything you need to know about setting up and upgrading your
@@ -36,9 +36,9 @@ Mob Farm for efficient use.
   filters.
 - **Automation**: Tips on using redstone and hoppers for full automation of your Mob Farm setup.
 
-*For more information, check out the [Mob Farm Page](MobFarm.md).*
+*For more information, check out the [Mob Farm Page](../MobFarm).*
 
-## 🕸️ [Mob Capture Items](MobCatcher.md)
+## 🕸️ [Mob Capture Items](../MobCatcher)
 
 Mob Capture Items offer players different ways to capture mobs based on health, size, and
 durability. Each item is crafted for specific uses, from capturing small passive mobs to large
@@ -51,7 +51,7 @@ boss-like entities.
 - **Creative Mob Catcher**: An unlimited-use tool for creative and administrative tasks, bypassing
   all capture requirements.
 
-*Visit the [Mob Capture Items Page](MobCatcher.md) to explore each item’s properties and
+*Visit the [Mob Capture Items Page](../MobCatcher) to explore each item’s properties and
 usage.*
 
 This Wiki serves as your go-to resource for mastering the Easy Mob Farm Mod.
