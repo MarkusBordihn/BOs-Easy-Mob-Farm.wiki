@@ -65,6 +65,7 @@ These specialized upgrades bring unique benefits for specific use cases. They do
 they’re perfect for targeted loot collection.
 
 - **🧪 Experience Enhancement**: Adds experience bottle drops (only for mobs with >= 3 XP).
+- **🐔 Egg Collector Enchantment**: Collects eggs from chickens.
 - **🐑 Sheep Enchantment**: Shears sheep for wool drops.
 - **🗡️ Sword Enchantment**: Enables mob drops as if killed by a player, giving player-based loot!
 
