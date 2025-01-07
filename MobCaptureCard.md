@@ -7,6 +7,8 @@ mobs** in a card format. These cards can be used in the Mob Farm or for other mo
 
 ![Mob Capture Cards](images/mob_capture_cards.png)
 
+📝 Mob Capture Cards can be obtained by killing mobs and fishing.
+
 ## 🎴 Card Properties
 
 Each Mob Capture Card has unique properties that define its capabilities and usage.

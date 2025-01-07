@@ -29,6 +29,86 @@ faster and more productive your farm becomes!
 - **Tier 3**: Maximum processing speed and loot output, making it the ultimate choice for efficient
   farming!
 
+## 🛠️ Crafting Mob Farms
+
+To craft a Mob Farm, you first need to create a **Mob Farm Template** at the desired tier level.
+Once you have the template, you can craft different types of Mob Farms tailored to specific biomes,
+mobs, and functions.
+
+**Tier 0 Mob Farm Template**<br>
+![Tier 0 Mob Farm Template Recipe](images/recipes/mob_farm_template/mob_farm_template_tier0.png)
+
+**Tier 1 Mob Farm Template**<br>
+![Tier 1 Mob Farm Template Recipe](images/recipes/mob_farm_template/mob_farm_template_tier1.png)
+
+**Tier 2 Mob Farm Template**<br>
+![Tier 2 Mob Farm Template Recipe](images/recipes/mob_farm_template/mob_farm_template_tier2.png)
+
+**Tier 3 Mob Farm Template**<br>
+![Tier 3 Mob Farm Template Recipe](images/recipes/mob_farm_template/mob_farm_template_tier3.png)
+
+## 🌾 Mob Farm Types
+
+Below is a list of all available Mob Farms, each designed for specific environments and mob types:
+
+- **🐄 Animal Plains Farm**  
+  *Farm designed for plains animals, perfect for livestock mobs.*
+- **🍯 Bee Hive Farm**  
+  *Specialized farm for bee mobs and honey collection.*
+- **🏜️ Desert Farm**
+  *Farm optimized for desert creatures, suited for arid mobs.*
+- **⛏️ Iron Golem Farm**  
+  *Farm tailored for iron golems, ideal for golem creatures.*
+- **🌴 Jungle Farm**  
+  *Ideal for jungle creatures, supporting exotic and tropical mobs.*
+- **🍀 Lucky Drop Farm**  
+  *Farm designed for lucky drops, perfect for rare item mobs.*
+- **👹 Monster Plains Cave Farm**  
+  *Focused on plains monsters, including common hostile mobs.*
+- **🔥 Nether Fortress Farm**  
+  *Farm tailored for Nether mobs, ideal for fortress creatures.*
+- **🌊 Ocean Farm**  
+  *Designed for oceanic creatures, suited for water-based mobs.*
+- **🌾 Swamp Farm**  
+  *Perfect for swamp creatures, supporting marsh-dwelling mobs.*
+
+<details>
+  <summary>Show Crafting Recipes</summary>
+
+**🐄 Animal Plains Farm**<br>
+![Animal Plains Farm Recipe](images/recipes/mob_farm/animal_plains_farm.png)
+
+**🍯 Bee Hive Farm**<br>
+![Bee Hive Farm Recipe](images/recipes/mob_farm/bee_hive_farm.png)
+
+**🏜️ Desert Farm**<br>
+![Desert Farm Recipe](images/recipes/mob_farm/desert_farm.png)
+
+**⛏️ Iron Golem Farm**<br>
+![Iron Golem Farm Recipe](images/recipes/mob_farm/iron_golem_farm.png)
+
+**🌴 Jungle Farm**<br>
+![Jungle Farm Recipe](images/recipes/mob_farm/jungle_farm.png)
+
+**🍀 Lucky Drop Farm**<br>
+![Lucky Drop Farm Recipe](images/recipes/mob_farm/lucky_drop_farm.png)
+
+**👹 Monster Plains Cave Farm**<br>
+![Monster Plains Cave Farm Recipe](images/recipes/mob_farm/monster_plains_cave_farm.png)
+
+**🔥 Nether Fortress Farm**<br>
+![Nether Fortress Farm Recipe](images/recipes/mob_farm/nether_fortress_farm.png)
+
+**🌊 Ocean Farm**<br>
+![Ocean Farm Recipe](images/recipes/mob_farm/ocean_farm.png)
+
+**🌾 Swamp Farm**<br>
+![Swamp Farm Recipe](images/recipes/mob_farm/swamp_farm.png)
+</details>
+
+Crafting the right farm for the right environment will maximize your mob farming efficiency and help
+you gather resources faster!
+
 ## 🛠️ Setting Up the Mob Farm
 
 ![Mob Farm Screen](images/mob_farm_screen.png)
@@ -61,6 +141,19 @@ Upgrade your Mob Farm to maximize loot quality, speed, and efficiency.
 - **⏩ Speed Enhancement**: Boosts the processing speed by 6 ticks/sec, allowing the farm to work
   faster.
 
+<details>
+  <summary>Show Crafting Recipes</summary>
+
+**💰 Loot Enhancement**<br>
+![Loot Enhancement Recipe](images/recipes/upgrade/loot_enhancement.png)
+
+**🍀 Luck Enhancement**<br>
+![Luck Enhancement Recipe](images/recipes/upgrade/luck_enhancement.png)
+
+**⏩ Speed Enhancement**<br>
+![Speed Enhancement Recipe](images/recipes/upgrade/speed_enhancement.png)
+</details>
+
 *Note:* General enhancements stack, so combining them amplifies their effects!
 
 ### ⚔️ Specialized Enhancements
@@ -69,9 +162,25 @@ These specialized upgrades bring unique benefits for specific use cases. They do
 they’re perfect for targeted loot collection.
 
 - **🧪 Experience Enhancement**: Adds experience bottle drops (only for mobs with >= 3 XP).
-- **🐔 Egg Collector Enchantment**: Collects eggs from chickens.
-- **🐑 Sheep Enchantment**: Shears sheep for wool drops.
-- **🗡️ Sword Enchantment**: Enables mob drops as if killed by a player, giving player-based loot!
+- **🐔 Egg Collector Enhancement**: Collects eggs from chickens.
+- **🐑 Sheep Enhancement**: Shears sheep for wool drops.
+- **🗡️ Sword Enhancement**: Enables mob drops as if killed by a player, giving player-based loot!
+
+<details>
+  <summary>Show Crafting Recipes</summary>
+
+**🧪 Experience Enhancement**<br>
+![Experience Enhancement Recipe](images/recipes/upgrade/experience_enhancement.png)
+
+**🐔 Egg Collector Enhancement**<br>
+![Egg Collector Enchantment Recipe](images/recipes/upgrade/egg_collector.png)
+
+**🐑 Sheep Enhancement**<br>
+![Sheep Enchantment Recipe](images/recipes/upgrade/sheep_enhancement.png)
+
+**🗡️ Sword Enhancement**<br>
+![Sword Enchantment Recipe](images/recipes/upgrade/sword_enhancement.png)
+</details>
 
 ### Bee Enhancements
 
@@ -82,6 +191,19 @@ bee-related drops.
 - **🍯 Honey Harvester Frame Enhancement**: Collects honeycombs from processed bees.
 - **🌼 Pollen Trap Enhancement**: Collects pollen to generate flowers or dyes.
 
+<details>
+  <summary>Show Crafting Recipes</summary>
+
+**🐝 Honey Extractor Enhancement**<br>
+![Honey Extractor Enhancement Recipe](images/recipes/upgrade/honey_extractor.png)
+
+**🍯 Honey Harvester Frame Enhancement**<br>
+![Honey Harvester Frame Enhancement Recipe](images/recipes/upgrade/honey_harvester_frame.png)
+
+**🌼 Pollen Trap Enhancement**<br>
+![Pollen Trap Enhancement Recipe](images/recipes/upgrade/pollen_trap.png)
+</details>
+
 ### 📦 Output Slot Upgrades
 
 The Mob Farm comes with multiple output slots for loot storage, which can be expanded as needed.
@@ -90,6 +212,16 @@ The Mob Farm comes with multiple output slots for loot storage, which can be exp
 
 - **Small Slot Upgrade**: Adds 3 extra output slots for more loot.
 - **Big Slot Upgrade**: Adds 7 extra output slots for even greater capacity.
+
+<details>
+  <summary>Show Crafting Recipes</summary>
+
+**Small Slot Upgrade**<br>
+![Small Slot Upgrade Recipe](images/recipes/upgrade/small_slot_upgrade.png)
+
+**Big Slot Upgrade**<br>
+![Big Slot Upgrade Recipe](images/recipes/upgrade/big_slot_upgrade.png)
+</details>
 
 ### 🔍 Filter Upgrades
 
@@ -100,6 +232,16 @@ to block out specific categories or add specific items for fine-tuned filtering.
 
 - **🚫 No Flower Filter**: Blocks all flower drops.
 - **🚫 No Meat Filter**: Blocks all meat drops.
+
+<details>
+  <summary>Show Crafting Recipes</summary>
+
+**No Flower Filter**<br>
+![No Flower Filter Recipe](images/recipes/upgrade/no_flower_filter.png)
+
+**No Meat Filter**<br>
+![No Meat Filter Recipe](images/recipes/upgrade/no_meat_filter.png)
+</details>
 
 *Tip:* Add any specific item you want in the filter slots to customize exactly what gets filtered
 out!

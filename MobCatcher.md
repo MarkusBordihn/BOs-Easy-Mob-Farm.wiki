@@ -19,6 +19,12 @@ The **Enduring Capture Net** is a durable and versatile tool for capturing small
 with moderate durability and size limits, it’s ideal for capturing average-sized mobs in the early
 to mid-game.
 
+<details>
+  <summary>Crafting Recipe</summary>
+
+![Enduring Capture Net Recipe](images/recipes/mob_catcher/enduring_capture_net.png)
+</details>
+
 - **Item ID**: `enduring_capture_net`
 - **Max Durability**: 64
 - **Capture Requirements**:
@@ -36,6 +42,12 @@ to mid-game.
 The **Ironbound Containment Cage** offers a strong containment option for larger mobs with a tougher
 capture requirement. With a moderate durability level, it’s an effective choice for tougher or
 larger mobs but requires the target to be at low health.
+
+<details>
+  <summary>Crafting Recipe</summary>
+
+![Ironbound Containment Cage Recipe](images/recipes/mob_catcher/ironbound_containment_cage.png)
+</details>
 
 - **Item ID**: `ironbound_containment_cage`
 - **Max Durability**: 32
@@ -55,6 +67,12 @@ The **Mystic Binding Crystal** is a powerful and mystical capture item designed 
 special mobs. It’s ideal for end-game players looking to capture challenging or unique mobs due to
 its large size allowance and low health requirement.
 
+<details>
+  <summary>Crafting Recipe</summary>
+
+![Mystic Binding Crystal Recipe](images/recipes/mob_catcher/mystic_binding_crystal.png)
+</details>
+
 - **Item ID**: `mystic_binding_crystal`
 - **Max Durability**: 32
 - **Capture Requirements**:
@@ -72,6 +90,12 @@ its large size allowance and low health requirement.
 The **Void Binding Chain** is a legendary capture tool forged with void energy, designed to subdue
 the largest and most powerful creatures in existence. This item is tailored for end-game players who
 need to capture colossal mobs or bosses that surpass ordinary size limits.
+
+<details>
+  <summary>Crafting Recipe</summary>
+
+![Void Binding Chain Recipe](images/recipes/mob_catcher/void_binding_chain.png)
+</details>
 
 - **Item ID**: `void_binding_chain`
 - **Max Durability**: 16
