@@ -7,6 +7,8 @@ mobs** in a card format. These cards can be used in the Mob Farm or for other mo
 
 ![Mob Capture Cards](images/mob_capture_cards.png)
 
+📝 Mob Capture Cards can be obtained by killing mobs and fishing.
+
 ## 🎴 Card Properties
 
 Each Mob Capture Card has unique properties that define its capabilities and usage.
@@ -61,7 +63,11 @@ Cards are dropped by mobs.
 dropMobCaptureCardOnFishing = true
 dropMobCaptureCardOnKill = true
 mobCaptureCardFoilDropChance = 0.01
+mobCaptureCardFishingDropAllowList =
+mobCaptureCardFishingDropDenyList =
 mobCaptureCardFishingDropChance = 0.15
+mobCaptureCardKillDropAllowList =
+mobCaptureCardKillDropDenyList =
 mobCaptureCardKillDropChance = 0.1
 requirePlayerKill = true
 ```
@@ -69,11 +75,55 @@ requirePlayerKill = true
 - `dropMobCaptureCardOnFishing`: Enables/disables card drops from fishing.
 - `dropMobCaptureCardOnKill`: Enables/disables card drops from mob kills.
 - `mobCaptureCardFoilDropChance`: Chance for a Foil Mob Capture Card to drop (e.g., `0.01` = 1%).
+- `mobCaptureCardFishingDropAllowList`: List of mobs that can drop cards when fishing.
+- `mobCaptureCardFishingDropDenyList`: List of mobs that cannot drop cards when fishing.
 - `mobCaptureCardFishingDropChance`: Chance for a Mob Capture Card to drop from fishing (`0.15` =
   15%).
+- `mobCaptureCardKillDropAllowList`: List of mobs that can drop cards when killed.
+- `mobCaptureCardKillDropDenyList`: List of mobs that cannot drop cards when killed.
 - `mobCaptureCardKillDropChance`: Chance for a Mob Capture Card to drop from mob kills (`0.1` =
   10%).
 - `requirePlayerKill`: If true, only mobs killed by players will drop Mob Capture Cards.
+
+### 📝 Allow and Deny Lists
+
+If you want to control which mobs drop capture cards, you can use **Allow** and **Deny** lists 📝.
+These lists let you specifically include or exclude certain mobs. Here's how they work:
+
+- 🟢 **Allow List**: Only the mobs in this list can drop capture cards.  
+  *Note*: If you use an allow list, all mobs not listed are denied by default.
+- 🚫 **Deny List**: Mobs in this list are explicitly denied from dropping capture cards, while all
+  others are allowed.
+
+You can configure separate lists for **kill drops** and **fishing drops**. 🎣⚔️
+
+#### Example: Allow Only Specific Mobs 🟢
+
+Use this setup if you only want certain mobs to drop capture cards:
+
+```toml
+# Allow zombies and skeletons for kill drops
+mobCaptureCardKillDropAllowList = minecraft:zombie, minecraft:skeleton
+mobCaptureCardKillDropDenyList =
+
+# Allow cod and salmon for fishing drops
+mobCaptureCardFishingDropAllowList = minecraft:cod, minecraft:salmon
+mobCaptureCardFishingDropDenyList =
+```
+
+#### Example: Deny Specific Mobs 🚫
+
+Use this setup if you want most mobs to drop cards but block certain ones:
+
+```toml
+# Deny Ender Dragon and Wither from kill drops
+mobCaptureCardKillDropAllowList =
+mobCaptureCardKillDropDenyList = minecraft:ender_dragon, minecraft:wither
+
+# Deny squid and turtle from fishing drops
+mobCaptureCardFishingDropAllowList =
+mobCaptureCardFishingDropDenyList = minecraft:squid, minecraft:turtle
+```
 
 ### 🎲 Mob Capture Cards Rarity
 
@@ -106,6 +156,9 @@ minecraft:zombie = easy_mob_farm:item/mob_capture_card/minecraft/zombie
 minecraft:zombie::blue = easy_mob_farm:item/mob_capture_card/minecraft/zombie_blue
 minecraft:zombie::old::blue = easy_mob_farm:item/mob_capture_card/minecraft/zombie_old_blue
 ```
+
+**Important:** This functionality is available only up to version 1.21.3. It was removed starting
+with version 1.21.4 and is no longer supported in later versions.
 
 ### Formatting Rules
 
