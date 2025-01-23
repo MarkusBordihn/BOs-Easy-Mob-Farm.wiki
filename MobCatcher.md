@@ -4,7 +4,12 @@ Mob Capture Items allow players to capture various mobs based on specific condit
 size, and item durability. Each Mob Capture Item is tailored for different mob types and gameplay
 strategies, making them essential tools in mob farming and management.
 
-## 📦 List of Mob Capture
+Mob Capture recipes can be disabled via the configuration, allowing players to exclusively use Mob
+Capture Cards to collect mobs.
+This adds an extra layer of customization for server administrators and players who prefer a more
+streamlined or challenging gameplay experience.
+
+## 📦 List of Mob Catcher Items
 
 1. **Enduring Capture Net**
 2. **Ironbound Containment Cage**
@@ -88,8 +93,9 @@ its large size allowance and low health requirement.
 ![Void Binding Chain](images/void_binding_chain.png)
 
 The **Void Binding Chain** is a legendary capture tool forged with void energy, designed to subdue
-the largest and most powerful creatures in existence. This item is tailored for end-game players who
-need to capture colossal mobs or bosses that surpass ordinary size limits.
+the largest and most powerful creatures in existence.
+This item is tailored for end-game players who need to capture colossal mobs or bosses that surpass
+ordinary size limits.
 
 <details>
   <summary>Crafting Recipe</summary>
@@ -112,8 +118,9 @@ need to capture colossal mobs or bosses that surpass ordinary size limits.
 ![Creative Mob Catcher](images/creative_mob_catcher.png)
 
 The **Creative Mob Catcher** is an unlimited-use capture item intended for creative mode or
-administrative purposes. It bypasses all capture requirements, allowing players to instantly capture
-any mob without restrictions.
+administrative purposes.
+It bypasses all capture requirements, allowing players to instantly capture any mob without
+restrictions.
 
 - **Item ID**: `creative_mob_catcher`
 - **Max Durability**: Unlimited
@@ -128,11 +135,94 @@ any mob without restrictions.
 
 ## 🛠️ Usage Instructions
 
-1. **Equip the Mob Capture Item** of your choice.
+1. **Equip the Mob Catcher Item** of your choice.
 2. **Right-click** on a mob to attempt capture.
     - The mob’s health and size must meet the item’s requirements.
 3. **Check Durability**: If the item has durability, each capture attempt will consume durability
    based on the item’s specifications.
+
+## 📜 Mob Catcher Configuration Settings
+
+The **Mob Catcher Configuration** file allows players and server administrators to customize various
+settings for each Mob Catcher.
+From enabling or disabling specific recipes to fine-tuning capture parameters, this file offers
+flexibility to suit different gameplay styles.
+
+📁 **File Location:**  
+`config/easy_mob_farm/mob_catcher.cfg`
+
+### ⚙️ General Settings
+
+Each Mob Catcher has its own configurable options, including:
+
+- **Allow and Deny Lists:**  
+  Define which mobs can or cannot be captured by specific Mob Catchers.
+    - Adding mobs to the `AllowList` denies all others by default.
+    - Mobs on the `AllowList` can be captured even if they exceed size limits.
+
+  **Examples:**
+  ```plaintext
+  EnduringCaptureNet:AllowList=minecraft:cow,minecraft:sheep,minecraft:chicken
+  VoidBindingChain:DenyList=minecraft:endermite,minecraft:ender_dragon,minecraft:wither
+  ```
+
+- **Capture Limits:**  
+  Specify maximum size limits for mobs to be captured, including:
+    - `MaxEntityHeightToCapture`
+    - `MaxEntityWidthToCapture`
+    - `RequiredHealthPercentageToCapture` – The minimum health percentage required for capture.
+
+- **Durability:**  
+  Each Mob Catcher has a durability value indicating how many uses it has before breaking.  
+  Example:
+  ```plaintext
+  EnduringCaptureNet:MaxDurability=64
+  ```
+
+### 🚫 Disabling Recipes
+
+The `Enabled` option determines whether the crafting recipe for a Mob Catcher is available.
+
+- Setting `Enabled=false` disables the recipe for new crafting.
+- Existing items are **not affected** and can still be used, spawned via commands, or accessed in
+  Creative Mode.
+
+  **Example:**
+  ```plaintext
+  EnduringCaptureNet:Enabled=false
+  ```
+
+⚠️ **Important Note:**
+Disabling the recipe only prevents new crafting but does not remove the item entirely from the game.
+This allows flexibility for server admins and players to manage their resources dynamically.
+
+### 📝 Full Example Configuration:
+
+Below is an example configuration with default settings:
+
+```plaintext
+# Mob Catcher Configuration
+#
+# This configuration file allows you to define the general settings for the Mob Catcher.
+#
+# Thu Jan 23 15:31:55 CET 2025
+
+EnduringCaptureNet:AllowList=minecraft:cow,minecraft:sheep,minecraft:chicken
+EnduringCaptureNet:DenyList=
+EnduringCaptureNet:Enabled=false
+EnduringCaptureNet:MaxDurability=64
+EnduringCaptureNet:MaxEntityHeightToCapture=1.4
+EnduringCaptureNet:MaxEntityWidthToCapture=0.9
+EnduringCaptureNet:RequiredHealthPercentageToCapture=0.5
+
+IronboundContainmentCage:AllowList=
+IronboundContainmentCage:DenyList=
+IronboundContainmentCage:Enabled=true
+IronboundContainmentCage:MaxDurability=32
+IronboundContainmentCage:MaxEntityHeightToCapture=2.0
+IronboundContainmentCage:MaxEntityWidthToCapture=1.5
+IronboundContainmentCage:RequiredHealthPercentageToCapture=0.25
+```
 
 ## ⚙️ Technical Properties
 
