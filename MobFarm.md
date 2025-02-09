@@ -165,6 +165,7 @@ they’re perfect for targeted loot collection.
 - **🐔 Egg Collector Enhancement**: Collects eggs from chickens.
 - **🐑 Sheep Enhancement**: Shears sheep for wool drops.
 - **🗡️ Sword Enhancement**: Enables mob drops as if killed by a player, giving player-based loot!
+- **🥛 Milk Extractor Enhancement**: Collects milk from cows into milk bottles.
 
 <details>
   <summary>Show Crafting Recipes</summary>
@@ -180,6 +181,9 @@ they’re perfect for targeted loot collection.
 
 **🗡️ Sword Enhancement**<br>
 ![Sword Enchantment Recipe](images/recipes/upgrade/sword_enhancement.png)
+
+**🥛 Milk Extractor Enhancement**<br>
+![Milk Extractor Enchantment Recipe](images/recipes/upgrade/milk_extractor.png)
 </details>
 
 ### Bee Enhancements
