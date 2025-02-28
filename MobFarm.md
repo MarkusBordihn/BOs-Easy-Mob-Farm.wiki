@@ -373,10 +373,10 @@ Use the following command format to get a Mob Farm with a particular tier and de
 /give @p easy_mob_farm:<Mob_Farm_Name>{TierLevel:<Tier_Level>,CustomModelData:<Model_Data>}
 
 1.21.1 - 1.21.3:
-/give @p easy_mob_farm:<Mob_Farm_Name>[minecraft:custom_data={TierLevel:<Tier_Level>}, minecraft:custom_model_data=<Tier_Level>]
+/give @p easy_mob_farm:<Mob_Farm_Name>[easy_mob_farm:mob_farm_data={tierLevel:<Tier_Level>}, minecraft:custom_model_data=<Tier_Level>]
 
 1.21.4 and above:
-/give @p easy_mob_farm:<Mob_Farm_Name>[minecraft:custom_data={TierLevel:<Tier_Level>}]
+/give @p easy_mob_farm:<Mob_Farm_Name>[easy_mob_farm:mob_farm_data={tierLevel:<Tier_Level>}]
 ```
 
 - **`<Mob_Farm_Name>`**: The type of Mob Farm you want, such as `jungle_farm`, `desert_farm`, etc.
@@ -392,10 +392,10 @@ To summon a Jungle-themed Mob Farm at Tier 1, use:
 /give @p easy_mob_farm:jungle_farm{TierLevel:1,CustomModelData:1}
 
 1.21.1 - 1.21.3:
-/give @p easy_mob_farm:jungle_farm[minecraft:custom_data={TierLevel:1}, minecraft:custom_model_data=1]
+/give @p easy_mob_farm:jungle_farm[easy_mob_farm:mob_farm_data={tierLevel:"tier_1"}, minecraft:custom_model_data=1]
 
 1.21.4 and above:
-/give @p easy_mob_farm:jungle_farm[minecraft:custom_data={TierLevel:1}]
+/give @p easy_mob_farm:jungle_farm[easy_mob_farm:mob_farm_data={tierLevel:"tier_1"}]
 ```
 
 This command grants the player a Jungle Mob Farm with a basic Tier 1 design.
