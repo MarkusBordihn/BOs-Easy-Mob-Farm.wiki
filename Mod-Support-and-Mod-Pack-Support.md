@@ -52,4 +52,4 @@ When used alongside the mod [**Swampier Swamps
 
 #### ▶️ Feature Video (embedded):
 
-<iframe width="100%" height="400" src="https://www.youtube.com/embed/69DWXMEBIWA?start=173" title="Frog Light Farming with Easy Mob Farm" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![Frog Light Showcase](https://img.youtube.com/vi/69DWXMEBIWA/0.jpg)](https://youtu.be/69DWXMEBIWA?start=173)
