@@ -186,7 +186,7 @@ they’re perfect for targeted loot collection.
 ![Milk Extractor Enchantment Recipe](images/recipes/upgrade/milk_extractor.png)
 </details>
 
-### Bee Enhancements
+### 🐝 Bee Enhancements
 
 These upgrades are specifically designed for bee farming, enhancing the farm’s capabilities for
 bee-related drops.
@@ -207,6 +207,45 @@ bee-related drops.
 **🌼 Pollen Trap Enhancement**<br>
 ![Pollen Trap Enhancement Recipe](images/recipes/upgrade/pollen_trap.png)
 </details>
+
+Natürlich! Hier ist eine neue, passende **Sektion für „Frog Catalysts“**, die du direkt in deine
+bestehende **Mob Farm** Wiki-Seite einfügen kannst.
+Sie erklärt die Mechanik klar und einfach, gibt wichtige Hinweise zum Farming, und bettet das
+gewünschte YouTube-Video korrekt ein:
+
+### 🐸 Frog Catalysts Enhancement
+
+**Frog Catalysts** are special drops that can be used in the Mob Farm to produce **Frog Lights**.
+
+When a **frog is processed inside a Mob Farm**, it has a **2.5% chance** to drop a **Frog Catalyst
+**, depending on its type:
+
+* **Temperate Frog** → Temperate Frog Catalyst
+* **Warm Frog** → Warm Frog Catalyst
+* **Cold Frog** → Cold Frog Catalyst
+
+Once you’ve obtained a Frog Catalyst, you can combine it with a **Magma Cube** in any Mob Farm.
+This triggers a special processing interaction that results in one or more **Frog Lights**,
+depending on the frog type and catalyst used.
+
+> ✅ This feature works in all vanilla-compatible Mob Farms and does **not** require additional setup
+> or configuration.
+
+> 🧩 Mods like [Swampier Swamps](https://www.curseforge.com/minecraft/mc-mods/swampier-swamps) may
+> add **new frog types** that drop their own **custom Frog Catalysts** and unlock **new Frog Light
+colors**, fully supported through Easy Mob Farm's mod integration system.
+
+#### ▶️ Watch It in Action
+
+<iframe width="100%" height="400" src="https://www.youtube.com/embed/69DWXMEBIWA" title="Frog Light Farming with Easy Mob Farm" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+This video demonstrates the entire Frog Catalyst system, including:
+
+* How to catch and farm frogs
+* How Frog Catalysts are dropped
+* How to process them with Magma Cubes
+* What kinds of Frog Lights are created
+* How modded frogs expand this system
 
 ### 📦 Output Slot Upgrades
 
