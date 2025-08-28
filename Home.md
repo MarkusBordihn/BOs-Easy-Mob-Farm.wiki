@@ -20,7 +20,7 @@ format. These cards can be used in Mob Farms or other mob-related systems for a 
 - **Configuration**: Customize drop rates and card rarities with configuration files.
 - **Custom Cards**: Create custom cards with unique designs to suit your playstyle or mod pack.
 
-*For more details, visit the [Mob Capture Card Page](Mob-CaptureCard).*
+*For more details, visit the [Mob Capture Card Page](Mob-Capture-Card).*
 
 ## 🏭 [Mob Farm](Mob-Farm)
 
