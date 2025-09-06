@@ -124,6 +124,7 @@ mobCaptureCardKillDropDenyList = minecraft:ender_dragon, minecraft:wither
 mobCaptureCardFishingDropAllowList =
 mobCaptureCardFishingDropDenyList = minecraft:squid, minecraft:turtle
 ```
+
 ## 🎨 Custom Mob Capture Cards
 
 Please refer to the [Custom Mob Capture Cards](Custom-Mob-Capture-Cards.md) page for detailed
