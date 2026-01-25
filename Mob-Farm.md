@@ -165,9 +165,9 @@ they’re perfect for targeted loot collection.
 - **🐔 Egg Collector Enhancement**: Collects eggs from chickens.
 - **🐑 Sheep Enhancement**: Shears sheep for wool drops.
 - **🗡️ Sword Enhancement**: Enables mob drops as if killed by a player, giving player-based loot!
-- **🔪 Knife Enhancement**: Provides additional butchering drops from animals and fish (raw meat, fish, etc.), compatible with Farmer's Delight mod!
+- **🔪 Knife Enhancement**: Provides additional butchering drops from animals and fish (raw meat,
+  fish, etc.), compatible with Farmer's Delight mod!
 - **🥛 Milk Extractor Enhancement**: Collects milk from cows into milk bottles.
-
 
 <details>
   <summary>Show Crafting Recipes</summary>
