@@ -165,6 +165,8 @@ they’re perfect for targeted loot collection.
 - **🐔 Egg Collector Enhancement**: Collects eggs from chickens.
 - **🐑 Sheep Enhancement**: Shears sheep for wool drops.
 - **🗡️ Sword Enhancement**: Enables mob drops as if killed by a player, giving player-based loot!
+- **🔪 Knife Enhancement**: Provides additional butchering drops from animals and fish (raw meat,
+  fish, etc.), compatible with Farmer's Delight mod!
 - **🥛 Milk Extractor Enhancement**: Collects milk from cows into milk bottles.
 
 <details>
@@ -182,11 +184,14 @@ they’re perfect for targeted loot collection.
 **🗡️ Sword Enhancement**<br>
 ![Sword Enchantment Recipe](images/recipes/upgrade/sword_enhancement.png)
 
+**🗡️ Knife Enhancement**<br>
+![Knife Enchantment Recipe](images/recipes/upgrade/knife_enhancement.png)
+
 **🥛 Milk Extractor Enhancement**<br>
 ![Milk Extractor Enchantment Recipe](images/recipes/upgrade/milk_extractor.png)
 </details>
 
-### Bee Enhancements
+### 🐝 Bee Enhancements
 
 These upgrades are specifically designed for bee farming, enhancing the farm’s capabilities for
 bee-related drops.
@@ -207,6 +212,40 @@ bee-related drops.
 **🌼 Pollen Trap Enhancement**<br>
 ![Pollen Trap Enhancement Recipe](images/recipes/upgrade/pollen_trap.png)
 </details>
+
+### 🐸 Frog Catalysts Enhancement
+
+**Frog Catalysts** are special drops that can be used in the Mob Farm to produce **Frog Lights**.
+
+When a **frog is processed inside a Mob Farm**, it has a **2.5% chance** to drop a **Frog Catalyst
+**, depending on its type:
+
+* **Temperate Frog** → Temperate Frog Catalyst
+* **Warm Frog** → Warm Frog Catalyst
+* **Cold Frog** → Cold Frog Catalyst
+
+Once you’ve obtained a Frog Catalyst, you can combine it with a **Magma Cube** in any Mob Farm.
+This triggers a special processing interaction that results in one or more **Frog Lights**,
+depending on the frog type and catalyst used.
+
+> ✅ This feature works in all vanilla-compatible Mob Farms and does **not** require additional setup
+> or configuration.
+
+> 🧩 Mods like [Swampier Swamps](https://www.curseforge.com/minecraft/mc-mods/swampier-swamps) may
+> add **new frog types** that drop their own **custom Frog Catalysts** and unlock **new Frog Light
+colors**, fully supported through Easy Mob Farm's mod integration system.
+
+#### ▶️ Watch It in Action
+
+[![Frog Light Showcase](https://img.youtube.com/vi/69DWXMEBIWA/0.jpg)](https://youtu.be/69DWXMEBIWA)
+
+This video demonstrates the entire Frog Catalyst system, including:
+
+* How to catch and farm frogs
+* How Frog Catalysts are dropped
+* How to process them with Magma Cubes
+* What kinds of Frog Lights are created
+* How modded frogs expand this system
 
 ### 📦 Output Slot Upgrades
 

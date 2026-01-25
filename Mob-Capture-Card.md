@@ -125,71 +125,8 @@ mobCaptureCardFishingDropAllowList =
 mobCaptureCardFishingDropDenyList = minecraft:squid, minecraft:turtle
 ```
 
-### 🎲 Mob Capture Cards Rarity
-
-In `config/easy_mob_farm/mob_capture_card_rarity.cfg`, you can set the rarity of specific Mob
-Capture Cards.
-
-```toml
-minecraft:cat = COMMON
-minecraft:cave_spider = UNCOMMON
-minecraft:blaze = RARE
-minecraft:ender_dragon = EPIC
-```
-
-- `minecraft:cat=COMMON`: Sets Cat cards to COMMON rarity.
-- `minecraft:cave_spider=UNCOMMON`: Sets Cave Spider cards to UNCOMMON rarity.
-- `minecraft:blaze=RARE`: Sets Blaze cards to RARE rarity.
-- `minecraft:ender_dragon=EPIC`: Sets Ender Dragon cards to EPIC rarity.
-
-*Note:* The configuration file uses the mob's registry name to define rarity and supports custom
-mobs.
-
 ## 🎨 Custom Mob Capture Cards
 
-With `config/easy_mob_farm/mob_capture_card_models.cfg`, you can create custom Mob Capture Cards
-with unique designs. This allows modders, mod pack creators, and content creators to add customized
-cards for different mobs.
-
-```toml
-minecraft:zombie = easy_mob_farm:item/mob_capture_card/minecraft/zombie
-minecraft:zombie::blue = easy_mob_farm:item/mob_capture_card/minecraft/zombie_blue
-minecraft:zombie::old::blue = easy_mob_farm:item/mob_capture_card/minecraft/zombie_old_blue
-```
-
-**Important:** This functionality is available only up to version 1.21.3. It was removed starting
-with version 1.21.4 and is no longer supported in later versions.
-
-### Formatting Rules
-
-The format for defining custom models is as follows:
-
-- `<entity_name> = <resource_location>`
-- `<entity_name>::<variant> = <resource_location>`
-- `<entity_name>::<color> = <resource_location>`
-- `<entity_name>::<variant>::<color> = <resource_location>`
-
-The mod tries to load and bake the models for Mob Capture Cards based on this configuration. If the
-model is not found, a default model will be used.
-
-### 🖼️ Custom Mob Capture Card Models
-
-The mod supports simple image-based or custom 3D models for Mob Capture Cards. Models are typically
-defined in `assets/easy_mob_farm/models/mob_capture_card/.../` or any resource pack folder.
-
-#### Example of a Simple Image-Based Model
-
-```json
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "easy_mob_farm:item/mob_capture_card/minecraft/blaze"
-  }
-}
-```
-
-This example file loads the image `blaze.png` from the
-`assets/easy_mob_farm/textures/item/mob_capture_card/minecraft/` folder.
-
-You can share custom Mob Capture Card models with other players via resource packs or similar
-methods.
+Please refer to the [Custom Mob Capture Cards](Custom-Mob-Capture-Cards.md) page for detailed
+instructions on how to create custom Mob Capture Cards, including defining properties, creating
+custom models, and integrating them into your modpack or world save.
