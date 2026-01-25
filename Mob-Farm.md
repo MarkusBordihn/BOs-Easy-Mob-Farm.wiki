@@ -213,11 +213,6 @@ bee-related drops.
 ![Pollen Trap Enhancement Recipe](images/recipes/upgrade/pollen_trap.png)
 </details>
 
-Natürlich! Hier ist eine neue, passende **Sektion für „Frog Catalysts“**, die du direkt in deine
-bestehende **Mob Farm** Wiki-Seite einfügen kannst.
-Sie erklärt die Mechanik klar und einfach, gibt wichtige Hinweise zum Farming, und bettet das
-gewünschte YouTube-Video korrekt ein:
-
 ### 🐸 Frog Catalysts Enhancement
 
 **Frog Catalysts** are special drops that can be used in the Mob Farm to produce **Frog Lights**.
