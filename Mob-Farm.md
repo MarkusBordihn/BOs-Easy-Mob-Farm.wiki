@@ -29,6 +29,26 @@ faster and more productive your farm becomes!
 - **Tier 3**: Maximum processing speed and loot output, making it the ultimate choice for efficient
   farming!
 
+<details>
+  <summary>Tier Progression Configuration</summary>
+
+By default, players can craft any tier directly. To enforce a logical upgrade path
+(Tier 0 → Tier 1 → Tier 2 → Tier 3), enable the following setting in
+`config/easy_mob_farm/mob_farm.cfg`:
+
+```properties
+enforceLogicalTierProgression=true
+```
+
+Additionally, existing Mob Farm blocks can be **upgraded in-place** to a higher tier using
+upgrade recipes, without needing to break and rebuild the farm. This feature can be toggled with:
+
+```properties
+enableMobFarmUpgradeRecipes=true
+```
+
+</details>
+
 ## 🛠️ Crafting Mob Farms
 
 To craft a Mob Farm, you first need to create a **Mob Farm Template** at the desired tier level.
@@ -71,6 +91,8 @@ Below is a list of all available Mob Farms, each designed for specific environme
   *Designed for oceanic creatures, suited for water-based mobs.*
 - **🌾 Swamp Farm**  
   *Perfect for swamp creatures, supporting marsh-dwelling mobs.*
+- **✨ Creative Mob Farm**  
+  *A maximum-tier farm available in creative mode, perfect for testing and administrative use.*
 
 <details>
   <summary>Show Crafting Recipes</summary>
@@ -126,6 +148,12 @@ you gather resources faster!
 
 **Optional**: Upgrade the output slots to expand your storage capacity!
 
+### 📊 Loot Drop Overview & Enhancement Recommendations
+
+The Mob Farm screen displays a **loot drop overview** based on the captured mob, showing all
+possible drops and their approximate chances. It also provides **enhancement recommendations**
+tailored to the specific mob, helping you choose the best upgrades for maximum efficiency.
+
 ## 🚀 Upgrades
 
 Enhance your Mob Farm with various upgrades to customize your loot collection experience.
@@ -168,6 +196,7 @@ they’re perfect for targeted loot collection.
 - **🔪 Knife Enhancement**: Provides additional butchering drops from animals and fish (raw meat,
   fish, etc.), compatible with Farmer's Delight mod!
 - **🥛 Milk Extractor Enhancement**: Collects milk from cows into milk bottles.
+- **⚡ Creative Speed Enhancement**: Maximizes processing speed instantly (creative mode only).
 
 <details>
   <summary>Show Crafting Recipes</summary>
@@ -246,6 +275,39 @@ This video demonstrates the entire Frog Catalyst system, including:
 * How to process them with Magma Cubes
 * What kinds of Frog Lights are created
 * How modded frogs expand this system
+
+### ⚙️ Enhancement Configuration
+
+Each enhancement can be individually **enabled or disabled** and its power can be fine-tuned
+through the `config/easy_mob_farm/mob_farm.cfg` configuration file. Disabling an enhancement
+hides its crafting recipe and prevents it from being used.
+
+**Enable/Disable Settings:**
+
+| Setting                                | Default | Description                              |
+|----------------------------------------|---------|------------------------------------------|
+| `enableSpeedEnhancement`               | `true`  | Enable speed enhancement                 |
+| `enableLootEnhancement`                | `true`  | Enable loot enhancement                  |
+| `enableLuckEnhancement`                | `true`  | Enable luck enhancement                  |
+| `enableSwordEnhancement`               | `true`  | Enable sword enhancement                 |
+| `enableKnifeEnhancement`               | `true`  | Enable knife enhancement                 |
+| `enableExperienceEnhancement`          | `true`  | Enable experience enhancement            |
+| `enableEggCollectorEnhancement`        | `true`  | Enable egg collector enhancement         |
+| `enableHoneyExtractorEnhancement`      | `true`  | Enable honey extractor enhancement       |
+| `enableHoneyHarvesterFrameEnhancement` | `true`  | Enable honey harvester frame enhancement |
+| `enableMilkExtractorEnhancement`       | `true`  | Enable milk extractor enhancement        |
+| `enablePollenTrapEnhancement`          | `true`  | Enable pollen trap enhancement           |
+| `enableSheepEnhancement`               | `true`  | Enable sheep enhancement                 |
+| `enableFrogCatalystEnhancement`        | `true`  | Enable frog catalyst enhancement         |
+
+**Enhancement Power Settings:**
+
+| Setting                          | Default | Description                              |
+|----------------------------------|---------|------------------------------------------|
+| `lootEnhancementAdditionalRolls` | `1`     | Additional loot rolls (set 0 to disable) |
+| `luckEnhancementAdditionalLuck`  | `1.0`   | Additional luck from luck enhancement    |
+| `swordEnhancementAdditionalLuck` | `0.5`   | Additional luck from sword enhancement   |
+| `knifeEnhancementAdditionalLuck` | `0.25`  | Additional luck from knife enhancement   |
 
 ### 📦 Output Slot Upgrades
 
@@ -407,6 +469,32 @@ A value of `100` means the farm will always succeed, while lower values like `95
 The Mob Farm can be seamlessly automated with hoppers and other redstone components. Connect output
 slots to a hopper system to automatically transfer loot to your storage—hands-free collection for
 the ultimate farming setup!
+
+### 🔴 Redstone Control
+
+The Mob Farm supports **redstone signal control**. When a Mob Farm receives a **redstone high signal
+from any side**, it will be **disabled** and stop processing. Remove the redstone signal to resume
+normal operation.
+
+This allows you to build smart automation systems that pause farms when storage is full or toggle
+farms on demand using levers, buttons, or redstone circuits.
+
+### 📤 Item Extraction
+
+Items can be extracted from the Mob Farm using **hoppers** or compatible **pipe systems** from other
+mods. Extraction works from the **bottom and sides** of the farm block.
+
+> 💡 **Tip**: For high-throughput setups, use fast transport systems like LaserIO, XNet, or
+> Integrated Dynamics to keep up with higher-tier farm output rates.
+
+### 👤 Owner-Based Processing
+
+Optionally, farms can be configured to **only process when the owner is online**. This can be
+useful for servers that want to prevent offline resource accumulation.
+
+```properties
+progressingRequiresOwnerToBeOnline=false
+```
 
 ## 🏗️ How to Use Give Commands
 

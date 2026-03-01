@@ -236,15 +236,22 @@ All settings are in `config/easy_mob_farm/mob_farm.cfg`:
 # Default: 6000 (5 minutes)
 # Lower = faster processing, higher = slower
 farmProgressingTime=6000
-
 # Tier progression speed bonuses
 tier0progressionUpgradeSpeed=0
 tier1progressionUpgradeSpeed=2
 tier2progressionUpgradeSpeed=4
 tier3progressionUpgradeSpeed=6
-
 # Speed enhancement upgrade bonus
 speedEnhancementUpgradeSpeed=6
+```
+
+### Owner Processing Settings
+
+```properties
+# Whether farms only process when the owner is online
+# Default: false
+# Set to true to prevent offline resource accumulation
+progressingRequiresOwnerToBeOnline=false
 ```
 
 ### Buffer System Settings
@@ -254,17 +261,14 @@ speedEnhancementUpgradeSpeed=6
 # Default: true
 # Set to false to disable buffer (items may be lost/voided)
 enableItemBuffer=true
-
 # Maximum number of items that can be buffered
 # Default: 128
 # Higher values = more temporary storage, more memory usage
 maxBufferSize=128
-
 # Ticks between buffer processing attempts
 # Default: 20 (1 second)
 # Lower = faster buffer clearing, higher = less frequent processing
 bufferProcessInterval=20
-
 # Drop items to world when buffer is full
 # Default: false (items are voided instead)
 # WARNING: true may cause lag with many item entities
@@ -490,8 +494,9 @@ private int bufferProcessTick = 0;
 
 ```java
 // Every bufferProcessInterval ticks
-if (level.getGameTime() % bufferProcessInterval == bufferProcessTick) {
-    processBufferedItems();  // Process up to 8 items
+if(level.getGameTime() %bufferProcessInterval ==bufferProcessTick){
+
+processBufferedItems();  // Process up to 8 items
 }
 ```
 
@@ -504,22 +509,12 @@ Bonus drops are validated on config load:
 int maxStackSize = item.getMaxStackSize();
 int maxAllowed = maxStackSize * maxBonusDropMultiplier;
 
-if (configuredAmount > maxAllowed) {
-    log.warn("Capping {} to {}", configuredAmount, maxAllowed);
-    itemStack.setCount(maxAllowed);
+if(configuredAmount >maxAllowed){
+  log.
+
+warn("Capping {} to {}",configuredAmount, maxAllowed);
+    itemStack.
+
+setCount(maxAllowed);
 }
 ```
-
----
-
-## Related Documentation
-
-- [Mob Farm Overview](Mob-Farm.md) - General farm information and types
-- [Custom Loot Tables](Custom-Loot-Tables.md) - Advanced loot customization
-- [Mod Support](Mod-Support-and-Mod-Pack-Support.md) - Integration with other mods
-
----
-
-**Need more help?** Check
-the [GitHub Issues](https://github.com/MarkusBordihn/BOs-Easy-Mob-Farm/issues) or join the community
-discussions!
