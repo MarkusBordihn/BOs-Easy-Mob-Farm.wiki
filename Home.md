@@ -2,7 +2,7 @@
 
 ![Easy Mob Farm Logo][logo]
 
-Welcome to the **Easy Mob Farm Mod Wiki**! Here, you’ll find comprehensive information on all
+Welcome to the **Easy Mob Farm Mod Wiki**! Here, you'll find comprehensive information on all
 aspects of the mod, from setting up your Mob Farm to using Mob Capture Items. Dive into each section
 to learn about unique features, configurations, and how to maximize your mob farming experience in
 Minecraft.
@@ -22,6 +22,17 @@ format. These cards can be used in Mob Farms or other mob-related systems for a 
 
 *For more details, visit the [Mob Capture Card Page](Mob-Capture-Card).*
 
+## 📦 [Card Binder](Card-Binder)
+
+The Card Binder is a portable storage item that lets players **organize and store up to 250 Mob
+Capture Cards** in a single inventory item.
+
+- **Large Storage**: 250 dedicated slots for Mob Capture Cards.
+- **Portable**: Carry your entire card collection with you.
+- **Organized**: Keep your cards sorted and ready to use in any Mob Farm.
+
+*For more details, visit the [Card Binder Page](Card-Binder).*
+
 ## 🏭 [Mob Farm](Mob-Farm)
 
 The Mob Farm is a versatile and powerful tool for automating loot collection from animals and mobs
@@ -38,6 +49,18 @@ Mob Farm for efficient use.
 
 *For more information, check out the [Mob Farm Page](Mob-Farm).*
 
+## ⚙️ [Mob Farm Processing](Mob-Farm-Processing)
+
+A detailed guide on how the Mob Farm processes captured mobs and generates loot, including the
+item buffer system, processing cycles, and configuration options.
+
+- **Processing Cycle**: Understand the multi-stage loot generation pipeline.
+- **Item Buffer System**: Learn how the buffer prevents item loss when output slots are full.
+- **Configuration**: Fine-tune processing speed, buffer size, and overflow behavior.
+- **Troubleshooting**: Solutions for common issues like full output slots or voided items.
+
+*For more information, check out the [Mob Farm Processing Page](Mob-Farm-Processing).*
+
 ## 🕸️ [Mob Capture Items](Mob-Catcher)
 
 Mob Capture Items offer players different ways to capture mobs based on health, size, and
@@ -48,13 +71,27 @@ boss-like entities.
 - **Ironbound Containment Cage**: A strong containment item, perfect for capturing larger mobs with
   specific health requirements.
 - **Mystic Binding Crystal**: An end-game capture item for very large or unique mobs.
+- **Void Binding Chain**: A legendary capture tool for the largest and most powerful creatures.
 - **Creative Mob Catcher**: An unlimited-use tool for creative and administrative tasks, bypassing
   all capture requirements.
 
-*Visit the [Mob Capture Items Page](Mob-Catcher) to explore each item’s properties and usage.*
+*Visit the [Mob Capture Items Page](Mob-Catcher) to explore each item's properties and
+usage.*
 
-This Wiki serves as your go-to resource for mastering the Easy Mob Farm Mod. Each section is packed
-with valuable details, configuration tips, and practical insights to help you make the most out of
-your mob farming adventures in Minecraft!
+## 🧩 [Mod Support & Mod Pack Support](Mod-Support-and-Mod-Pack-Support)
+
+Easy Mob Farm is designed with compatibility and extensibility in mind. Learn how to add support
+for modded mobs, custom drops, and advanced integrations using datapacks and resource packs.
+
+- **Custom Mob Capture Cards**: Define cards for any mob, including modded entities.
+- **Custom Loot Tables**: Four loot table modes for full control over mob drops.
+- **Special Mod Support**: Built-in integrations for Farmer's Delight, Ice and Fire, Swampier
+  Swamps, and more.
+
+*Visit the [Mod Support Page](Mod-Support-and-Mod-Pack-Support) for details.*
+
+This Wiki serves as your go-to resource for mastering the Easy Mob Farm Mod.
+Each section is packed with valuable details, configuration tips, and practical insights to help
+you make the most out of your mob farming adventures in Minecraft!
 
 [logo]: images/logo_header.png

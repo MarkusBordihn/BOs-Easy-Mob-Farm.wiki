@@ -247,6 +247,15 @@ tier3progressionUpgradeSpeed=6
 speedEnhancementUpgradeSpeed=6
 ```
 
+### Owner Processing Settings
+
+```properties
+# Whether farms only process when the owner is online
+# Default: false
+# Set to true to prevent offline resource accumulation
+progressingRequiresOwnerToBeOnline=false
+```
+
 ### Buffer System Settings
 
 ```properties
@@ -509,17 +518,3 @@ if (configuredAmount > maxAllowed) {
     itemStack.setCount(maxAllowed);
 }
 ```
-
----
-
-## Related Documentation
-
-- [Mob Farm Overview](Mob-Farm.md) - General farm information and types
-- [Custom Loot Tables](Custom-Loot-Tables.md) - Advanced loot customization
-- [Mod Support](Mod-Support-and-Mod-Pack-Support.md) - Integration with other mods
-
----
-
-**Need more help?** Check
-the [GitHub Issues](https://github.com/MarkusBordihn/BOs-Easy-Mob-Farm/issues) or join the community
-discussions!

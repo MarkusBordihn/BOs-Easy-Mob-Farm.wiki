@@ -130,3 +130,19 @@ mobCaptureCardFishingDropDenyList = minecraft:squid, minecraft:turtle
 Please refer to the [Custom Mob Capture Cards](Custom-Mob-Capture-Cards.md) page for detailed
 instructions on how to create custom Mob Capture Cards, including defining properties, creating
 custom models, and integrating them into your modpack or world save.
+
+## 📦 Card Binder
+
+If you have a large collection of Mob Capture Cards, the **Card Binder** is the perfect tool to
+keep them organized. It provides **250 dedicated slots** for storing and managing your cards in a
+single portable item.
+
+*For full details, visit the [Card Binder Page](Card-Binder).*
+
+## 💡 Additional Tips
+
+- **Automatic Ejection**: Mob Farms will automatically eject invalid Mob Capture Cards. If a card
+  does not match the expected format or has become corrupted, it will be returned to the player
+  instead of blocking the farm.
+- **Foil Cards**: There is a configurable chance for mobs to drop special **Foil Mob Capture Cards**
+  with a shimmering effect, indicating a rare variant.
