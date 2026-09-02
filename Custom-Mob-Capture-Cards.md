@@ -4,11 +4,11 @@ Starting with **Easy Mob Farm version 10.x**, the way custom Mob Capture Cards a
 *completely changed**.
 
 The old system, which used `.cfg` files in the `config/easy_mob_farm/` directory, is **no longer
-supported** as of **mod version 10.x**.
-Instead, the mod now uses **data packs** and **resource packs** to define custom cards.
+supported** as of **mod version 10.x**. Instead, the mod now uses **data packs** and **resource
+packs** to define custom cards.
 
-This new system is more flexible, future-proof, and allows you to add support for any entity (
-including modded mobs), custom visuals, and more detailed settings.
+This new system is more flexible, future-proof, and allows you to add support for any entity
+(including modded mobs), custom visuals, and more detailed settings.
 
 ## 🧰 How to Create a Custom Mob Capture Card (Step-by-Step)
 
@@ -61,12 +61,12 @@ corresponding mob behave, how it looks, and other specific settings.
 
 | Field                       | Required | Description                                                                                                                     |
 |-----------------------------|----------|---------------------------------------------------------------------------------------------------------------------------------|
-| `entity`                    | ✅ Yes    | The registry name of the mob (e.g. `minecraft:zombie`)                                                                          |
-| `model`                     | ✅ Yes    | Resource location for the custom model (points to a model JSON in the resource pack)                                            |
-| `rarity`                    | ✅ Yes    | Can be `common`, `uncommon`, `rare`, or `epic`                                                                                  |
-| `scale`                     | ❌ No     | Optional scale for mob rendering on the card (default is `1.0`)                                                                 |
-| `requires_killed_by_player` | ❌ No     | Adds a note that the drop requires the mob to be killed by a player                                                             |
-| `requires_animation_tick`   | ❌ No     | Enables animation ticks, which requires more resources and should only be used for models that don't render correctly otherwise |
+| `entity`                    | ✅ Yes   | The registry name of the mob (e.g. `minecraft:zombie`)                                                                          |
+| `model`                     | ✅ Yes   | Resource location for the custom model (points to a model JSON in the resource pack)                                            |
+| `rarity`                    | ✅ Yes   | Can be `common`, `uncommon`, `rare`, or `epic`                                                                                  |
+| `scale`                     | ❌ No    | Optional scale for mob rendering on the card (default is `1.0`)                                                                 |
+| `requires_killed_by_player` | ❌ No    | Adds a note that the drop requires the mob to be killed by a player                                                             |
+| `requires_animation_tick`   | ❌ No    | Enables animation ticks, which requires more resources and should only be used for models that don't render correctly otherwise |
 
 ### 🎨 Step 2: Create a Resource Pack
 

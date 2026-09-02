@@ -51,11 +51,10 @@ boss-like entities.
 - **Creative Mob Catcher**: An unlimited-use tool for creative and administrative tasks, bypassing
   all capture requirements.
 
-*Visit the [Mob Capture Items Page](Mob-Catcher) to explore each item’s properties and
-usage.*
+*Visit the [Mob Capture Items Page](Mob-Catcher) to explore each item’s properties and usage.*
 
-This Wiki serves as your go-to resource for mastering the Easy Mob Farm Mod.
-Each section is packed with valuable details, configuration tips, and practical insights to help
-you make the most out of your mob farming adventures in Minecraft!
+This Wiki serves as your go-to resource for mastering the Easy Mob Farm Mod. Each section is packed
+with valuable details, configuration tips, and practical insights to help you make the most out of
+your mob farming adventures in Minecraft!
 
 [logo]: images/logo_header.png

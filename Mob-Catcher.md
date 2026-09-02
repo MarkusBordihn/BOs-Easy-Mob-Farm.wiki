@@ -5,9 +5,8 @@ size, and item durability. Each Mob Capture Item is tailored for different mob t
 strategies, making them essential tools in mob farming and management.
 
 Mob Capture recipes can be disabled via the configuration, allowing players to exclusively use Mob
-Capture Cards to collect mobs.
-This adds an extra layer of customization for server administrators and players who prefer a more
-streamlined or challenging gameplay experience.
+Capture Cards to collect mobs. This adds an extra layer of customization for server administrators
+and players who prefer a more streamlined or challenging gameplay experience.
 
 ## 📦 List of Mob Catcher Items
 
@@ -33,9 +32,9 @@ to mid-game.
 - **Item ID**: `enduring_capture_net`
 - **Max Durability**: 64
 - **Capture Requirements**:
-    - **Required Health**: Mob must be at 50% health or below.
-    - **Max Entity Height**: 1.4 blocks
-    - **Max Entity Width**: 0.9 blocks
+  - **Required Health**: Mob must be at 50% health or below.
+  - **Max Entity Height**: 1.4 blocks
+  - **Max Entity Width**: 0.9 blocks
 
 > **Tip**: Use the Enduring Capture Net for capturing smaller passive or hostile mobs within these
 > size constraints.
@@ -57,9 +56,9 @@ larger mobs but requires the target to be at low health.
 - **Item ID**: `ironbound_containment_cage`
 - **Max Durability**: 32
 - **Capture Requirements**:
-    - **Required Health**: Mob must be at 25% health or below.
-    - **Max Entity Height**: 2.0 blocks
-    - **Max Entity Width**: 1.5 blocks
+  - **Required Health**: Mob must be at 25% health or below.
+  - **Max Entity Height**: 2.0 blocks
+  - **Max Entity Width**: 1.5 blocks
 
 > **Tip**: Use this cage for capturing larger mobs with a significant health reduction requirement.
 > Great for mid- to high-level mob capturing needs.
@@ -81,9 +80,9 @@ its large size allowance and low health requirement.
 - **Item ID**: `mystic_binding_crystal`
 - **Max Durability**: 32
 - **Capture Requirements**:
-    - **Required Health**: Mob must be at 25% health or below.
-    - **Max Entity Height**: 4.0 blocks
-    - **Max Entity Width**: 3.0 blocks
+  - **Required Health**: Mob must be at 25% health or below.
+  - **Max Entity Height**: 4.0 blocks
+  - **Max Entity Width**: 3.0 blocks
 
 > **Tip**: The Mystic Binding Crystal is perfect for capturing massive mobs or special boss-like
 > entities. Due to its size limits, it can handle mobs that other capture items cannot.
@@ -93,9 +92,8 @@ its large size allowance and low health requirement.
 ![Void Binding Chain](images/void_binding_chain.png)
 
 The **Void Binding Chain** is a legendary capture tool forged with void energy, designed to subdue
-the largest and most powerful creatures in existence.
-This item is tailored for end-game players who need to capture colossal mobs or bosses that surpass
-ordinary size limits.
+the largest and most powerful creatures in existence. This item is tailored for end-game players who
+need to capture colossal mobs or bosses that surpass ordinary size limits.
 
 <details>
   <summary>Crafting Recipe</summary>
@@ -106,9 +104,9 @@ ordinary size limits.
 - **Item ID**: `void_binding_chain`
 - **Max Durability**: 16
 - **Capture Requirements**:
-    - **Required Health**: Mob must be at 10% health or below.
-    - **Max Entity Height**: 6.0 blocks
-    - **Max Entity Width**: 4.0 blocks
+  - **Required Health**: Mob must be at 10% health or below.
+  - **Max Entity Height**: 6.0 blocks
+  - **Max Entity Width**: 4.0 blocks
 
 > **Tip**: Use the Void Binding Chain strategically to capture massive mobs like the Netherite
 > Monstrosity. Its durability is limited, so plan your captures carefully!
@@ -118,17 +116,16 @@ ordinary size limits.
 ![Creative Mob Catcher](images/creative_mob_catcher.png)
 
 The **Creative Mob Catcher** is an unlimited-use capture item intended for creative mode or
-administrative purposes.
-It bypasses all capture requirements, allowing players to instantly capture any mob without
-restrictions.
+administrative purposes. It bypasses all capture requirements, allowing players to instantly capture
+any mob without restrictions.
 
 - **Item ID**: `creative_mob_catcher`
 - **Max Durability**: Unlimited
 - **Capture Requirements**:
-    - **Required Health**: No health requirement.
-    - **Max Entity Height**: No height limit.
-    - **Max Entity Width**: No width limit.
-    - **Durability Cost**: None
+  - **Required Health**: No health requirement.
+  - **Max Entity Height**: No height limit.
+  - **Max Entity Width**: No width limit.
+  - **Durability Cost**: None
 
 > **Note**: This item is available only in creative mode or through administrative commands and is
 > perfect for map creators or administrators needing to manage mobs freely.
@@ -137,16 +134,15 @@ restrictions.
 
 1. **Equip the Mob Catcher Item** of your choice.
 2. **Right-click** on a mob to attempt capture.
-    - The mob’s health and size must meet the item’s requirements.
+  - The mob’s health and size must meet the item’s requirements.
 3. **Check Durability**: If the item has durability, each capture attempt will consume durability
    based on the item’s specifications.
 
 ## 📜 Mob Catcher Configuration Settings
 
 The **Mob Catcher Configuration** file allows players and server administrators to customize various
-settings for each Mob Catcher.
-From enabling or disabling specific recipes to fine-tuning capture parameters, this file offers
-flexibility to suit different gameplay styles.
+settings for each Mob Catcher. From enabling or disabling specific recipes to fine-tuning capture
+parameters, this file offers flexibility to suit different gameplay styles.
 
 📁 **File Location:**  
 `config/easy_mob_farm/mob_catcher.cfg`
@@ -157,8 +153,8 @@ Each Mob Catcher has its own configurable options, including:
 
 - **Allow and Deny Lists:**  
   Define which mobs can or cannot be captured by specific Mob Catchers.
-    - Adding mobs to the `AllowList` denies all others by default.
-    - Mobs on the `AllowList` can be captured even if they exceed size limits.
+  - Adding mobs to the `AllowList` denies all others by default.
+  - Mobs on the `AllowList` can be captured even if they exceed size limits.
 
   **Examples:**
   ```plaintext
@@ -168,9 +164,9 @@ Each Mob Catcher has its own configurable options, including:
 
 - **Capture Limits:**  
   Specify maximum size limits for mobs to be captured, including:
-    - `MaxEntityHeightToCapture`
-    - `MaxEntityWidthToCapture`
-    - `RequiredHealthPercentageToCapture` – The minimum health percentage required for capture.
+  - `MaxEntityHeightToCapture`
+  - `MaxEntityWidthToCapture`
+  - `RequiredHealthPercentageToCapture` – The minimum health percentage required for capture.
 
 - **Durability:**  
   Each Mob Catcher has a durability value indicating how many uses it has before breaking.  

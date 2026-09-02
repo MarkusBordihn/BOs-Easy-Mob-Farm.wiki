@@ -224,9 +224,9 @@ When a **frog is processed inside a Mob Farm**, it has a **2.5% chance** to drop
 * **Warm Frog** → Warm Frog Catalyst
 * **Cold Frog** → Cold Frog Catalyst
 
-Once you’ve obtained a Frog Catalyst, you can combine it with a **Magma Cube** in any Mob Farm.
-This triggers a special processing interaction that results in one or more **Frog Lights**,
-depending on the frog type and catalyst used.
+Once you’ve obtained a Frog Catalyst, you can combine it with a **Magma Cube** in any Mob Farm. This
+triggers a special processing interaction that results in one or more **Frog Lights**, depending on
+the frog type and catalyst used.
 
 > ✅ This feature works in all vanilla-compatible Mob Farms and does **not** require additional setup
 > or configuration.
@@ -381,25 +381,23 @@ specific needs.
 ![Lucky Drop Farm](images/lucky_drop_farm.png)
 
 The Lucky Drop Farm is a one-of-a-kind Mob Farm that specializes in generating rare and valuable
-drops.
-However, it comes with a twist: There’s a 5% chance the mob might break free!
+drops. However, it comes with a twist: There’s a 5% chance the mob might break free!
 
 The rarity of the drops is influenced by both the mob’s rarity and the farm’s tier, making it an
 excellent choice for adventurous players looking to maximize their rewards.
 
-⚠️ Warning: The Lucky Drop Farm is a high-risk, high-reward setup.
-Careful planning and management are essential to make the most of its powerful potential
-while avoiding surprises! 🎲
+⚠️ Warning: The Lucky Drop Farm is a high-risk, high-reward setup. Careful planning and management
+are essential to make the most of its powerful potential while avoiding surprises! 🎲
 
 <details>
     <summary>Configuration</summary>
 
-The Lucky Drop Farm can be customized to suit your playstyle and preferences.
-Adjust the settings in the `mob_farm.cfg` configuration file under `luckyDropFarmLuckPercentage` to
-fine-tune the farm’s behavior.
+The Lucky Drop Farm can be customized to suit your playstyle and preferences. Adjust the settings in
+the `mob_farm.cfg` configuration file under `luckyDropFarmLuckPercentage` to fine-tune the farm’s
+behavior.
 
-A value of `100` means the farm will always succeed, while lower values like `95` introduce a
-5% chance of failure.
+A value of `100` means the farm will always succeed, while lower values like `95` introduce a 5%
+chance of failure.
 </details>
 
 ## 🔄 Automation
@@ -448,6 +446,5 @@ To summon a Jungle-themed Mob Farm at Tier 1, use:
 /give @p easy_mob_farm:jungle_farm[easy_mob_farm:mob_farm_data={tierLevel:"tier_1"}]
 ```
 
-This command grants the player a Jungle Mob Farm with a basic Tier 1 design.
-Adjust the `TierLevel` and `CustomModelData` values to get higher-tier versions or different model
-appearances.
+This command grants the player a Jungle Mob Farm with a basic Tier 1 design. Adjust the `TierLevel`
+and `CustomModelData` values to get higher-tier versions or different model appearances.

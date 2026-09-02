@@ -1,26 +1,26 @@
 # 🧩 Mob Support and Mod Pack Support
 
-**Easy Mob Farm** is designed with compatibility and extensibility in mind.
-Whether you're adding support for a few custom mobs or building a full modpack, you can integrate
-new creatures, visuals, and loot using standard **data packs** and **resource packs** – often
-without changing the mod itself.
+**Easy Mob Farm** is designed with compatibility and extensibility in mind. Whether you're adding
+support for a few custom mobs or building a full modpack, you can integrate new creatures, visuals,
+and loot using standard **data packs** and **resource packs** – often without changing the mod
+itself.
 
 This page explains how to add support for modded mobs, custom drops, and advanced integrations.
 
 ## 🃏 Custom Mob Capture Cards
 
-You can define custom **Mob Capture Cards** for any mob, including those added by other mods.
-Cards can have different rarities, custom models, sizes, and even special conditions such as player
-kills or animation states.
+You can define custom **Mob Capture Cards** for any mob, including those added by other mods. Cards
+can have different rarities, custom models, sizes, and even special conditions such as player kills
+or animation states.
 
 📄 Learn more here:
 ➡️ [Custom Mob Cards](Custom-Mob-Capture-Cards)
 
 ## 🎁 Custom Loot Tables
 
-Easy Mob Farm supports standard Minecraft loot tables for captured mobs.
-This makes it easy to change what mobs drop — whether it's vanilla or modded mobs — by adding simple
-JSON files to your data pack.
+Easy Mob Farm supports standard Minecraft loot tables for captured mobs. This makes it easy to
+change what mobs drop — whether it's vanilla or modded mobs — by adding simple JSON files to your
+data pack.
 
 📄 Learn more here:
 ➡️ [Custom Loot Tables](Custom-Loot-Tables)
