@@ -236,13 +236,11 @@ All settings are in `config/easy_mob_farm/mob_farm.cfg`:
 # Default: 6000 (5 minutes)
 # Lower = faster processing, higher = slower
 farmProgressingTime=6000
-
 # Tier progression speed bonuses
 tier0progressionUpgradeSpeed=0
 tier1progressionUpgradeSpeed=2
 tier2progressionUpgradeSpeed=4
 tier3progressionUpgradeSpeed=6
-
 # Speed enhancement upgrade bonus
 speedEnhancementUpgradeSpeed=6
 ```
@@ -263,17 +261,14 @@ progressingRequiresOwnerToBeOnline=false
 # Default: true
 # Set to false to disable buffer (items may be lost/voided)
 enableItemBuffer=true
-
 # Maximum number of items that can be buffered
 # Default: 128
 # Higher values = more temporary storage, more memory usage
 maxBufferSize=128
-
 # Ticks between buffer processing attempts
 # Default: 20 (1 second)
 # Lower = faster buffer clearing, higher = less frequent processing
 bufferProcessInterval=20
-
 # Drop items to world when buffer is full
 # Default: false (items are voided instead)
 # WARNING: true may cause lag with many item entities
@@ -304,24 +299,28 @@ maxBonusDropMultiplier=100
 **Solutions:**
 
 1. **Check Output Slots:**
-  - Are all output slots full?
-  - Add more slot upgrade items (up to 27 total slots)
-  - Connect hoppers/pipes to extract items faster
+
+- Are all output slots full?
+- Add more slot upgrade items (up to 27 total slots)
+- Connect hoppers/pipes to extract items faster
 
 2. **Check Buffer:**
-  - Buffer may be full (128 items by default)
-  - Increase `maxBufferSize` if using high-output farms
-  - Check extraction system is working
+
+- Buffer may be full (128 items by default)
+- Increase `maxBufferSize` if using high-output farms
+- Check extraction system is working
 
 3. **Check Logs:**
    ```
    [WARN] Buffer full at (x, y, z), voiding items
    ```
-  - Items are being deleted - increase buffer size or improve extraction
+
+- Items are being deleted - increase buffer size or improve extraction
 
 4. **Temporary Fix:**
-  - Remove items manually from output slots
-  - Farm will resume automatically within 10 seconds (200 ticks)
+
+- Remove items manually from output slots
+- Farm will resume automatically within 10 seconds (200 ticks)
 
 ### Problem: Items Being Voided
 
@@ -344,9 +343,10 @@ maxBonusDropMultiplier=100
    ```
 
 3. **Improve Item Extraction:**
-  - Add more hoppers
-  - Use faster pipes (from other mods)
-  - Add more output slot upgrades
+
+- Add more hoppers
+- Use faster pipes (from other mods)
+- Add more output slot upgrades
 
 4. **Reduce Processing Speed:**
    ```properties
@@ -363,12 +363,14 @@ maxBonusDropMultiplier=100
 **Solutions:**
 
 1. **Upgrade Farm Tier:**
-  - Higher tiers = faster processing
-  - Tier 3 is ~40% faster than Tier 0
+
+- Higher tiers = faster processing
+- Tier 3 is ~40% faster than Tier 0
 
 2. **Add Speed Enhancements:**
-  - Each enhancement adds +6 ticks/second
-  - Up to 6 enhancement slots available
+
+- Each enhancement adds +6 ticks/second
+- Up to 6 enhancement slots available
 
 3. **Adjust Config:**
    ```properties
@@ -376,8 +378,9 @@ maxBonusDropMultiplier=100
    ```
 
 4. **Check for Redstone:**
-  - Farm is disabled if powered by redstone
-  - Remove any adjacent redstone signals
+
+- Farm is disabled if powered by redstone
+- Remove any adjacent redstone signals
 
 ### Problem: Not Getting Bonus Drops
 
@@ -389,22 +392,26 @@ maxBonusDropMultiplier=100
 **Solutions:**
 
 1. **Check Configuration:**
-  - Open `config/easy_mob_farm/mob_farm_bonus.cfg`
-  - Verify entry exists for your farm type + tier + mob
-  - Format: `farm_type::tier::entity = item::amount::chance`
+
+- Open `config/easy_mob_farm/mob_farm_bonus.cfg`
+- Verify entry exists for your farm type + tier + mob
+- Format: `farm_type::tier::entity = item::amount::chance`
 
 2. **Understand Chance:**
-  - Chance is `1 in X`
-  - Lower number = higher probability
-  - Example: `chance=5` means 1 in 5 (20%)
+
+- Chance is `1 in X`
+- Lower number = higher probability
+- Example: `chance=5` means 1 in 5 (20%)
 
 3. **Check Filters:**
-  - Filter items may be blocking bonus drops
-  - Remove filter items to test
+
+- Filter items may be blocking bonus drops
+- Remove filter items to test
 
 4. **Verify Mob Type:**
-  - Farm type must match mob type
-  - Example: Bees only work in Bee Hive Farm
+
+- Farm type must match mob type
+- Example: Bees only work in Bee Hive Farm
 
 ### Problem: Buffer Not Working
 
@@ -422,17 +429,20 @@ maxBonusDropMultiplier=100
    ```
 
 2. **Check Logs:**
-  - Debug mode shows buffer activity
-  - `"adding X to buffer (size: Y/128)"`
+
+- Debug mode shows buffer activity
+- `"adding X to buffer (size: Y/128)"`
 
 3. **Verify Farm Status:**
-  - Buffer only activates when output slots are full
-  - If slots have space, items go directly to slots (bypassing buffer)
+
+- Buffer only activates when output slots are full
+- If slots have space, items go directly to slots (bypassing buffer)
 
 4. **Test Setup:**
-  - Fill all output slots manually
-  - Let farm process once
-  - Check logs for buffer messages
+
+- Fill all output slots manually
+- Let farm process once
+- Check logs for buffer messages
 
 ---
 
@@ -441,42 +451,49 @@ maxBonusDropMultiplier=100
 ### For Large-Scale Farms (10+ farms)
 
 1. **Stagger Processing Delays:**
-  - Farms automatically randomize their processing tick to avoid simultaneous processing
-  - Spreads server load across ticks
+
+- Farms automatically randomize their processing tick to avoid simultaneous processing
+- Spreads server load across ticks
 
 2. **Optimize Buffer Size:**
-  - Larger buffers = less item loss
-  - But more memory usage
-  - Recommended: 256-1024 per farm
+
+- Larger buffers = less item loss
+- But more memory usage
+- Recommended: 256-1024 per farm
 
 3. **Use Efficient Extraction:**
-  - Avoid item entities (keep `dropItemsToWorldWhenBufferFull=false`)
-  - Use direct pipe connections
-  - Consider bulk storage systems
+
+- Avoid item entities (keep `dropItemsToWorldWhenBufferFull=false`)
+- Use direct pipe connections
+- Consider bulk storage systems
 
 4. **Adjust Processing Time:**
-  - Longer cycles = less frequent processing
-  - Reduces server overhead
-  - Balance with desired output rate
+
+- Longer cycles = less frequent processing
+- Reduces server overhead
+- Balance with desired output rate
 
 ### For Modded Environments
 
 1. **High-Capacity Storage Mods:**
-  - Refined Storage
-  - Applied Energistics 2
-  - Functional Storage
-  - Can handle extreme drop rates
+
+- Refined Storage
+- Applied Energistics 2
+- Functional Storage
+- Can handle extreme drop rates
 
 2. **Fast Transport:**
-  - LaserIO
-  - XNet
-  - Integrated Dynamics
-  - Extract items faster than buffer fills
+
+- LaserIO
+- XNet
+- Integrated Dynamics
+- Extract items faster than buffer fills
 
 3. **Stack Size Mods:**
-  - If using stack size multipliers
-  - Increase `maxBonusDropMultiplier` accordingly
-  - Example: 64x stacks → set to 6400
+
+- If using stack size multipliers
+- Increase `maxBonusDropMultiplier` accordingly
+- Example: 64x stacks → set to 6400
 
 ---
 

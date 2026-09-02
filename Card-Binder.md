@@ -1,7 +1,7 @@
 # 📦 Card Binder
 
-The Card Binder is a portable storage item that allows players to **organize and store up to 250
-Mob Capture Cards** in a single, convenient inventory. It is ideal for players who collect many
+The Card Binder is a portable storage item that allows players to **organize and store up to 250 Mob
+Capture Cards** in a single, convenient inventory. It is ideal for players who collect many
 different cards and want to keep them sorted without using up valuable chest space.
 
 ![Card Binder](images/card_binder.png)
@@ -35,12 +35,12 @@ To obtain a Card Binder directly in-game, you can use the `/give` command:
 ## 💡 Tips
 
 - Use the Card Binder to quickly swap between different mob cards for your Mob Farms.
-- The Card Binder is perfect for modpack creators and server administrators who need to manage
-  large collections of custom and standard mob cards.
+- The Card Binder is perfect for modpack creators and server administrators who need to manage large
+  collections of custom and standard mob cards.
 - Cards stored in the Card Binder retain all their properties, including mob type, rarity, and
   special variants.
-- The tooltip on the Card Binder always shows how many cards are currently stored, making it easy
-  to keep track of your collection at a glance.
+- The tooltip on the Card Binder always shows how many cards are currently stored, making it easy to
+  keep track of your collection at a glance.
 
 ## 🔗 Related
 

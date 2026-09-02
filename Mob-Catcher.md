@@ -133,8 +133,8 @@ any mob without restrictions.
 ## 🛠️ Usage Instructions
 
 1. **Equip the Mob Catcher Item** of your choice.
-2. **Right-click** on a mob to attempt capture.
-  - The mob’s health and size must meet the item’s requirements.
+2. **Right-click** on a mob to attempt capture. The mob’s health and size must meet the item’s
+   requirements.
 3. **Check Durability**: If the item has durability, each capture attempt will consume durability
    based on the item’s specifications.
 

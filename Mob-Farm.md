@@ -32,16 +32,16 @@ faster and more productive your farm becomes!
 <details>
   <summary>Tier Progression Configuration</summary>
 
-By default, players can craft any tier directly. To enforce a logical upgrade path
-(Tier 0 → Tier 1 → Tier 2 → Tier 3), enable the following setting in
+By default, players can craft any tier directly. To enforce a logical upgrade path (Tier 0 → Tier
+1 → Tier 2 → Tier 3), enable the following setting in
 `config/easy_mob_farm/mob_farm.cfg`:
 
 ```properties
 enforceLogicalTierProgression=true
 ```
 
-Additionally, existing Mob Farm blocks can be **upgraded in-place** to a higher tier using
-upgrade recipes, without needing to break and rebuild the farm. This feature can be toggled with:
+Additionally, existing Mob Farm blocks can be **upgraded in-place** to a higher tier using upgrade
+recipes, without needing to break and rebuild the farm. This feature can be toggled with:
 
 ```properties
 enableMobFarmUpgradeRecipes=true
@@ -278,9 +278,9 @@ This video demonstrates the entire Frog Catalyst system, including:
 
 ### ⚙️ Enhancement Configuration
 
-Each enhancement can be individually **enabled or disabled** and its power can be fine-tuned
-through the `config/easy_mob_farm/mob_farm.cfg` configuration file. Disabling an enhancement
-hides its crafting recipe and prevents it from being used.
+Each enhancement can be individually **enabled or disabled** and its power can be fine-tuned through
+the `config/easy_mob_farm/mob_farm.cfg` configuration file. Disabling an enhancement hides its
+crafting recipe and prevents it from being used.
 
 **Enable/Disable Settings:**
 
@@ -487,8 +487,8 @@ mods. Extraction works from the **bottom and sides** of the farm block.
 
 ### 👤 Owner-Based Processing
 
-Optionally, farms can be configured to **only process when the owner is online**. This can be
-useful for servers that want to prevent offline resource accumulation.
+Optionally, farms can be configured to **only process when the owner is online**. This can be useful
+for servers that want to prevent offline resource accumulation.
 
 ```properties
 progressingRequiresOwnerToBeOnline=false

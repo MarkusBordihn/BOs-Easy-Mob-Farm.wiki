@@ -51,8 +51,8 @@ Mob Farm for efficient use.
 
 ## ⚙️ [Mob Farm Processing](Mob-Farm-Processing)
 
-A detailed guide on how the Mob Farm processes captured mobs and generates loot, including the
-item buffer system, processing cycles, and configuration options.
+A detailed guide on how the Mob Farm processes captured mobs and generates loot, including the item
+buffer system, processing cycles, and configuration options.
 
 - **Processing Cycle**: Understand the multi-stage loot generation pipeline.
 - **Item Buffer System**: Learn how the buffer prevents item loss when output slots are full.
@@ -75,13 +75,12 @@ boss-like entities.
 - **Creative Mob Catcher**: An unlimited-use tool for creative and administrative tasks, bypassing
   all capture requirements.
 
-*Visit the [Mob Capture Items Page](Mob-Catcher) to explore each item's properties and
-usage.*
+*Visit the [Mob Capture Items Page](Mob-Catcher) to explore each item's properties and usage.*
 
 ## 🧩 [Mod Support & Mod Pack Support](Mod-Support-and-Mod-Pack-Support)
 
-Easy Mob Farm is designed with compatibility and extensibility in mind. Learn how to add support
-for modded mobs, custom drops, and advanced integrations using datapacks and resource packs.
+Easy Mob Farm is designed with compatibility and extensibility in mind. Learn how to add support for
+modded mobs, custom drops, and advanced integrations using datapacks and resource packs.
 
 - **Custom Mob Capture Cards**: Define cards for any mob, including modded entities.
 - **Custom Loot Tables**: Four loot table modes for full control over mob drops.
@@ -90,8 +89,8 @@ for modded mobs, custom drops, and advanced integrations using datapacks and res
 
 *Visit the [Mod Support Page](Mod-Support-and-Mod-Pack-Support) for details.*
 
-This Wiki serves as your go-to resource for mastering the Easy Mob Farm Mod.
-Each section is packed with valuable details, configuration tips, and practical insights to help
-you make the most out of your mob farming adventures in Minecraft!
+This Wiki serves as your go-to resource for mastering the Easy Mob Farm Mod. Each section is packed
+with valuable details, configuration tips, and practical insights to help you make the most out of
+your mob farming adventures in Minecraft!
 
 [logo]: images/logo_header.png

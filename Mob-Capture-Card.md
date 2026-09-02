@@ -133,9 +133,9 @@ custom models, and integrating them into your modpack or world save.
 
 ## 📦 Card Binder
 
-If you have a large collection of Mob Capture Cards, the **Card Binder** is the perfect tool to
-keep them organized. It provides **250 dedicated slots** for storing and managing your cards in a
-single portable item.
+If you have a large collection of Mob Capture Cards, the **Card Binder** is the perfect tool to keep
+them organized. It provides **250 dedicated slots** for storing and managing your cards in a single
+portable item.
 
 *For full details, visit the [Card Binder Page](Card-Binder).*
 
