@@ -28,6 +28,26 @@ Optional properties may include:
 - **Color**: Color variant of the captured mob.
 - **Variant**: Special variant of the mob (e.g., Husk, Stray, etc.).
 
+### 🧱 Stacking
+
+Mob Capture Cards **stack** as long as they describe the same mob. Individual mob data such as
+health, attributes, owner or a custom name is removed when the card is created, while properties
+that change the mob itself are kept: color, variant, baby state and a non-empty mob inventory.
+
+Cards created with older versions are cleaned up once when they are held in an inventory, so they
+stack with newly created cards. Both behaviors can be adjusted in `mob_capture_card.cfg`:
+
+```properties
+# Clean up cards from older versions on load
+upgradeExistingMobCaptureCards=true
+
+# Extra mob data tags to remove, for mobs from other mods
+additionalCardTagsToRemove=SomeModTimer,SomeModRandomSeed
+```
+
+> 💡 If cards of a modded mob still refuse to stack, the mod stores extra data on the entity. Add
+> the corresponding tag names to `additionalCardTagsToRemove`.
+
 ## 📦 Loot and Drops
 
 Mob Capture Cards can be obtained through various methods, including:

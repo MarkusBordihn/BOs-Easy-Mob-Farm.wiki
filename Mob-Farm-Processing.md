@@ -35,21 +35,27 @@ environments.
 Every tick (20 times per second), the farm checks its current status:
 
 ```
-┌─────────────────────────────────────┐
-│ Is Redstone Power Active?           │
-├─────────────────────────────────────┤
-│ Yes → Status: DISABLED              │
-│ No  → Continue to next check        │
-└─────────────────────────────────────┘
+┌─────────────────────────────────────────────────┐
+│ Does the redstone mode allow processing?        │
+├─────────────────────────────────────────────────┤
+│ Disabled by signal + signal → Status: DISABLED  │
+│ Enabled by signal + no signal → Status: DISABLED│
+│ Signal ignored → Continue to next check         │
+└─────────────────────────────────────────────────┘
 ```
+
+The redstone mode is set per farm in the farm screen, see
+[Redstone Control](Mob-Farm#-redstone-control).
 
 **States:**
 
-- **DISABLED** - Farm is powered by redstone, no processing occurs
+- **DISABLED** - Processing is blocked by the redstone mode, no processing occurs
 - **IDLE** - No captured mob or waiting to start
 - **WORKING** - Actively processing
 - **PROCESSING** - Generating loot drops
 - **FULL** - Output slots and buffer are completely full
+- **INVALID CARD** - The inserted capture card cannot be used, see
+  [Unusable Capture Cards](#problem-farm-shows-invalid-mob-capture-card)
 
 ### Step 2: Progress Accumulation
 
@@ -321,6 +327,29 @@ maxBonusDropMultiplier=100
 
 - Remove items manually from output slots
 - Farm will resume automatically within 10 seconds (200 ticks)
+
+### Problem: Farm Shows "Invalid Mob Capture Card"
+
+**Symptoms:**
+
+- Status indicator shows "Invalid mob capture card, please remove it!"
+- The card stays in the mob slot, but no loot is produced
+
+**Solutions:**
+
+1. **Check the mob of the card:**
+
+- The mob belongs to a mod that is no longer installed
+- The card definition was removed from a data pack
+
+2. **Reinstall the missing mod or data pack:**
+
+- The farm continues with the same card as soon as the mob is available again
+
+3. **Remove the card:**
+
+- Unusable cards stay in the farm instead of being dropped, so they are not lost when a mod is
+  removed temporarily. Take the card out to use another one.
 
 ### Problem: Items Being Voided
 

@@ -25,6 +25,19 @@ data pack.
 📄 Learn more here:
 ➡️ [Custom Loot Tables](Custom-Loot-Tables)
 
+## 🔍 JEI Integration
+
+With **JEI** installed, Easy Mob Farm adds a **Mob Farm** category that shows the same loot drop
+overview as the farm screen:
+
+* Look up any **Mob Capture Card** to see the drops of that mob
+* Every **Mob Farm** block is a catalyst for the category
+* The entries list the **bonus drops** of the matching farm and the enhancement hints
+* Crafting recipes for farms, templates, enhancements and upgrades are shown as usual
+
+> 💡 The loot previews are calculated in the background and cached for a day. Right after the first
+> start, some entries can still show *"Loot drops are still being calculated"*.
+
 ## 🧪 Special Mod Support
 
 While most integrations can be done without modifying Easy Mob Farm itself, the mod also includes *

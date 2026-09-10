@@ -45,6 +45,7 @@ Mob Farm for efficient use.
 - **Setup**: Step-by-step instructions to place and use your Mob Farm effectively.
 - **Upgrades**: A guide to various upgrades, including enhancements for loot, speed, and special
   filters.
+- **Screen Themes**: Seven different looks for the farm screen, switchable directly in the GUI.
 - **Automation**: Tips on using redstone and hoppers for full automation of your Mob Farm setup.
 
 *For more information, check out the [Mob Farm Page](Mob-Farm).*
@@ -84,10 +85,22 @@ modded mobs, custom drops, and advanced integrations using datapacks and resourc
 
 - **Custom Mob Capture Cards**: Define cards for any mob, including modded entities.
 - **Custom Loot Tables**: Four loot table modes for full control over mob drops.
+- **JEI Integration**: A dedicated "Mob Farm" category with the loot drops of every capture card.
 - **Special Mod Support**: Built-in integrations for Farmer's Delight, Ice and Fire, Swampier
   Swamps, and more.
 
 *Visit the [Mod Support Page](Mod-Support-and-Mod-Pack-Support) for details.*
+
+## 🏆 [Advancements](Advancements)
+
+The mod comes with its own advancement tab that guides you from your first template to a fully
+upgraded farm setup.
+
+- **Advancement Tree**: See how the twelve advancements build on each other.
+- **Requirements**: Learn what exactly triggers each advancement.
+- **Mod Packs**: Notes on overwriting or disabling the advancements with a data pack.
+
+*Visit the [Advancements Page](Advancements) for details.*
 
 This Wiki serves as your go-to resource for mastering the Easy Mob Farm Mod. Each section is packed
 with valuable details, configuration tips, and practical insights to help you make the most out of
