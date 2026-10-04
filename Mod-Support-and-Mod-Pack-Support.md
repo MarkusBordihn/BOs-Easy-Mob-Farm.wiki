@@ -66,3 +66,17 @@ When used alongside the mod [**Swampier Swamps
 #### ▶️ Feature Video (embedded):
 
 [![Frog Light Showcase](https://img.youtube.com/vi/69DWXMEBIWA/0.jpg)](https://youtu.be/69DWXMEBIWA?start=173)
+
+### 🐔 Chicken Variants, Armadillos and *Vanilla Backport*
+
+[**Vanilla Backport**](https://modrinth.com/mod/vanillabackport) brings newer vanilla content back
+to older Minecraft versions, and registers it under the vanilla `minecraft` namespace. When it is
+installed, Easy Mob Farm supports:
+
+* Separate **Mob Capture Cards** for cold, temperate and warm chickens
+* **Blue** and **brown eggs** as bonus drops and from the Egg Collector Enhancement, matching the
+  captured chicken * A **Mob Capture Card** for the Armadillo, with **Armadillo Scutes** as a Desert
+  Farm bonus drop
+
+> ⚠️ **Note:** Without Vanilla Backport these mobs and items do not exist, so the additional cards
+> stay hidden and the Armadillo bonus drop is not added.
