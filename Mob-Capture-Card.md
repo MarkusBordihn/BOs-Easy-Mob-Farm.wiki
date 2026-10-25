@@ -28,6 +28,26 @@ Optional properties may include:
 - **Color**: Color variant of the captured mob.
 - **Variant**: Special variant of the mob (e.g., Husk, Stray, etc.).
 
+### 🧱 Stacking
+
+Mob Capture Cards **stack** as long as they describe the same mob. Individual mob data such as
+health, attributes, owner or a custom name is removed when the card is created, while properties
+that change the mob itself are kept: color, variant, baby state and a non-empty mob inventory.
+
+Cards created with older versions are cleaned up once when they are held in an inventory, so they
+stack with newly created cards. Both behaviors can be adjusted in `mob_capture_card.cfg`:
+
+```properties
+# Clean up cards from older versions on load
+upgradeExistingMobCaptureCards=true
+
+# Extra mob data tags to remove, for mobs from other mods
+additionalCardTagsToRemove=SomeModTimer,SomeModRandomSeed
+```
+
+> 💡 If cards of a modded mob still refuse to stack, the mod stores extra data on the entity. Add
+> the corresponding tag names to `additionalCardTagsToRemove`.
+
 ## 📦 Loot and Drops
 
 Mob Capture Cards can be obtained through various methods, including:
@@ -125,71 +145,24 @@ mobCaptureCardFishingDropAllowList =
 mobCaptureCardFishingDropDenyList = minecraft:squid, minecraft:turtle
 ```
 
-### 🎲 Mob Capture Cards Rarity
-
-In `config/easy_mob_farm/mob_capture_card_rarity.cfg`, you can set the rarity of specific Mob
-Capture Cards.
-
-```toml
-minecraft:cat = COMMON
-minecraft:cave_spider = UNCOMMON
-minecraft:blaze = RARE
-minecraft:ender_dragon = EPIC
-```
-
-- `minecraft:cat=COMMON`: Sets Cat cards to COMMON rarity.
-- `minecraft:cave_spider=UNCOMMON`: Sets Cave Spider cards to UNCOMMON rarity.
-- `minecraft:blaze=RARE`: Sets Blaze cards to RARE rarity.
-- `minecraft:ender_dragon=EPIC`: Sets Ender Dragon cards to EPIC rarity.
-
-*Note:* The configuration file uses the mob's registry name to define rarity and supports custom
-mobs.
-
 ## 🎨 Custom Mob Capture Cards
 
-With `config/easy_mob_farm/mob_capture_card_models.cfg`, you can create custom Mob Capture Cards
-with unique designs. This allows modders, mod pack creators, and content creators to add customized
-cards for different mobs.
+Please refer to the [Custom Mob Capture Cards](Custom-Mob-Capture-Cards.md) page for detailed
+instructions on how to create custom Mob Capture Cards, including defining properties, creating
+custom models, and integrating them into your modpack or world save.
 
-```toml
-minecraft:zombie = easy_mob_farm:item/mob_capture_card/minecraft/zombie
-minecraft:zombie::blue = easy_mob_farm:item/mob_capture_card/minecraft/zombie_blue
-minecraft:zombie::old::blue = easy_mob_farm:item/mob_capture_card/minecraft/zombie_old_blue
-```
+## 📦 Card Binder
 
-**Important:** This functionality is available only up to version 1.21.3. It was removed starting
-with version 1.21.4 and is no longer supported in later versions.
+If you have a large collection of Mob Capture Cards, the **Card Binder** is the perfect tool to keep
+them organized. It provides **250 dedicated slots** for storing and managing your cards in a single
+portable item.
 
-### Formatting Rules
+*For full details, visit the [Card Binder Page](Card-Binder).*
 
-The format for defining custom models is as follows:
+## 💡 Additional Tips
 
-- `<entity_name> = <resource_location>`
-- `<entity_name>::<variant> = <resource_location>`
-- `<entity_name>::<color> = <resource_location>`
-- `<entity_name>::<variant>::<color> = <resource_location>`
-
-The mod tries to load and bake the models for Mob Capture Cards based on this configuration. If the
-model is not found, a default model will be used.
-
-### 🖼️ Custom Mob Capture Card Models
-
-The mod supports simple image-based or custom 3D models for Mob Capture Cards. Models are typically
-defined in `assets/easy_mob_farm/models/mob_capture_card/.../` or any resource pack folder.
-
-#### Example of a Simple Image-Based Model
-
-```json
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "easy_mob_farm:item/mob_capture_card/minecraft/blaze"
-  }
-}
-```
-
-This example file loads the image `blaze.png` from the
-`assets/easy_mob_farm/textures/item/mob_capture_card/minecraft/` folder.
-
-You can share custom Mob Capture Card models with other players via resource packs or similar
-methods.
+- **Automatic Ejection**: Mob Farms will automatically eject invalid Mob Capture Cards. If a card
+  does not match the expected format or has become corrupted, it will be returned to the player
+  instead of blocking the farm.
+- **Foil Cards**: There is a configurable chance for mobs to drop special **Foil Mob Capture Cards**
+  with a shimmering effect, indicating a rare variant.
