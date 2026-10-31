@@ -1,7 +1,7 @@
 # 🐉 Custom Loot Tables for Easy Mob Farm
 
-Easy Mob Farm supports fully customizable loot tables for each captured mob using a *
-*directory-based priority system**.  
+Easy Mob Farm supports fully customizable loot tables for each captured mob using a
+**directory-based priority system**.  
 This allows modpack creators and mod developers to define specific drops for individual mobs with
 fine-grained control over how those drops interact with vanilla loot.
 
@@ -12,19 +12,19 @@ Custom loot tables are organized by **directory name** which determines their be
 ```
 data/easy_mob_farm/loot_tables/entities/
 ├── overwrite/     # Completely replaces vanilla loot (ignores vanilla drops)
-├── priority/      # Uses custom first, falls back to vanilla if custom is empty
+├── priority/      # Adds custom drops before vanilla loot (vanilla is always added)
 ├── bonus/         # Adds extra drops on top of vanilla loot
 └── fallback/      # Only used when vanilla loot table is empty (legacy behavior)
 ```
 
 ### 🎯 Mode Behaviors
 
-| Mode          | Description                                                                   | Use Case                                                        |
-|---------------|-------------------------------------------------------------------------------|-----------------------------------------------------------------|
-| **overwrite** | Uses **only** custom loot table, completely ignoring vanilla drops            | Complete modpack rebalancing, total drop replacement            |
-| **priority**  | Tries custom table **first**, falls back to vanilla if custom returns nothing | Soft overrides that respect vanilla as ultimate fallback        |
-| **bonus**     | **Adds** custom drops to vanilla drops (cumulative)                           | Enhancement without replacement, extra farm-specific rewards    |
-| **fallback**  | Uses custom **only if vanilla is empty** (original behavior)                  | Custom mobs with no vanilla drops (ender dragon, modded bosses) |
+| Mode          | Description                                                        | Use Case                                                        |
+|---------------|--------------------------------------------------------------------|-----------------------------------------------------------------|
+| **overwrite** | Uses **only** custom loot table, completely ignoring vanilla drops | Complete modpack rebalancing, total drop replacement            |
+| **priority**  | Rolls custom table **first**, then **always** adds vanilla drops   | Extra drops that should be listed before vanilla drops          |
+| **bonus**     | **Adds** custom drops to vanilla drops (cumulative)                | Enhancement without replacement, extra farm-specific rewards    |
+| **fallback**  | Uses custom **only if vanilla is empty** (original behavior)       | Custom mobs with no vanilla drops (ender dragon, modded bosses) |
 
 ### 🔄 Execution Order
 
@@ -102,7 +102,8 @@ This **completely replaces** vanilla Ignis drops with a controlled amount (1-3 i
 
 ### Example 2: Priority Mode - Custom Zombie Drops
 
-Try custom drops first, but fall back to vanilla if custom returns nothing:
+Roll custom drops first; the vanilla zombie drops are still added afterwards. To replace the vanilla
+drops instead, use `overwrite/`:
 
 **File:** `data/easy_mob_farm/loot_tables/entities/priority/minecraft/zombie.json`
 
@@ -251,6 +252,26 @@ New: data/easy_mob_farm/loot_tables/entities/fallback/<namespace>/<entity>.json
 Simply move your files into the `fallback/` subdirectory. The old path is still supported with a
 deprecation warning.
 
+## 🔌 Compatibility with Other Loot Mods
+
+Mob farms never kill a mob. Each cycle rolls the mob's **loot table** directly, so only changes made
+to the loot tables themselves reach the farm.
+
+| Changing drops via                                                    | Works in the farm |
+|-----------------------------------------------------------------------|-------------------|
+| Datapack replacing the mob's loot table (`minecraft:entities/zombie`) | ✅ Yes            |
+| Forge Global Loot Modifiers (incl. LootJS / KubeJS on Forge)          | ✅ Yes            |
+| Fabric `LootTableEvents` (modify / replace)                           | ✅ Yes            |
+| Easy Mob Farm `overwrite/`, `priority/`, `bonus/`, `fallback/` tables | ✅ Yes            |
+| Death events such as Forge `LivingDropsEvent` or entity death mixins  | ❌ No             |
+
+If another mod changes drops only when a mob actually dies, the farm cannot see that change. Either
+define the drops with an `overwrite/` or `bonus/` table here, or ask the author of that mod to apply
+its changes through loot tables or loot modifiers.
+
+Loot conditions that need a player kill, like `minecraft:killed_by_player`, only pass while the farm
+has a **Sword** or **Knife Enhancement** installed.
+
 ## 🧩 Troubleshooting
 
 If your custom loot table does not seem to work:
@@ -259,6 +280,8 @@ If your custom loot table does not seem to work:
   `fallback/`)
 * ✅ Ensure the JSON syntax is valid with at least `"type"` and `"pools"`
 * ✅ Check Minecraft logs with debug mode enabled
+* ✅ Drops changed by another mod are missing? See
+  [Compatibility with Other Loot Mods](#-compatibility-with-other-loot-mods)
 
 ### 📋 Log Examples
 

@@ -73,33 +73,36 @@ mobs, and functions.
 
 ## 🌾 Mob Farm Types
 
-Below is a list of all available Mob Farms, each designed for specific environments and mob types:
+Every Mob Farm works with every captured mob. The farm type only decides which mobs get
+[Bonus Drops](#-bonus-drops) on top of their normal loot. The tooltip of a Mob Farm item lists the
+mobs with bonus drops for its tier.
 
-- **🐄 Animal Plains Farm**  
-  *Farm designed for plains animals, perfect for livestock mobs.*
-- **🍯 Bee Hive Farm**  
-  *Specialized farm for bee mobs and honey collection.*
+- **🐄 Animal Plains Farm**
+  *Plains farm with bonus drops for livestock.* Cows, sheep, chickens, pigs.
+- **🍯 Bee Hive Farm**
+  *Bee hive farm with bonus honeycomb from bees.* Bees.
 - **🏜️ Desert Farm**
-  *Farm optimized for desert creatures, suited for arid mobs.*
-- **🌌 End Farm**  
-  *Farm tailored for End mobs, ideal for endermen and shulkers.*
-- **⛏️ Iron Golem Farm**  
-  *Farm tailored for iron golems, ideal for golem creatures.*
-- **🌴 Jungle Farm**  
-  *Ideal for jungle creatures, supporting exotic and tropical mobs.*
-- **🍀 Lucky Drop Farm**  
+  *Desert farm with bonus drops for desert mobs.* Husks, rabbits, camels, armadillos.
+- **🌌 End Farm**
+  *End farm with bonus drops for End mobs.* Endermen, shulkers, endermites.
+- **⛏️ Iron Golem Farm**
+  *Village farm with bonus iron from iron golems.* Iron golems.
+- **🌴 Jungle Farm**
+  *Jungle farm with bonus drops for jungle mobs.* Parrots, pandas, ocelots.
+- **🍀 Lucky Drop Farm**
   *Farm designed for lucky drops, perfect for rare item mobs.*
-- **👹 Monster Plains Cave Farm**  
-  *Focused on plains monsters, including common hostile mobs.*
-- **🔥 Nether Fortress Farm**  
-  *Farm tailored for Nether mobs, ideal for fortress creatures.*
-- **🌋 Nether Wastes Farm**  
-  *Farm for the open Nether, suited for piglins, hoglins and ghasts.*
-- **🌊 Ocean Farm**  
-  *Designed for oceanic creatures, suited for water-based mobs.*
-- **🌾 Swamp Farm**  
-  *Perfect for swamp creatures, supporting marsh-dwelling mobs.*
-- **✨ Creative Mob Farm**  
+- **👹 Monster Plains Cave Farm**
+  *Cave farm with bonus drops for common monsters.* Zombies, skeletons, spiders, creepers.
+- **🔥 Nether Fortress Farm**
+  *Nether fortress farm with bonus drops for fortress mobs.* Blazes, magma cubes, wither skeletons.
+- **🌋 Nether Wastes Farm**
+  *Nether wastes farm with bonus drops for Nether mobs.* Piglins, zombified piglins, hoglins,
+  striders, ghasts.
+- **🌊 Ocean Farm**
+  *Ocean farm with bonus drops for water mobs.* Cod, salmon, squid, guardians.
+- **🌾 Swamp Farm**
+  *Swamp farm with bonus drops for swamp mobs.* Frogs, slimes, witches.
+- **✨ Creative Mob Farm**
   *A maximum-tier farm available in creative mode, perfect for testing and administrative use.*
 
 <details>
@@ -142,8 +145,8 @@ Below is a list of all available Mob Farms, each designed for specific environme
 ![Swamp Farm Recipe](images/recipes/mob_farm/swamp_farm.png)
 </details>
 
-Crafting the right farm for the right environment will maximize your mob farming efficiency and help
-you gather resources faster!
+Putting a mob into the farm type that matches it adds bonus drops and helps you gather resources
+faster!
 
 ## 🛠️ Setting Up the Mob Farm
 
@@ -157,7 +160,8 @@ you gather resources faster!
 5. **Collect Drops** from the output slots as mobs are processed!
 
 > Note: There are no restrictions for which mob could be used in which mob farm.
-> However, there are bonus drops for using the correct mob in the correct mob farm.
+> However, there are bonus drops for using the correct mob in the correct mob farm, and the tooltip
+> of each Mob Farm item lists these mobs.
 > See the [Bonus Drops](#-bonus-drops) section for more information.
 >
 > 💡 **Dimension and biome**: A Mob Farm works in every dimension and biome, and the dimension the
@@ -442,114 +446,58 @@ out!
 The Mob Farm offers a chance to receive bonus drops when processing mobs in the correct mob farm.
 These drops are in addition to the standard loot, providing extra rewards for your farming efforts!
 
-By default, the following bonus drops are available:
-<details>
-    <summary>Show full list</summary>
+By default, the following bonus drops are available. Each bonus drop yields one item.
 
-| Mob Farm                 | Tier | Mob                        | Bonus Drop              | Amount | Chance (every x) |
-|--------------------------|------|----------------------------|-------------------------|--------|------------------|
-| animal_plains_farm       | 0    | minecraft:chicken          | minecraft:egg           | 1      | 20               |
-| animal_plains_farm       | 0    | minecraft:cow              | minecraft:leather       | 1      | 20               |
-| animal_plains_farm       | 0    | minecraft:sheep            | minecraft:white_wool    | 1      | 20               |
-| animal_plains_farm       | 1    | minecraft:chicken          | minecraft:egg           | 1      | 15               |
-| animal_plains_farm       | 1    | minecraft:cow              | minecraft:leather       | 1      | 15               |
-| animal_plains_farm       | 1    | minecraft:sheep            | minecraft:white_wool    | 1      | 15               |
-| animal_plains_farm       | 2    | minecraft:chicken          | minecraft:egg           | 1      | 10               |
-| animal_plains_farm       | 2    | minecraft:cow              | minecraft:leather       | 1      | 10               |
-| animal_plains_farm       | 2    | minecraft:sheep            | minecraft:white_wool    | 1      | 10               |
-| animal_plains_farm       | 3    | minecraft:chicken          | minecraft:egg           | 1      | 5                |
-| animal_plains_farm       | 3    | minecraft:cow              | minecraft:leather       | 1      | 5                |
-| animal_plains_farm       | 3    | minecraft:sheep            | minecraft:white_wool    | 1      | 5                |
-| bee_hive_farm            | 0    | minecraft:bee              | minecraft:honeycomb     | 1      | 20               |
-| bee_hive_farm            | 1    | minecraft:bee              | minecraft:honeycomb     | 1      | 15               |
-| bee_hive_farm            | 2    | minecraft:bee              | minecraft:honeycomb     | 1      | 10               |
-| bee_hive_farm            | 3    | minecraft:bee              | minecraft:honeycomb     | 1      | 5                |
-| desert_farm              | 0    | minecraft:husk             | minecraft:sand          | 1      | 20               |
-| desert_farm              | 0    | minecraft:rabbit           | minecraft:rabbit_hide   | 1      | 20               |
-| desert_farm              | 1    | minecraft:husk             | minecraft:sand          | 1      | 15               |
-| desert_farm              | 1    | minecraft:rabbit           | minecraft:rabbit_hide   | 1      | 15               |
-| desert_farm              | 2    | minecraft:husk             | minecraft:sand          | 1      | 10               |
-| desert_farm              | 2    | minecraft:rabbit           | minecraft:rabbit_hide   | 1      | 10               |
-| desert_farm              | 3    | minecraft:husk             | minecraft:sand          | 1      | 5                |
-| desert_farm              | 3    | minecraft:rabbit           | minecraft:rabbit_hide   | 1      | 5                |
-| end_farm                 | 0    | minecraft:enderman         | minecraft:ender_pearl   | 1      | 20               |
-| end_farm                 | 0    | minecraft:endermite        | minecraft:chorus_fruit  | 1      | 20               |
-| end_farm                 | 0    | minecraft:shulker          | minecraft:shulker_shell | 1      | 20               |
-| end_farm                 | 1    | minecraft:enderman         | minecraft:ender_pearl   | 1      | 15               |
-| end_farm                 | 1    | minecraft:endermite        | minecraft:chorus_fruit  | 1      | 15               |
-| end_farm                 | 1    | minecraft:shulker          | minecraft:shulker_shell | 1      | 15               |
-| end_farm                 | 2    | minecraft:enderman         | minecraft:ender_pearl   | 1      | 10               |
-| end_farm                 | 2    | minecraft:endermite        | minecraft:chorus_fruit  | 1      | 10               |
-| end_farm                 | 2    | minecraft:shulker          | minecraft:shulker_shell | 1      | 10               |
-| end_farm                 | 3    | minecraft:enderman         | minecraft:ender_pearl   | 1      | 5                |
-| end_farm                 | 3    | minecraft:endermite        | minecraft:chorus_fruit  | 1      | 5                |
-| end_farm                 | 3    | minecraft:shulker          | minecraft:shulker_shell | 1      | 5                |
-| iron_golem_farm          | 0    | minecraft:iron_golem       | minecraft:iron_ingot    | 1      | 20               |
-| iron_golem_farm          | 1    | minecraft:iron_golem       | minecraft:iron_ingot    | 1      | 15               |
-| iron_golem_farm          | 2    | minecraft:iron_golem       | minecraft:iron_ingot    | 1      | 10               |
-| iron_golem_farm          | 3    | minecraft:iron_golem       | minecraft:iron_ingot    | 1      | 5                |
-| jungle_farm              | 0    | minecraft:panda            | minecraft:bamboo        | 1      | 20               |
-| jungle_farm              | 0    | minecraft:parrot           | minecraft:feather       | 1      | 20               |
-| jungle_farm              | 1    | minecraft:panda            | minecraft:bamboo        | 1      | 15               |
-| jungle_farm              | 1    | minecraft:parrot           | minecraft:feather       | 1      | 15               |
-| jungle_farm              | 2    | minecraft:panda            | minecraft:bamboo        | 1      | 10               |
-| jungle_farm              | 2    | minecraft:parrot           | minecraft:feather       | 1      | 10               |
-| jungle_farm              | 3    | minecraft:panda            | minecraft:bamboo        | 1      | 5                |
-| jungle_farm              | 3    | minecraft:parrot           | minecraft:feather       | 1      | 5                |
-| monster_plains_cave_farm | 0    | minecraft:zombie           | minecraft:rotten_flesh  | 1      | 20               |
-| monster_plains_cave_farm | 1    | minecraft:zombie           | minecraft:rotten_flesh  | 1      | 15               |
-| monster_plains_cave_farm | 2    | minecraft:zombie           | minecraft:rotten_flesh  | 1      | 10               |
-| monster_plains_cave_farm | 3    | minecraft:zombie           | minecraft:rotten_flesh  | 1      | 5                |
-| nether_fortress_farm     | 0    | minecraft:blaze            | minecraft:blaze_rod     | 1      | 20               |
-| nether_fortress_farm     | 0    | minecraft:magma_cube       | minecraft:magma_cream   | 1      | 20               |
-| nether_fortress_farm     | 1    | minecraft:blaze            | minecraft:blaze_rod     | 1      | 15               |
-| nether_fortress_farm     | 1    | minecraft:magma_cube       | minecraft:magma_cream   | 1      | 15               |
-| nether_fortress_farm     | 2    | minecraft:blaze            | minecraft:blaze_rod     | 1      | 10               |
-| nether_fortress_farm     | 2    | minecraft:magma_cube       | minecraft:magma_cream   | 1      | 10               |
-| nether_fortress_farm     | 3    | minecraft:blaze            | minecraft:blaze_rod     | 1      | 5                |
-| nether_fortress_farm     | 3    | minecraft:magma_cube       | minecraft:magma_cream   | 1      | 5                |
-| nether_wastes_farm       | 0    | minecraft:ghast            | minecraft:gunpowder     | 1      | 20               |
-| nether_wastes_farm       | 0    | minecraft:hoglin           | minecraft:leather       | 1      | 20               |
-| nether_wastes_farm       | 0    | minecraft:piglin           | minecraft:gold_nugget   | 1      | 20               |
-| nether_wastes_farm       | 0    | minecraft:strider          | minecraft:string        | 1      | 20               |
-| nether_wastes_farm       | 0    | minecraft:zombified_piglin | minecraft:gold_nugget   | 1      | 20               |
-| nether_wastes_farm       | 1    | minecraft:ghast            | minecraft:gunpowder     | 1      | 15               |
-| nether_wastes_farm       | 1    | minecraft:hoglin           | minecraft:leather       | 1      | 15               |
-| nether_wastes_farm       | 1    | minecraft:piglin           | minecraft:gold_nugget   | 1      | 15               |
-| nether_wastes_farm       | 1    | minecraft:strider          | minecraft:string        | 1      | 15               |
-| nether_wastes_farm       | 1    | minecraft:zombified_piglin | minecraft:gold_nugget   | 1      | 15               |
-| nether_wastes_farm       | 2    | minecraft:ghast            | minecraft:gunpowder     | 1      | 10               |
-| nether_wastes_farm       | 2    | minecraft:hoglin           | minecraft:leather       | 1      | 10               |
-| nether_wastes_farm       | 2    | minecraft:piglin           | minecraft:gold_nugget   | 1      | 10               |
-| nether_wastes_farm       | 2    | minecraft:strider          | minecraft:string        | 1      | 10               |
-| nether_wastes_farm       | 2    | minecraft:zombified_piglin | minecraft:gold_nugget   | 1      | 10               |
-| nether_wastes_farm       | 3    | minecraft:ghast            | minecraft:gunpowder     | 1      | 5                |
-| nether_wastes_farm       | 3    | minecraft:hoglin           | minecraft:leather       | 1      | 5                |
-| nether_wastes_farm       | 3    | minecraft:piglin           | minecraft:gold_nugget   | 1      | 5                |
-| nether_wastes_farm       | 3    | minecraft:strider          | minecraft:string        | 1      | 5                |
-| nether_wastes_farm       | 3    | minecraft:zombified_piglin | minecraft:gold_nugget   | 1      | 5                |
-| ocean_farm               | 0    | minecraft:cod              | minecraft:cod           | 1      | 20               |
-| ocean_farm               | 0    | minecraft:squid            | minecraft:ink_sac       | 1      | 20               |
-| ocean_farm               | 1    | minecraft:cod              | minecraft:cod           | 1      | 15               |
-| ocean_farm               | 1    | minecraft:squid            | minecraft:ink_sac       | 1      | 15               |
-| ocean_farm               | 2    | minecraft:cod              | minecraft:cod           | 1      | 10               |
-| ocean_farm               | 2    | minecraft:squid            | minecraft:ink_sac       | 1      | 10               |
-| ocean_farm               | 3    | minecraft:cod              | minecraft:cod           | 1      | 5                |
-| ocean_farm               | 3    | minecraft:squid            | minecraft:ink_sac       | 1      | 5                |
-| swamp_farm               | 0    | minecraft:frog             | minecraft:slime_ball    | 1      | 20               |
-| swamp_farm               | 0    | minecraft:slime            | minecraft:slime_ball    | 1      | 20               |
-| swamp_farm               | 0    | minecraft:witch            | minecraft:redstone      | 1      | 20               |
-| swamp_farm               | 1    | minecraft:frog             | minecraft:slime_ball    | 1      | 15               |
-| swamp_farm               | 1    | minecraft:slime            | minecraft:slime_ball    | 1      | 15               |
-| swamp_farm               | 1    | minecraft:witch            | minecraft:redstone      | 1      | 15               |
-| swamp_farm               | 2    | minecraft:frog             | minecraft:slime_ball    | 1      | 10               |
-| swamp_farm               | 2    | minecraft:slime            | minecraft:slime_ball    | 1      | 10               |
-| swamp_farm               | 2    | minecraft:witch            | minecraft:redstone      | 1      | 10               |
-| swamp_farm               | 3    | minecraft:frog             | minecraft:slime_ball    | 1      | 5                |
-| swamp_farm               | 3    | minecraft:slime            | minecraft:slime_ball    | 1      | 5                |
-| swamp_farm               | 3    | minecraft:witch            | minecraft:redstone      | 1      | 5                |
+| Mob Farm                 | Mob                        | Bonus Drop                 |
+|--------------------------|----------------------------|----------------------------|
+| animal_plains_farm       | minecraft:chicken          | minecraft:egg              |
+| animal_plains_farm       | minecraft:cow              | minecraft:leather          |
+| animal_plains_farm       | minecraft:pig              | minecraft:porkchop         |
+| animal_plains_farm       | minecraft:sheep            | minecraft:white_wool       |
+| bee_hive_farm            | minecraft:bee              | minecraft:honeycomb        |
+| desert_farm              | minecraft:armadillo ¹      | minecraft:armadillo_scute  |
+| desert_farm              | minecraft:camel            | minecraft:cactus           |
+| desert_farm              | minecraft:husk             | minecraft:sand             |
+| desert_farm              | minecraft:rabbit           | minecraft:rabbit_hide      |
+| end_farm                 | minecraft:enderman         | minecraft:ender_pearl      |
+| end_farm                 | minecraft:endermite        | minecraft:chorus_fruit     |
+| end_farm                 | minecraft:shulker          | minecraft:shulker_shell    |
+| iron_golem_farm          | minecraft:iron_golem       | minecraft:iron_ingot       |
+| jungle_farm              | minecraft:ocelot           | minecraft:cocoa_beans      |
+| jungle_farm              | minecraft:panda            | minecraft:bamboo           |
+| jungle_farm              | minecraft:parrot           | minecraft:feather          |
+| monster_plains_cave_farm | minecraft:creeper          | minecraft:gunpowder        |
+| monster_plains_cave_farm | minecraft:skeleton         | minecraft:bone             |
+| monster_plains_cave_farm | minecraft:spider           | minecraft:string           |
+| monster_plains_cave_farm | minecraft:zombie           | minecraft:rotten_flesh     |
+| monster_plains_cave_farm | minecraft:zombie           | minecraft:iron_nugget ²    |
+| nether_fortress_farm     | minecraft:blaze            | minecraft:blaze_rod        |
+| nether_fortress_farm     | minecraft:magma_cube       | minecraft:magma_cream      |
+| nether_fortress_farm     | minecraft:wither_skeleton  | minecraft:coal             |
+| nether_wastes_farm       | minecraft:ghast            | minecraft:gunpowder        |
+| nether_wastes_farm       | minecraft:hoglin           | minecraft:leather          |
+| nether_wastes_farm       | minecraft:piglin           | minecraft:gold_nugget      |
+| nether_wastes_farm       | minecraft:strider          | minecraft:string           |
+| nether_wastes_farm       | minecraft:zombified_piglin | minecraft:gold_nugget      |
+| ocean_farm               | minecraft:cod              | minecraft:cod              |
+| ocean_farm               | minecraft:guardian         | minecraft:prismarine_shard |
+| ocean_farm               | minecraft:salmon           | minecraft:salmon           |
+| ocean_farm               | minecraft:squid            | minecraft:ink_sac          |
+| swamp_farm               | minecraft:frog             | minecraft:slime_ball       |
+| swamp_farm               | minecraft:slime            | minecraft:slime_ball       |
+| swamp_farm               | minecraft:witch            | minecraft:redstone         |
 
-</details>
+The chance depends on the tier level of the farm and means "one bonus drop every x processed mobs":
+
+| Tier | Chance (every x) | Zombie iron nugget ² |
+|------|------------------|----------------------|
+| 0    | 20               | 40                   |
+| 1    | 15               | 25                   |
+| 2    | 10               | 15                   |
+| 3    | 5                | 10                   |
+
+¹ On Minecraft 1.20.1 the Armadillo only exists with the "Vanilla Backport" mod installed.<br>
+² The iron nugget of the zombie is rolled separately from its rotten flesh, with its own chance.
 
 The bonus drops could be adjusted over the `mob_farm_bonus.cfg` configuration file to fit your
 specific needs.
