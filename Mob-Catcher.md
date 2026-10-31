@@ -5,8 +5,9 @@ size, and item durability. Each Mob Capture Item is tailored for different mob t
 strategies, making them essential tools in mob farming and management.
 
 Mob Capture recipes can be disabled via the configuration, allowing players to exclusively use Mob
-Capture Cards to collect mobs. This adds an extra layer of customization for server administrators
-and players who prefer a more streamlined or challenging gameplay experience.
+Capture Cards to collect mobs.
+This adds an extra layer of customization for server administrators and players who prefer a more
+streamlined or challenging gameplay experience.
 
 ## 📦 List of Mob Catcher Items
 
@@ -92,8 +93,9 @@ its large size allowance and low health requirement.
 ![Void Binding Chain](images/void_binding_chain.png)
 
 The **Void Binding Chain** is a legendary capture tool forged with void energy, designed to subdue
-the largest and most powerful creatures in existence. This item is tailored for end-game players who
-need to capture colossal mobs or bosses that surpass ordinary size limits.
+the largest and most powerful creatures in existence.
+This item is tailored for end-game players who need to capture colossal mobs or bosses that surpass
+ordinary size limits.
 
 <details>
   <summary>Crafting Recipe</summary>
@@ -116,8 +118,9 @@ need to capture colossal mobs or bosses that surpass ordinary size limits.
 ![Creative Mob Catcher](images/creative_mob_catcher.png)
 
 The **Creative Mob Catcher** is an unlimited-use capture item intended for creative mode or
-administrative purposes. It bypasses all capture requirements, allowing players to instantly capture
-any mob without restrictions.
+administrative purposes.
+It bypasses all capture requirements, allowing players to instantly capture any mob without
+restrictions.
 
 - **Item ID**: `creative_mob_catcher`
 - **Max Durability**: Unlimited
@@ -141,8 +144,9 @@ any mob without restrictions.
 ## 📜 Mob Catcher Configuration Settings
 
 The **Mob Catcher Configuration** file allows players and server administrators to customize various
-settings for each Mob Catcher. From enabling or disabling specific recipes to fine-tuning capture
-parameters, this file offers flexibility to suit different gameplay styles.
+settings for each Mob Catcher.
+From enabling or disabling specific recipes to fine-tuning capture parameters, this file offers
+flexibility to suit different gameplay styles.
 
 📁 **File Location:**  
 `config/easy_mob_farm/mob_catcher.cfg`
