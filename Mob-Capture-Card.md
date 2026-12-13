@@ -1,41 +1,109 @@
 # 📋 Mob Capture Card
 
-## 🧩 Overview
+A Mob Capture Card is a mob packed into a card. Put the card into a [Mob Farm](Mob-Farm), and the
+farm starts making that mob's drops. You don't need to catch the mob yourself.
 
-Mob Capture Cards are unique items dropped by mobs that allow players to **capture** and **store
-mobs** in a card format. These cards can be used in the Mob Farm or for other mob-related mechanics.
+![Some Mob Capture Cards in a chest](images/capture_cards_in_chest.png)
 
-![Mob Capture Cards](images/mob_capture_cards.png)
+## 🎁 How to Get Cards
 
-📝 Mob Capture Cards can be obtained by killing mobs and fishing.
+There are two ways to find a card:
 
-## 🎴 Card Properties
+- Kill a mob. It has a 10% chance to drop its own card. You have to kill it yourself;
+  mobs killed by something else drop no card.
+- Go fishing. When you catch a fish, there is a 15% chance to also get the card of that
+  fish.
 
-Each Mob Capture Card has unique properties that define its capabilities and usage.
+![A pufferfish and a Pufferfish Capture Card from fishing](images/fishing_capture_card.png)
 
-![Mob Capture Card](images/mob_capture_card.png)
+Server owners can change both chances, see [Configuration](#-configuration) below.
 
-Main properties include:
+> 💡 Want to pick a mob yourself? Use a [Mob Catcher](Mob-Catcher) instead.
 
-- **Name**: Unique identifier for each Mob Capture Card.
-- **Type**: The type of mob captured (e.g., Zombie, Skeleton, etc.).
-- **Rarity**: Defines how rare the card is (e.g., Common, Rare, Epic).
-- **Card ID**: A unique identifier for the card; cards with identical properties share the same Card
-  ID.
+## 🔍 Reading a Card
 
-Optional properties may include:
+Hover over a card to see what it holds: the mob, its rarity and, for some mobs, a color or a
+variant.
 
-- **Color**: Color variant of the captured mob.
-- **Variant**: Special variant of the mob (e.g., Husk, Stray, etc.).
+![Tooltip of a Blaze Capture Card](images/capture_card_tooltip.png)
+
+### 💎 Rarity
+
+Every card has a rarity: Common, Uncommon, Rare or Epic. Strong or hard-to-find
+mobs usually have a higher rarity. In normal farms a rare card works exactly like a common one. Only
+the [Lucky Drop Farm](Mob-Farm#-lucky-drop-farm) gives better treasure for rarer cards.
+
+### ✨ Foil Cards
+
+Sometimes (1%) a card drops as a shiny foil card. It works the same, it just looks nicer.
 
 ### 🧱 Stacking
 
-Mob Capture Cards **stack** as long as they describe the same mob. Individual mob data such as
-health, attributes, owner or a custom name is removed when the card is created, while properties
-that change the mob itself are kept: color, variant, baby state and a non-empty mob inventory.
+Cards of the same mob stack, just like other items. In the picture above, twelve chicken cards
+share one slot. A card keeps only what changes the mob itself: color, variant and baby state.
+Things like health or a name tag are not stored.
 
-Cards created with older versions are cleaned up once when they are held in an inventory, so they
-stack with newly created cards. Both behaviors can be adjusted in `mob_capture_card.cfg`:
+## 🛠️ Using a Card
+
+1. Hold the card.
+2. Right-click an empty Mob Farm.
+3. The card goes into the farm and the farm starts working.
+
+You can also open the farm and put the card into the mob slot next to the mob preview.
+
+![A cow card in a Mob Farm](images/themes/mob_farm_theme_technology.png)
+
+To get the card back, sneak and right-click the farm with an empty hand.
+
+## 📦 Card Binder
+
+Got lots of cards? A [Card Binder](Card-Binder) holds 250 of them in one slot.
+
+![Card Binder tooltip](images/card_binder_tooltip.png)
+
+## 🌟 Creative Mob Capture Card
+
+![Creative Mob Capture Card](images/creative_mob_capture_card.png)
+
+Only in creative mode or with commands. Right-click any mob with it, and the mob turns into a card.
+Mobs without their own card design get a default card.
+
+## 💡 Good to Know
+
+- If a farm holds a card it cannot use, its status says *"Invalid mob capture card, please remove
+  it!"*. Take the card out to fix it.
+- Cards made with older versions of the mod are updated once when they are in your inventory, so
+  they stack with new cards.
+
+## 🔧 Configuration
+
+The settings are in `config/easy_mob_farm/mob_capture_card.cfg`.
+
+```properties
+dropMobCaptureCardOnFishing=true
+dropMobCaptureCardOnKill=true
+mobCaptureCardFoilDropChance=0.01
+mobCaptureCardFishingDropAllowList=
+mobCaptureCardFishingDropDenyList=
+mobCaptureCardFishingDropChance=0.15
+mobCaptureCardKillDropAllowList=
+mobCaptureCardKillDropDenyList=
+mobCaptureCardKillDropChance=0.1
+requirePlayerKill=true
+```
+
+- `dropMobCaptureCardOnFishing`: Turns card drops from fishing on or off.
+- `dropMobCaptureCardOnKill`: Turns card drops from kills on or off.
+- `mobCaptureCardFoilDropChance`: Chance for a foil card (`0.01` = 1%).
+- `mobCaptureCardFishingDropAllowList`: Only these mobs give cards when fishing.
+- `mobCaptureCardFishingDropDenyList`: These mobs never give cards when fishing.
+- `mobCaptureCardFishingDropChance`: Chance for a card when fishing (`0.15` = 15%).
+- `mobCaptureCardKillDropAllowList`: Only these mobs drop cards when killed.
+- `mobCaptureCardKillDropDenyList`: These mobs never drop cards when killed.
+- `mobCaptureCardKillDropChance`: Chance for a card when killing a mob (`0.1` = 10%).
+- `requirePlayerKill`: If `true`, only mobs killed by a player drop cards.
+
+### 🧱 Stacking Settings
 
 ```properties
 # Clean up cards from older versions on load
@@ -45,124 +113,46 @@ upgradeExistingMobCaptureCards=true
 additionalCardTagsToRemove=SomeModTimer,SomeModRandomSeed
 ```
 
-> 💡 If cards of a modded mob still refuse to stack, the mod stores extra data on the entity. Add
-> the corresponding tag names to `additionalCardTagsToRemove`.
-
-## 📦 Loot and Drops
-
-Mob Capture Cards can be obtained through various methods, including:
-
-- **Drops from Mobs**: Cards have a chance to drop when mobs are defeated.
-- **Fishing**: Certain cards may be found as rare fishing rewards.
-
-## 🛠️ Usage
-
-Mob Capture Cards can be utilized in each Mob Farm setup:
-
-1. **Right-click** with a Mob Capture Card on an empty Mob Farm to place it.
-2. **Open the Mob Farm GUI** and insert the card in the designated Mob Capture slot.
-
-## 🌟 Creative Mob Capture Card
-
-![Creative Mob Capture Card](images/creative_mob_capture_card.png)
-
-The Creative Mob Capture Card allows players to capture any mob in the game. If no custom card
-design is provided, a default card design will be used.
-
-## 🔧 Configuration Files
-
-With configuration files, you can customize various aspects of the Mob Capture Cards to fit your
-gameplay.
-
-### 🗂️ Mob Capture Cards Configuration
-
-The `config/easy_mob_farm/mob_capture_card.cfg` file allows you to adjust how and when Mob Capture
-Cards are dropped by mobs.
-
-```toml
-dropMobCaptureCardOnFishing = true
-dropMobCaptureCardOnKill = true
-mobCaptureCardFoilDropChance = 0.01
-mobCaptureCardFishingDropAllowList =
-mobCaptureCardFishingDropDenyList =
-mobCaptureCardFishingDropChance = 0.15
-mobCaptureCardKillDropAllowList =
-mobCaptureCardKillDropDenyList =
-mobCaptureCardKillDropChance = 0.1
-requirePlayerKill = true
-```
-
-- `dropMobCaptureCardOnFishing`: Enables/disables card drops from fishing.
-- `dropMobCaptureCardOnKill`: Enables/disables card drops from mob kills.
-- `mobCaptureCardFoilDropChance`: Chance for a Foil Mob Capture Card to drop (e.g., `0.01` = 1%).
-- `mobCaptureCardFishingDropAllowList`: List of mobs that can drop cards when fishing.
-- `mobCaptureCardFishingDropDenyList`: List of mobs that cannot drop cards when fishing.
-- `mobCaptureCardFishingDropChance`: Chance for a Mob Capture Card to drop from fishing (`0.15` =
-  15%).
-- `mobCaptureCardKillDropAllowList`: List of mobs that can drop cards when killed.
-- `mobCaptureCardKillDropDenyList`: List of mobs that cannot drop cards when killed.
-- `mobCaptureCardKillDropChance`: Chance for a Mob Capture Card to drop from mob kills (`0.1` =
-  10%).
-- `requirePlayerKill`: If true, only mobs killed by players will drop Mob Capture Cards.
+> 💡 If cards of a modded mob still don't stack, that mod stores extra data on the mob. Add those
+> tag names to `additionalCardTagsToRemove`.
 
 ### 📝 Allow and Deny Lists
 
-If you want to control which mobs drop capture cards, you can use **Allow** and **Deny** lists 📝.
-These lists let you specifically include or exclude certain mobs. Here's how they work:
+- Allow list: Only the mobs on this list drop cards. All other mobs drop none.
+- Deny list: The mobs on this list never drop cards. All other mobs can.
 
-- 🟢 **Allow List**: Only the mobs in this list can drop capture cards.  
-  *Note*: If you use an allow list, all mobs not listed are denied by default.
-- 🚫 **Deny List**: Mobs in this list are explicitly denied from dropping capture cards, while all
-  others are allowed.
+There are separate lists for kills and for fishing.
 
-You can configure separate lists for **kill drops** and **fishing drops**. 🎣⚔️
+#### Example: Allow Only Some Mobs 🟢
 
-#### Example: Allow Only Specific Mobs 🟢
-
-Use this setup if you only want certain mobs to drop capture cards:
-
-```toml
+```properties
 # Allow zombies and skeletons for kill drops
-mobCaptureCardKillDropAllowList = minecraft:zombie, minecraft:skeleton
-mobCaptureCardKillDropDenyList =
+mobCaptureCardKillDropAllowList=minecraft:zombie,minecraft:skeleton
+mobCaptureCardKillDropDenyList=
 
 # Allow cod and salmon for fishing drops
-mobCaptureCardFishingDropAllowList = minecraft:cod, minecraft:salmon
-mobCaptureCardFishingDropDenyList =
+mobCaptureCardFishingDropAllowList=minecraft:cod,minecraft:salmon
+mobCaptureCardFishingDropDenyList=
 ```
 
-#### Example: Deny Specific Mobs 🚫
+#### Example: Block Some Mobs 🚫
 
-Use this setup if you want most mobs to drop cards but block certain ones:
-
-```toml
+```properties
 # Deny Ender Dragon and Wither from kill drops
-mobCaptureCardKillDropAllowList =
-mobCaptureCardKillDropDenyList = minecraft:ender_dragon, minecraft:wither
+mobCaptureCardKillDropAllowList=
+mobCaptureCardKillDropDenyList=minecraft:ender_dragon,minecraft:wither
 
 # Deny squid and turtle from fishing drops
-mobCaptureCardFishingDropAllowList =
-mobCaptureCardFishingDropDenyList = minecraft:squid, minecraft:turtle
+mobCaptureCardFishingDropAllowList=
+mobCaptureCardFishingDropDenyList=minecraft:squid,minecraft:turtle
 ```
 
 ## 🎨 Custom Mob Capture Cards
 
-Please refer to the [Custom Mob Capture Cards](Custom-Mob-Capture-Cards.md) page for detailed
-instructions on how to create custom Mob Capture Cards, including defining properties, creating
-custom models, and integrating them into your modpack or world save.
+Mod packs can add cards for any mob. See [Custom Mob Capture Cards](Custom-Mob-Capture-Cards).
 
-## 📦 Card Binder
+## 🔗 Related
 
-If you have a large collection of Mob Capture Cards, the **Card Binder** is the perfect tool to keep
-them organized. It provides **250 dedicated slots** for storing and managing your cards in a single
-portable item.
-
-*For full details, visit the [Card Binder Page](Card-Binder).*
-
-## 💡 Additional Tips
-
-- **Automatic Ejection**: Mob Farms will automatically eject invalid Mob Capture Cards. If a card
-  does not match the expected format or has become corrupted, it will be returned to the player
-  instead of blocking the farm.
-- **Foil Cards**: There is a configurable chance for mobs to drop special **Foil Mob Capture Cards**
-  with a shimmering effect, indicating a rare variant.
+- [Mob Catcher](Mob-Catcher) - catch a mob yourself.
+- [Card Binder](Card-Binder) - store your collection.
+- [Mob Farm](Mob-Farm) - where you use the cards.

@@ -1,18 +1,16 @@
-# 🃏 Custom Mob Cards
+# 🃏 Custom Mob Capture Cards
 
-Starting with **Easy Mob Farm version 10.x**, the way custom Mob Capture Cards are defined has *
-*completely changed**.
+For mod pack makers and server owners. You don't need this page to play.
 
-The old system, which used `.cfg` files in the `config/easy_mob_farm/` directory, is **no longer
-supported** as of **mod version 10.x**. Instead, the mod now uses **data packs** and **resource
-packs** to define custom cards.
+Easy Mob Farm already has cards for the vanilla mobs and many modded mobs. If a mob has no card
+yet, you can add one with a small data pack: one JSON file names the mob, and an optional resource
+pack gives the card its own picture. Without a picture, the card uses the default design of its
+rarity.
 
-This new system is more flexible, future-proof, and allows you to add support for any entity
-(including modded mobs), custom visuals, and more detailed settings.
+Since version 10.x, custom cards come from data packs and resource packs. The old `.cfg` files in
+`config/easy_mob_farm/` no longer work (see the end of this page).
 
-## 🧰 How to Create a Custom Mob Capture Card (Step-by-Step)
-
-Let’s walk through the full process to add your own custom Mob Capture Card.
+## 🧰 How to Create a Custom Mob Capture Card
 
 ### 📁 Step 1: Create a Data Pack
 
@@ -56,21 +54,21 @@ Example structure:
 
 ### 🧾 Field Breakdown
 
-Each custom Mob Capture Card uses a JSON file with several fields that define how the card and the
-corresponding mob behave, how it looks, and other specific settings.
-
 | Field                       | Required | Description                                                                                                                     |
 |-----------------------------|----------|---------------------------------------------------------------------------------------------------------------------------------|
-| `entity`                    | ✅ Yes   | The registry name of the mob (e.g. `minecraft:zombie`)                                                                          |
-| `model`                     | ✅ Yes   | Resource location for the custom model (points to a model JSON in the resource pack)                                            |
-| `rarity`                    | ✅ Yes   | Can be `common`, `uncommon`, `rare`, or `epic`                                                                                  |
-| `scale`                     | ❌ No    | Optional scale for mob rendering on the card (default is `1.0`)                                                                 |
-| `requires_killed_by_player` | ❌ No    | Adds a note that the drop requires the mob to be killed by a player                                                             |
-| `requires_animation_tick`   | ❌ No    | Enables animation ticks, which requires more resources and should only be used for models that don't render correctly otherwise |
+| `entity`                    | Yes      | The registry name of the mob (e.g. `minecraft:zombie`)                                                                          |
+| `model`                     | No       | Resource location for the custom model (points to a model JSON in the resource pack). Without it, the default card of the rarity is used |
+| `rarity`                    | No       | Can be `common`, `uncommon`, `rare`, or `epic` (default is `common`)                                                            |
+| `scale`                     | No       | Optional scale for mob rendering on the card (default is `1.0`)                                                                 |
+| `requires_killed_by_player` | No       | Adds a note that the drop requires the mob to be killed by a player                                                             |
+| `requires_animation_tick`   | No       | Enables animation ticks, which requires more resources and should only be used for models that don't render correctly otherwise |
+| `supports_knife_enhancement`| No       | Shows the Knife Enhancement hint for this mob in the farm screen and in JEI (default is `false`)                                |
+| `variants`                  | No       | A separate `model` per variant name, e.g. `"variants": {"warm": {"model": "…"}}` (see `frog.json` in the mod)                  |
+| `colors`                    | No       | A separate `model` per color name, e.g. `"colors": {"black": {"model": "…"}}` (see `sheep.json` in the mod)                    |
 
 ### 🎨 Step 2: Create a Resource Pack
 
-To make your card visually unique, define a model and texture in a resource pack.
+To give your card its own picture, add a model and a texture in a resource pack.
 
 Structure example:
 
@@ -101,7 +99,7 @@ Structure example:
 }
 ```
 
-> 🖼️ **Note**: The corresponding image should be a 16x16 PNG (`zombie_card.png`) and placed in the
+> 💡 The image should be a 16x16 PNG (`zombie_card.png`) and placed in the
 > correct texture path.
 
 ## 🧪 Example: Fire Dragon Card (Modded Mob)
@@ -148,35 +146,22 @@ assets/iceandfire/textures/item/easy_mob_farm/mob_capture_card/fire_dragon.png
 
 ## 💡 Tips & Best Practices
 
-* ✅ Keep registry names and file names **lowercase**.
-* ✅ Use **clear file names** like `zombie_forest.json` or `skeleton_snow_variant.json` to avoid
+- Keep registry names and file names lowercase.
+- Use clear file names like `zombie_forest.json` or `skeleton_snow_variant.json` to avoid
   confusion.
-* ✅ You can **override existing mob cards** by using the same `entity` ID in a higher-priority data
+- You can override existing mob cards by using the same `entity` ID in a higher-priority data
   pack.
-* ✅ Use **namespaces** to avoid conflicts with other packs or mods.
-* 🔁 Combine with mods like **Swampy Swamps** or **Ice and Fire** for biome- or type-specific cards.
-* 🧪 You can reload your data pack in-game with `/reload`.
+- Use namespaces to avoid conflicts with other packs or mods.
+- Combine with mods like Swampier Swamps or Ice and Fire for biome- or type-specific cards.
+- You can reload your data pack in-game with `/reload`.
 
 ## ⚠️ Legacy Config Support Removed
 
-> ⚠️ **Important:** The old configuration-based system is no longer supported as of **Easy Mob Farm
-version 10.x**.
+The old configuration-based system is no longer supported since Easy Mob Farm version 10.x.
 
 Deprecated config files include:
 
-* `mob_capture_card_rarity.cfg`
-* `mob_capture_card_models.cfg`
+- `mob_capture_card_rarity.cfg`
+- `mob_capture_card_models.cfg`
 
-Please migrate all custom Mob Capture Cards to the new **data pack + resource pack** system.
-
-## 🧩 Summary
-
-To add a custom card:
-
-1. Create a data pack and define a `mob_capture_card/<name>.json` file.
-2. Define a matching model file and texture in a resource pack.
-3. Set fields like `rarity`, `scale`, and custom logic as needed.
-4. Reload and enjoy your personalized Mob Capture Cards!
-
-You can share custom Mob Capture Card models with other players via resource packs or similar
-methods.
+Move all custom Mob Capture Cards to data packs and resource packs.

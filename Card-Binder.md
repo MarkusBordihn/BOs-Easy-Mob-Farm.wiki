@@ -1,49 +1,100 @@
 # 📦 Card Binder
 
-The Card Binder is a portable storage item that allows players to **organize and store up to 250 Mob
-Capture Cards** in a single, convenient inventory. It is ideal for players who collect many
-different cards and want to keep them sorted without using up valuable chest space.
+A Card Binder is a book for your [Mob Capture Cards](Mob-Capture-Card). One binder holds up to
+250 cards, so your whole collection fits into a single inventory slot.
 
-![Card Binder](images/card_binder.png)
+![Card Binder](images/card_binder_item.png)
+![Nether Card Binder](images/nether_card_binder_item.png)
+![End Card Binder](images/end_card_binder_item.png)
 
-## 📝 Overview
+Inside, the Nether and End binders look like this:
 
-- **Storage Capacity**: 250 slots for Mob Capture Cards.
-- **Portable**: Carry all your cards with you as a single inventory item.
-- **Non-Stackable**: Each Card Binder is a unique item (stack size: 1).
-- **Tooltip Info**: Shows the number of stored cards (e.g., "12 / 250 cards").
+![Inside the Nether Card Binder](images/card_binder_screen_nether.png)
 
-## 🛠️ Usage
+![Inside the End Card Binder](images/card_binder_screen_end.png)
 
-![Card Binder Screen](images/card_binder_screen.png)
+## 📚 Three Binders
 
-1. **Craft or obtain** a Card Binder.
-2. **Right-click** with the Card Binder in hand to open the Card Binder GUI.
-3. **Insert Mob Capture Cards** into the available slots.
-4. **Close the GUI** – all cards are automatically saved inside the Card Binder item.
+There are three Card Binders. They all work the same way and all hold 250 cards. Only the look is
+different: each one has its own cover and its own book design inside.
 
-The Card Binder only accepts **Mob Capture Cards**. Other items cannot be placed inside.
+| Binder                 | Cover                    | Book design |
+|------------------------|--------------------------|-------------|
+| Card Binder            | Green, with a creeper    | Overworld   |
+| Nether Card Binder     | Red, with a ghast        | Nether      |
+| End Card Binder        | Purple, with an enderman | End         |
 
-## 🏗️ How to Use Give Commands
+Pick the one you like best.
 
-To obtain a Card Binder directly in-game, you can use the `/give` command:
+## 🛠️ Crafting
+
+All three use the same pattern: six leather, one book in the middle and two extra items above and
+below the book. The two extra items decide which binder you get.
+
+| Binder                 | Extra items    |
+|------------------------|----------------|
+| Card Binder            | 2 string       |
+| Nether Card Binder     | 2 blaze powder |
+| End Card Binder        | 2 ender pearls |
+
+![Card Binder recipe](images/recipes/card_binder/card_binder.png)
+![Nether Card Binder recipe](images/recipes/card_binder/nether_card_binder.png)
+![End Card Binder recipe](images/recipes/card_binder/end_card_binder.png)
+
+Every crafted binder gets a random name, such as "Trail Log", "Ember Album" or "Void Album".
+There are eight names for each binder.
+
+## 🃏 Using the Binder
+
+1. Hold the binder and right-click to open it.
+2. Shift-click cards in your inventory to put them in. Each card gets its own pocket, even if
+   you shift-click a whole stack.
+3. Use the < and > buttons to turn the pages. Each page shows 25 cards, so there are 10 pages.
+4. Hover over a card to see it on the right page: its name, a small moving model of the mob,
+   its rarity and its type.
+5. Close the binder. The cards stay inside.
+
+![Card Binder with a hovered card](images/card_binder_screen_overworld.png)
+
+The binder only takes Mob Capture Cards. Other items, including filled Mob Catchers, stay out.
+
+### 🔎 Search
+
+Type into the search field at the top of the right page. Cards that do not match fade out. If the
+current page has no match, the binder jumps to a page that has one. Below the page number you see how many cards
+match. The search looks at the card name, the mob type, the variant and the color.
+
+![Searching for "piglin" in a Nether Card Binder: 3 cards found](images/card_binder_search.png)
+
+### 🏷️ Tooltip
+
+Hover over the binder in your inventory to see how many cards it holds and how many of each
+[rarity](Mob-Capture-Card#-rarity).
+
+![Card Binder tooltip with rarities](images/card_binder_tooltip.png)
+
+## 🏗️ Commands
 
 ```
 /give @p easy_mob_farm:card_binder
+/give @p easy_mob_farm:nether_card_binder
+/give @p easy_mob_farm:end_card_binder
 ```
 
-## 💡 Tips
+A binder from `/give` or the creative menu has no random name. Add one with the
+`CardBinderTitle` tag, a number from 0 to 7:
 
-- Use the Card Binder to quickly swap between different mob cards for your Mob Farms.
-- The Card Binder is perfect for modpack creators and server administrators who need to manage large
-  collections of custom and standard mob cards.
-- Cards stored in the Card Binder retain all their properties, including mob type, rarity, and
-  special variants.
-- The tooltip on the Card Binder always shows how many cards are currently stored, making it easy to
-  keep track of your collection at a glance.
+```
+/give @p easy_mob_farm:end_card_binder{CardBinderTitle:2}
+```
+
+## 💡 Good to Know
+
+- Getting any of the three binders unlocks the Card Collector [advancement](Advancements).
+- Cards keep everything when you store them: mob, rarity, variant and color.
+- A binder does not stack. Each binder is one item.
 
 ## 🔗 Related
 
-- [Mob Capture Card](Mob-Capture-Card) – Learn about the cards you can store in the binder.
-- [Custom Mob Capture Cards](Custom-Mob-Capture-Cards) – Create custom cards for the binder.
-- [Mob Farm](Mob-Farm) – Use your organized cards in Mob Farms.
+- [Mob Capture Card](Mob-Capture-Card) - what the cards are and how to get them.
+- [Mob Farm](Mob-Farm) - where you use the cards.

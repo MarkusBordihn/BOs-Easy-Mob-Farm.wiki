@@ -1,7 +1,8 @@
 # 🏆 Advancements
 
 Easy Mob Farm adds its own advancement tab called **Mob Farm Mastery**. It guides you from your
-first crafting table to a fully upgraded farm setup and shows what is possible with the mod.
+first crafting table to a fully upgraded farm setup and shows what is possible with the mod. Open
+it with the advancements key (`L` by default).
 
 ## 🌳 Advancement Tree
 
@@ -35,7 +36,7 @@ Mob Farm Mastery (root)
 | **Farming Empire**          | Challenge | Place every Mob Farm type at least once              |
 | **Catch of the Day**        | Task      | Obtain your first Mob Catcher                        |
 | **Gotcha!**                 | Task      | Obtain a Mob Capture Card with a captured mob        |
-| **Card Collector**          | Task      | Obtain a [Card Binder](Card-Binder)                  |
+| **Card Collector**          | Task      | Obtain any of the three [Card Binders](Card-Binder)  |
 
 > 💡 **Farming Empire** is the challenge advancement of the mod: it requires each of the twelve farm
 > types, including the [End Farm and Nether Wastes Farm](Mob-Farm#-mob-farm-types).

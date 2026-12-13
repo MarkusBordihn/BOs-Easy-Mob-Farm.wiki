@@ -1,109 +1,47 @@
-# 📖 Easy Mob Farm Mod Wiki
+# 📖 Easy Mob Farm Wiki
 
 ![Easy Mob Farm Logo][logo]
 
-Welcome to the **Easy Mob Farm Mod Wiki**! Here, you'll find comprehensive information on all
-aspects of the mod, from setting up your Mob Farm to using Mob Capture Items. Dive into each section
-to learn about unique features, configurations, and how to maximize your mob farming experience in
-Minecraft.
+Easy Mob Farm lets you farm mobs without building a big farm. You put a mob into a small block, and
+the block gives you the mob's drops, over and over again.
 
-## 📋 [Mob Capture Card](Mob-Capture-Card)
+![A Mob Farm with a cow inside](images/mob_farm_with_cow.png)
 
-Mob Capture Cards are unique items that allow players to **capture** and **store mobs** in a card
-format. These cards can be used in Mob Farms or other mob-related systems for a variety of purposes.
+## 🚀 Quick Start
 
-- **Overview**: Learn how Mob Capture Cards function and how to obtain them through drops and
-  fishing.
-- **Card Properties**: Discover the unique properties of each card, including mob type, rarity, and
-  special variants.
-- **Usage**: Instructions for using Mob Capture Cards within Mob Farms.
-- **Configuration**: Customize drop rates and card rarities with configuration files.
-- **Custom Cards**: Create custom cards with unique designs to suit your playstyle or mod pack.
+1. **Get a mob.** Catch one with a [Mob Catcher](Mob-Catcher), or find a
+   [Mob Capture Card](Mob-Capture-Card) by killing mobs or by fishing.
+2. **Craft a [Mob Farm](Mob-Farm).** First craft a Mob Farm Template, then turn it into a farm.
+3. **Put the mob in.** Right-click the farm with the catcher or the card.
+4. **Collect the drops.** Open the farm, or let a hopper or a storage mod take the items out.
 
-*For more details, visit the [Mob Capture Card Page](Mob-Capture-Card).*
+That's it. Everything else on this wiki is optional.
 
-## 📦 [Card Binder](Card-Binder)
+## 📚 Pages
 
-The Card Binder is a portable storage item that lets players **organize and store up to 250 Mob
-Capture Cards** in a single inventory item.
+| Page                                                              | What you find there                                             |
+|-------------------------------------------------------------------|-----------------------------------------------------------------|
+| [Mob Capture Card](Mob-Capture-Card)                              | What a card is, how you get one (also by fishing), rarities     |
+| [Mob Catcher](Mob-Catcher)                                        | How to catch a mob with a net, cage, crystal or chain           |
+| [Card Binder](Card-Binder)                                        | A book that holds 250 cards, in three designs                   |
+| [Mob Farm](Mob-Farm)                                              | Farm types, tiers, upgrades, bonus drops and screen themes      |
+| [Automation](Automation)                                          | Example setups with Create, AE2, Refined Storage and more       |
+| [Mob Farm Processing](Mob-Farm-Processing)                        | How the farm makes items, the buffer and the settings           |
+| [Advancements](Advancements)                                      | The advancement tab of the mod                                  |
+| [Mod Support & Mod Pack Support](Mod-Support-and-Mod-Pack-Support) | JEI, Jade and other mods that work with Easy Mob Farm           |
+| [Custom Mob Capture Cards](Custom-Mob-Capture-Cards)              | For mod packs: cards for any mob, with a data pack              |
+| [Custom Loot Tables](Custom-Loot-Tables)                          | For mod packs: change what a mob drops in the farm              |
 
-- **Large Storage**: 250 dedicated slots for Mob Capture Cards.
-- **Portable**: Carry your entire card collection with you.
-- **Organized**: Keep your cards sorted and ready to use in any Mob Farm.
+## ❓ Common Questions
 
-*For more details, visit the [Card Binder Page](Card-Binder).*
+**Does every farm work with every mob?**
+Yes. The farm type only decides which mobs get [bonus drops](Mob-Farm#-bonus-drops).
 
-## 🏭 [Mob Farm](Mob-Farm)
+**Do I need a catcher if I have a card?**
+No. A card already holds a mob. Put it straight into the farm.
 
-The Mob Farm is a versatile and powerful tool for automating loot collection from animals and mobs
-in Minecraft. This section covers everything you need to know about setting up and upgrading your
-Mob Farm for efficient use.
-
-- **Key Features**: A list of the main features, such as automatic loot collection, upgradability,
-  and server-friendly performance.
-- **Tier Levels**: Details on each tier of the Mob Farm, from basic to high efficiency.
-- **Setup**: Step-by-step instructions to place and use your Mob Farm effectively.
-- **Upgrades**: A guide to various upgrades, including enhancements for loot, speed, and special
-  filters.
-- **Screen Themes**: Seven different looks for the farm screen, switchable directly in the GUI.
-- **Automation**: Tips on using redstone and hoppers for full automation of your Mob Farm setup.
-
-*For more information, check out the [Mob Farm Page](Mob-Farm).*
-
-## ⚙️ [Mob Farm Processing](Mob-Farm-Processing)
-
-A detailed guide on how the Mob Farm processes captured mobs and generates loot, including the item
-buffer system, processing cycles, and configuration options.
-
-- **Processing Cycle**: Understand the multi-stage loot generation pipeline.
-- **Item Buffer System**: Learn how the buffer prevents item loss when output slots are full.
-- **Configuration**: Fine-tune processing speed, buffer size, and overflow behavior.
-- **Troubleshooting**: Solutions for common issues like full output slots or voided items.
-
-*For more information, check out the [Mob Farm Processing Page](Mob-Farm-Processing).*
-
-## 🕸️ [Mob Capture Items](Mob-Catcher)
-
-Mob Capture Items offer players different ways to capture mobs based on health, size, and
-durability. Each item is crafted for specific uses, from capturing small passive mobs to large
-boss-like entities.
-
-- **Enduring Capture Net**: A durable net for capturing smaller mobs, suitable for early gameplay.
-- **Ironbound Containment Cage**: A strong containment item, perfect for capturing larger mobs with
-  specific health requirements.
-- **Mystic Binding Crystal**: An end-game capture item for very large or unique mobs.
-- **Void Binding Chain**: A legendary capture tool for the largest and most powerful creatures.
-- **Creative Mob Catcher**: An unlimited-use tool for creative and administrative tasks, bypassing
-  all capture requirements.
-
-*Visit the [Mob Capture Items Page](Mob-Catcher) to explore each item's properties and usage.*
-
-## 🧩 [Mod Support & Mod Pack Support](Mod-Support-and-Mod-Pack-Support)
-
-Easy Mob Farm is designed with compatibility and extensibility in mind. Learn how to add support for
-modded mobs, custom drops, and advanced integrations using datapacks and resource packs.
-
-- **Custom Mob Capture Cards**: Define cards for any mob, including modded entities.
-- **Custom Loot Tables**: Four loot table modes for full control over mob drops.
-- **JEI Integration**: A dedicated "Mob Farm" category with the loot drops of every capture card.
-- **Special Mod Support**: Built-in integrations for Farmer's Delight, Ice and Fire, Swampier
-  Swamps, and more.
-
-*Visit the [Mod Support Page](Mod-Support-and-Mod-Pack-Support) for details.*
-
-## 🏆 [Advancements](Advancements)
-
-The mod comes with its own advancement tab that guides you from your first template to a fully
-upgraded farm setup.
-
-- **Advancement Tree**: See how the twelve advancements build on each other.
-- **Requirements**: Learn what exactly triggers each advancement.
-- **Mod Packs**: Notes on overwriting or disabling the advancements with a data pack.
-
-*Visit the [Advancements Page](Advancements) for details.*
-
-This Wiki serves as your go-to resource for mastering the Easy Mob Farm Mod. Each section is packed
-with valuable details, configuration tips, and practical insights to help you make the most out of
-your mob farming adventures in Minecraft!
+**Can I change how the farm screen looks?**
+Yes. There are seven [themes](Mob-Farm#-screen-themes). Click the small block icon in the farm
+screen to switch.
 
 [logo]: images/logo_header.png

@@ -1,7 +1,12 @@
 # ⚙️ Mob Farm Processing System
 
-This guide explains how the Mob Farm processes captured mobs and generates loot, including the
-advanced item buffer system that prevents item loss.
+For server owners and mod pack makers. You don't need this page to play.
+
+A farm fills a progress bar. When the bar is full, the farm makes one round of drops and puts them
+into its output slots. Upgrades and higher tiers fill the bar faster. When the output slots are
+full, the farm stops and waits with the status *"Full, free up space!"* until you or your
+[automation](Automation) take items out. If one round makes more items than still fit, the extra
+items wait in a hidden buffer. The rest of this page explains the details.
 
 ## 📋 Table of Contents
 
@@ -15,9 +20,7 @@ advanced item buffer system that prevents item loss.
 
 ## Processing Overview
 
-The Mob Farm uses a multi-stage processing system to convert captured mobs into valuable loot. The
-system is designed to be efficient, lag-free, and scalable for both single-player and multiplayer
-environments.
+The Mob Farm turns a captured mob into loot in several steps.
 
 ### Key Components
 
@@ -364,7 +367,7 @@ maxBonusDropMultiplier=100
    ```properties
    dropItemsToWorldWhenBufferFull=true
    ```
-   ⚠️ May cause lag with many farms
+   May cause lag with many farms.
 
 2. **Increase Buffer Size:**
    ```properties
@@ -394,12 +397,12 @@ maxBonusDropMultiplier=100
 1. **Upgrade Farm Tier:**
 
 - Higher tiers = faster processing
-- Tier 3 is ~40% faster than Tier 0
+- Tier 3 is about 30% faster than Tier 0
 
 2. **Add Speed Enhancements:**
 
 - Each enhancement adds +6 ticks/second
-- Up to 6 enhancement slots available
+- Up to 4 enhancement slots available
 
 3. **Adjust Config:**
    ```properties
@@ -439,8 +442,8 @@ maxBonusDropMultiplier=100
 
 4. **Verify Mob Type:**
 
-- Farm type must match mob type
-- Example: Bees only work in Bee Hive Farm
+- Bonus drops only come in the matching farm type
+- Example: bonus honeycomb from bees only comes in the Bee Hive Farm
 
 ### Problem: Buffer Not Working
 

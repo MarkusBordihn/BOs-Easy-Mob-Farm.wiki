@@ -1,47 +1,28 @@
 # 🏭 Mob Farm
 
-The Mob Farm is a powerful tool designed to efficiently extract loot from animals and mobs in
-Minecraft. This mod provides a variety of unique capture items and also supports capture items from
-other mods, making it versatile for all types of mob farming!
+A Mob Farm is a small block with a mob inside. Every few minutes it makes the drops of that mob and
+keeps them for you. No mob walks around, nothing needs to be killed by hand.
 
 ![Mob Farm](images/mob_farm.png)
 
-## 📝 Key Features
-
-- **⚡ Server-Friendly Performance**: Optimized for smooth gameplay on both client and server.
-- **🤖 Automated Loot Collection**: Gathers mob drops automatically—no extra effort needed!
-- **🔄 Support for Multiple Mob Catchers**: Use different Mob Catcher items with ease, including
-  items from other mods.
-- **⚙️ Fully Upgradable**: Enhance farm efficiency, increase output slots, and boost processing
-  speed with various upgrades.
-- **🔢 Tier-Based System**: Each tier unlocks new functionality and boosts output rates.
-
 ## 📊 Tier Levels
 
-Mob Farms come in several tiers, each increasing in power and efficiency. The higher the tier, the
-faster and more productive your farm becomes!
+There are four tiers, 0 to 3. Higher tiers work faster and roll bonus drops more often.
 
 ![Mob Farm Tiers](images/mob_farm_tiers.png)
-
-- **Tier 0**: Basic farm with standard processing speed.
-- **Tier 1**: Improved processing and better drop rates.
-- **Tier 2**: Faster processing and even more output.
-- **Tier 3**: Maximum processing speed and loot output, making it the ultimate choice for efficient
-  farming!
 
 <details>
   <summary>Tier Progression Configuration</summary>
 
-By default, players can craft any tier directly. To enforce a logical upgrade path (Tier 0 → Tier
-1 → Tier 2 → Tier 3), enable the following setting in
-`config/easy_mob_farm/mob_farm.cfg`:
+By default you can craft any tier directly. To make players go through every tier in order (Tier 0,
+then 1, 2 and 3), set this in `config/easy_mob_farm/mob_farm.cfg`:
 
 ```properties
 enforceLogicalTierProgression=true
 ```
 
-Additionally, existing Mob Farm blocks can be **upgraded in-place** to a higher tier using upgrade
-recipes, without needing to break and rebuild the farm. This feature can be toggled with:
+You can also upgrade a placed Mob Farm to the next tier with an upgrade recipe, so you don't have to
+build a new one. This setting turns the upgrade recipes on or off:
 
 ```properties
 enableMobFarmUpgradeRecipes=true
@@ -55,9 +36,10 @@ The upgrade recipe surrounds the farm with the material of the next tier and kee
 
 ## 🛠️ Crafting Mob Farms
 
-To craft a Mob Farm, you first need to create a **Mob Farm Template** at the desired tier level.
-Once you have the template, you can craft different types of Mob Farms tailored to specific biomes,
-mobs, and functions.
+Crafting takes two steps:
+
+1. Craft a **Mob Farm Template** of the tier you want.
+2. Craft the template into the Mob Farm type you want (see [Mob Farm Types](#-mob-farm-types)).
 
 **Tier 0 Mob Farm Template**<br>
 ![Tier 0 Mob Farm Template Recipe](images/recipes/mob_farm_template/mob_farm_template_tier0.png)
@@ -77,33 +59,19 @@ Every Mob Farm works with every captured mob. The farm type only decides which m
 [Bonus Drops](#-bonus-drops) on top of their normal loot. The tooltip of a Mob Farm item lists the
 mobs with bonus drops for its tier.
 
-- **🐄 Animal Plains Farm**
-  *Plains farm with bonus drops for livestock.* Cows, sheep, chickens, pigs.
-- **🍯 Bee Hive Farm**
-  *Bee hive farm with bonus honeycomb from bees.* Bees.
-- **🏜️ Desert Farm**
-  *Desert farm with bonus drops for desert mobs.* Husks, rabbits, camels, armadillos.
-- **🌌 End Farm**
-  *End farm with bonus drops for End mobs.* Endermen, shulkers, endermites.
-- **⛏️ Iron Golem Farm**
-  *Village farm with bonus iron from iron golems.* Iron golems.
-- **🌴 Jungle Farm**
-  *Jungle farm with bonus drops for jungle mobs.* Parrots, pandas, ocelots.
-- **🍀 Lucky Drop Farm**
-  *Farm designed for lucky drops, perfect for rare item mobs.*
-- **👹 Monster Plains Cave Farm**
-  *Cave farm with bonus drops for common monsters.* Zombies, skeletons, spiders, creepers.
-- **🔥 Nether Fortress Farm**
-  *Nether fortress farm with bonus drops for fortress mobs.* Blazes, magma cubes, wither skeletons.
-- **🌋 Nether Wastes Farm**
-  *Nether wastes farm with bonus drops for Nether mobs.* Piglins, zombified piglins, hoglins,
-  striders, ghasts.
-- **🌊 Ocean Farm**
-  *Ocean farm with bonus drops for water mobs.* Cod, salmon, squid, guardians.
-- **🌾 Swamp Farm**
-  *Swamp farm with bonus drops for swamp mobs.* Frogs, slimes, witches.
-- **✨ Creative Mob Farm**
-  *A maximum-tier farm available in creative mode, perfect for testing and administrative use.*
+- **Animal Plains Farm**: cows, sheep, chickens, pigs.
+- **Bee Hive Farm**: bees, with bonus honeycomb.
+- **Desert Farm**: husks, rabbits, camels, armadillos.
+- **End Farm**: endermen, shulkers, endermites.
+- **Iron Golem Farm**: iron golems, with bonus iron.
+- **Jungle Farm**: parrots, pandas, ocelots.
+- **Lucky Drop Farm**: adds chest treasure, see [Lucky Drop Farm](#-lucky-drop-farm).
+- **Monster Plains Cave Farm**: zombies, skeletons, spiders, creepers.
+- **Nether Fortress Farm**: blazes, magma cubes, wither skeletons.
+- **Nether Wastes Farm**: piglins, zombified piglins, hoglins, striders, ghasts.
+- **Ocean Farm**: cod, salmon, squid, guardians.
+- **Swamp Farm**: frogs, slimes, witches.
+- **Creative Mob Farm**: maximum tier, only in creative mode. Meant for testing.
 
 <details>
   <summary>Show Crafting Recipes</summary>
@@ -145,48 +113,53 @@ mobs with bonus drops for its tier.
 ![Swamp Farm Recipe](images/recipes/mob_farm/swamp_farm.png)
 </details>
 
-Putting a mob into the farm type that matches it adds bonus drops and helps you gather resources
-faster!
-
 ## 🛠️ Setting Up the Mob Farm
 
-![Mob Farm Screen](images/mob_farm_screen.png)
+1. Place the Mob Farm anywhere.
+2. Right-click the farm while holding a full [Mob Catcher](Mob-Catcher) or a
+   [Mob Capture Card](Mob-Capture-Card). The mob moves into the farm, and you can see it inside the
+   block.
 
-1. **Place the Mob Farm** anywhere in your world.
-2. **Insert a Mob Capture Card or Mob Capture Item** by right-clicking the Mob Farm or opening the
-   GUI.
-3. **Add Upgrades** to boost the farm’s performance.
-4. **Add Filters** to control which items are collected.
-5. **Collect Drops** from the output slots as mobs are processed!
+![A Mob Farm with a cow inside](images/mob_farm_with_cow.png)
 
-> Note: There are no restrictions for which mob could be used in which mob farm.
-> However, there are bonus drops for using the correct mob in the correct mob farm, and the tooltip
-> of each Mob Farm item lists these mobs.
-> See the [Bonus Drops](#-bonus-drops) section for more information.
->
-> 💡 **Dimension and biome**: A Mob Farm works in every dimension and biome, and the dimension the
-> mob was caught in does not change its drops. Only the farm type, the tier level and the
-> enhancements do. If a data pack uses biome-dependent loot conditions, the biome at the position of
-> the farm is used.
+3. Right-click the farm with an empty hand to open it. The catcher or card sits in the mob slot
+   next to the moving preview of the mob. The drops land in the output slots below.
 
-**Optional**: Upgrade the output slots to expand your storage capacity!
+![The farm screen with the caught cow](images/mob_farm_screen_with_net.png)
 
-> 💡 **Slot hints**: Empty mob, enhancement, filter and upgrade slots show faded example items that
-> rotate every few seconds, so you can see at a glance what belongs into each slot. Hovering a slot
-> also explains what it is used for.
+4. Optional: put upgrades and filters into the farm. You can also right-click the farm with an
+   upgrade in your hand.
 
-![Mob Farm Slot Hints](images/mob_farm_slot_hints.png)
+To take the mob out again, sneak and right-click the farm with an empty hand.
 
-### 📊 Loot Drop Overview & Enhancement Recommendations
+> 💡 **Dimension and biome**: A Mob Farm works in every dimension and biome. Where you caught the
+> mob doesn't change its drops; only the farm type, the tier and the upgrades do. If a data pack uses
+> biome-based loot, the biome where the farm stands counts.
 
-The Mob Farm screen displays a **loot drop overview** based on the captured mob, showing all
-possible drops and their approximate chances. It also provides **enhancement recommendations**
-tailored to the specific mob, helping you choose the best upgrades for maximum efficiency. Hover the
-bag icon on the left side of the screen to open it:
+### 🏷️ Slot Hints
+
+Empty slots show faded example items, so you can see what goes where. Hover over a slot to read
+what it is for.
+
+![Empty farm slots with faded example items](images/mob_farm_empty_slot_hints.png)
+
+![Tooltip of an enhancement slot](images/mob_farm_slot_hint_tooltip.png)
+
+### 🔎 Jade
+
+With [Jade](Mod-Support-and-Mod-Pack-Support#-jade) installed, just look at a farm to see its mob,
+its status, the time until the next drop and its redstone mode.
+
+![Jade info for a Mob Farm](images/jade_mob_farm.png)
+
+### 📊 Loot Drop Overview
+
+Hover over the bag icon on the left side of the farm screen. It shows what the mob can drop,
+roughly how often, and which upgrades would help this mob.
 
 ![Loot Drop Info](images/mob_farm_loot_drop_info.png)
 
-With **JEI** installed, the same overview is available as a **Mob Farm** category: look up a Mob
+With JEI installed, the same overview is available as a **Mob Farm** category: look up a Mob
 Capture Card or a Mob Farm block to see the drops, the bonus drops and the hints for that mob.
 
 > 💡 The loot drop overview is a sample of the loot table, not a full listing. For exact drop
@@ -195,50 +168,52 @@ Capture Card or a Mob Farm block to see the drops, the bonus drops and the hints
 
 ### 🎨 Screen Themes
 
-The Mob Farm screen comes with seven themes. Click the block icon in the bottom right corner of the
-screen to cycle through them:
+You can change how the farm screen looks. There are seven themes:
 
-![Mob Farm Theme Button](images/mob_farm_theme_button.png)
+![All seven Mob Farm screen themes](images/mob_farm_themes_overview.png)
 
-![Mob Farm Screen Themes](images/mob_farm_screen_themes.png)
+To switch, click the block icon in the bottom right corner of the farm screen. Each click shows the
+next theme, and the icon changes with the theme.
 
-| Theme          | ID           | Look                                               |
-|----------------|--------------|----------------------------------------------------|
-| **Technology** | `technology` | Default theme with a dark metal panel and displays |
-| **Original**   | `technical`  | The machine look of the previous versions          |
-| **Classic**    | `classic`    | Plain vanilla-style screen with labeled slots      |
-| **Rustic**     | `rustic`     | Wood and vines, fits medieval builds               |
-| **Dark**       | `dark`       | Dark deepslate look with a vertical progress bar   |
-| **Steampunk**  | `steampunk`  | Brass and copper with a mechanical gauge           |
-| **Create**     | `create`     | Andesite-style screen for Create builds            |
+![The theme button and its tooltip](images/mob_farm_theme_button_tooltip.png)
+
+| Theme      | ID           | Look                                               |
+|------------|--------------|----------------------------------------------------|
+| Technology | `technology` | Default theme with a dark metal panel and displays |
+| Original   | `technical`  | The machine look of the previous versions          |
+| Classic    | `classic`    | Plain vanilla-style screen with labeled slots      |
+| Rustic     | `rustic`     | Wood and vines, fits medieval builds               |
+| Dark       | `dark`       | Dark deepslate look with a vertical progress bar   |
+| Steampunk  | `steampunk`  | Brass and copper with a mechanical gauge           |
+| Create     | `create`     | Andesite-style screen for Create builds            |
 
 <details>
   <summary>Show Themes in Full Size</summary>
 
 **Technology**<br>
-![Technology Theme](images/themes/technology.png)
+![Technology Theme](images/themes/mob_farm_theme_technology.png)
 
 **Original**<br>
-![Original Theme](images/themes/technical.png)
+![Original Theme](images/themes/mob_farm_theme_original.png)
 
 **Classic**<br>
-![Classic Theme](images/themes/classic.png)
+![Classic Theme](images/themes/mob_farm_theme_classic.png)
 
 **Rustic**<br>
-![Rustic Theme](images/themes/rustic.png)
+![Rustic Theme](images/themes/mob_farm_theme_rustic.png)
 
 **Dark**<br>
-![Dark Theme](images/themes/dark.png)
+![Dark Theme](images/themes/mob_farm_theme_dark.png)
 
 **Steampunk**<br>
-![Steampunk Theme](images/themes/steampunk.png)
+![Steampunk Theme](images/themes/mob_farm_theme_steampunk.png)
 
 **Create**<br>
-![Create Theme](images/themes/create.png)
+![Create Theme](images/themes/mob_farm_theme_create.png)
 </details>
 
-The theme is a client-side setting and applies to every Mob Farm you open. It is stored in the
-`client.cfg` configuration file and can also be changed there:
+The theme is your own setting: it only changes your screen, and it applies to every farm you open.
+It is saved in `client.cfg`, where you can also set it by hand:
 
 ```properties
 mobFarmScreenTheme=technology
@@ -246,18 +221,19 @@ mobFarmScreenTheme=technology
 
 ## 🚀 Upgrades
 
-Enhance your Mob Farm with various upgrades to customize your loot collection experience.
+Upgrades go into the slots of the farm screen, or you right-click the farm with them. There are
+three kinds: enhancements change what and how fast the farm makes, slot upgrades give more output
+slots, and filters throw away drops you don't want.
 
 ### 🛠️ General Enhancements
 
-Upgrade your Mob Farm to maximize loot quality, speed, and efficiency.
+These make the farm faster or give more and better loot. You can use several of them together.
 
 ![Enhancements](images/enhancements.png)
 
-- **💰 Loot Enhancement**: Increases the quantity of drops from mobs (additional loot roll).
-- **🍀 Luck Enhancement**: Improves the quality and rarity of drops (increase loot luck).
-- **⏩ Speed Enhancement**: Boosts the processing speed by 6 ticks/sec, allowing the farm to work
-  faster.
+- **Loot Enhancement**: one extra loot roll, so you get more drops.
+- **Luck Enhancement**: adds loot luck, so rarer drops come more often.
+- **Speed Enhancement**: adds 6 ticks per second to the farm's progress, so it works faster.
 
 <details>
   <summary>Show Crafting Recipes</summary>
@@ -272,21 +248,18 @@ Upgrade your Mob Farm to maximize loot quality, speed, and efficiency.
 ![Speed Enhancement Recipe](images/recipes/upgrade/speed_enhancement.png)
 </details>
 
-*Note:* General enhancements stack, so combining them amplifies their effects!
-
 ### ⚔️ Specialized Enhancements
 
-These specialized upgrades bring unique benefits for specific use cases. They don’t stack, but
-they’re perfect for targeted loot collection.
+These give extra drops for certain mobs. Each one only counts once per farm.
 
-- **🧪 Experience Enhancement**: Adds experience bottle drops (only for mobs with >= 3 XP).
-- **🐔 Egg Collector Enhancement**: Collects eggs from chickens.
-- **🐑 Sheep Enhancement**: Shears sheep for wool drops.
-- **🗡️ Sword Enhancement**: Enables mob drops as if killed by a player, giving player-based loot!
-- **🔪 Knife Enhancement**: Provides additional butchering drops from animals and fish (raw meat,
-  fish, etc.), compatible with Farmer's Delight mod!
-- **🥛 Milk Extractor Enhancement**: Collects milk from cows into milk bottles.
-- **⚡ Creative Speed Enhancement**: Maximizes processing speed instantly (creative mode only).
+- **Experience Enhancement**: adds experience bottles, only for mobs that give at least 3 XP.
+- **Egg Collector Enhancement**: collects eggs from chickens.
+- **Sheep Enhancement**: shears sheep for wool.
+- **Sword Enhancement**: the farm counts as a player kill, so drops that need one can drop.
+- **Knife Enhancement**: extra butchering drops from animals and fish, like raw meat. Works with
+  Farmer's Delight.
+- **Milk Extractor Enhancement**: collects milk from cows into milk bottles.
+- **Creative Speed Enhancement**: maximum speed, only in creative mode.
 
 <details>
   <summary>Show Crafting Recipes</summary>
@@ -295,29 +268,28 @@ they’re perfect for targeted loot collection.
 ![Experience Enhancement Recipe](images/recipes/upgrade/experience_enhancement.png)
 
 **🐔 Egg Collector Enhancement**<br>
-![Egg Collector Enchantment Recipe](images/recipes/upgrade/egg_collector.png)
+![Egg Collector Enhancement Recipe](images/recipes/upgrade/egg_collector.png)
 
 **🐑 Sheep Enhancement**<br>
-![Sheep Enchantment Recipe](images/recipes/upgrade/sheep_enhancement.png)
+![Sheep Enhancement Recipe](images/recipes/upgrade/sheep_enhancement.png)
 
 **🗡️ Sword Enhancement**<br>
-![Sword Enchantment Recipe](images/recipes/upgrade/sword_enhancement.png)
+![Sword Enhancement Recipe](images/recipes/upgrade/sword_enhancement.png)
 
-**🗡️ Knife Enhancement**<br>
-![Knife Enchantment Recipe](images/recipes/upgrade/knife_enhancement.png)
+**🔪 Knife Enhancement**<br>
+![Knife Enhancement Recipe](images/recipes/upgrade/knife_enhancement.png)
 
 **🥛 Milk Extractor Enhancement**<br>
-![Milk Extractor Enchantment Recipe](images/recipes/upgrade/milk_extractor.png)
+![Milk Extractor Enhancement Recipe](images/recipes/upgrade/milk_extractor.png)
 </details>
 
 ### 🐝 Bee Enhancements
 
-These upgrades are specifically designed for bee farming, enhancing the farm’s capabilities for
-bee-related drops.
+These only work with bees.
 
-- **🐝 Honey Extractor Enhancement**:  Extracts honey bottles from processed bees.
-- **🍯 Honey Harvester Frame Enhancement**: Collects honeycombs from processed bees.
-- **🌼 Pollen Trap Enhancement**: Collects pollen to generate flowers or dyes.
+- **Honey Extractor Enhancement**: gives honey bottles.
+- **Honey Harvester Frame Enhancement**: gives honeycombs.
+- **Pollen Trap Enhancement**: gives flowers or dyes from the pollen.
 
 <details>
   <summary>Show Crafting Recipes</summary>
@@ -334,43 +306,29 @@ bee-related drops.
 
 ### 🐸 Frog Catalysts Enhancement
 
-**Frog Catalysts** are special drops that can be used in the Mob Farm to produce **Frog Lights**.
+A frog in a Mob Farm has a 2.5% chance to drop a **Frog Catalyst** of its type:
 
-When a **frog is processed inside a Mob Farm**, it has a **2.5% chance** to drop a **Frog Catalyst
-**, depending on its type:
+- Temperate Frog → Temperate Frog Catalyst
+- Warm Frog → Warm Frog Catalyst
+- Cold Frog → Cold Frog Catalyst
 
-* **Temperate Frog** → Temperate Frog Catalyst
-* **Warm Frog** → Warm Frog Catalyst
-* **Cold Frog** → Cold Frog Catalyst
+Put the catalyst into a Mob Farm with a Magma Cube inside, and the farm makes one or more
+**Frog Lights**. Which ones depends on the frog type of the catalyst. No extra setup is needed.
 
-Once you’ve obtained a Frog Catalyst, you can combine it with a **Magma Cube** in any Mob Farm. This
-triggers a special processing interaction that results in one or more **Frog Lights**, depending on
-the frog type and catalyst used.
-
-> ✅ This feature works in all vanilla-compatible Mob Farms and does **not** require additional setup
-> or configuration.
-
-> 🧩 Mods like [Swampier Swamps](https://www.curseforge.com/minecraft/mc-mods/swampier-swamps) may
-> add **new frog types** that drop their own **custom Frog Catalysts** and unlock **new Frog Light
-colors**, fully supported through Easy Mob Farm's mod integration system.
+> 💡 Mods like [Swampier Swamps](https://www.curseforge.com/minecraft/mc-mods/swampier-swamps) add
+> new frog types. They drop their own Frog Catalysts and give new Frog Light colors.
 
 #### ▶️ Watch It in Action
 
 [![Frog Light Showcase](https://img.youtube.com/vi/69DWXMEBIWA/0.jpg)](https://youtu.be/69DWXMEBIWA)
 
-This video demonstrates the entire Frog Catalyst system, including:
-
-* How to catch and farm frogs
-* How Frog Catalysts are dropped
-* How to process them with Magma Cubes
-* What kinds of Frog Lights are created
-* How modded frogs expand this system
+The video shows the whole thing, from catching frogs to the finished Frog Lights, including modded
+frogs.
 
 ### ⚙️ Enhancement Configuration
 
-Each enhancement can be individually **enabled or disabled** and its power can be fine-tuned through
-the `config/easy_mob_farm/mob_farm.cfg` configuration file. Disabling an enhancement hides its
-crafting recipe and prevents it from being used.
+You can turn each enhancement on or off in `config/easy_mob_farm/mob_farm.cfg`, and change how
+strong some of them are. A disabled enhancement has no crafting recipe and can't be used.
 
 **Enable/Disable Settings:**
 
@@ -401,12 +359,12 @@ crafting recipe and prevents it from being used.
 
 ### 📦 Output Slot Upgrades
 
-The Mob Farm comes with multiple output slots for loot storage, which can be expanded as needed.
+A farm starts with 6 output slots. Slot upgrades add more, up to 27.
 
 ![Output Slots Upgrades](images/output_slot_upgrades.png)
 
-- **Small Slot Upgrade**: Adds 3 extra output slots for more loot.
-- **Big Slot Upgrade**: Adds 7 extra output slots for even greater capacity.
+- **Small Slot Upgrade**: adds 3 output slots.
+- **Big Slot Upgrade**: adds 7 output slots.
 
 <details>
   <summary>Show Crafting Recipes</summary>
@@ -420,13 +378,13 @@ The Mob Farm comes with multiple output slots for loot storage, which can be exp
 
 ### 🔍 Filter Upgrades
 
-Control which items the Mob Farm collects using the built-in filter system. Select general filters
-to block out specific categories or add specific items for fine-tuned filtering.
+Filters stop the farm from keeping drops you don't want. A filter item blocks a whole group of
+drops. You can also put any other item into a filter slot to block just that item.
 
 ![Filter Upgrades](images/filter_upgrades.png)
 
-- **🚫 No Flower Filter**: Blocks all flower drops.
-- **🚫 No Meat Filter**: Blocks all meat drops.
+- **No Flower Filter**: blocks all flower drops.
+- **No Meat Filter**: blocks all meat drops.
 
 <details>
   <summary>Show Crafting Recipes</summary>
@@ -438,15 +396,9 @@ to block out specific categories or add specific items for fine-tuned filtering.
 ![No Meat Filter Recipe](images/recipes/upgrade/no_meat_filter.png)
 </details>
 
-*Tip:* Add any specific item you want in the filter slots to customize exactly what gets filtered
-out!
-
 ## 🎁 Bonus Drops
 
-The Mob Farm offers a chance to receive bonus drops when processing mobs in the correct mob farm.
-These drops are in addition to the standard loot, providing extra rewards for your farming efforts!
-
-By default, the following bonus drops are available. Each bonus drop yields one item.
+A bonus drop is one extra item on top of the normal loot. These are the default bonus drops:
 
 | Mob Farm                 | Mob                        | Bonus Drop                 |
 |--------------------------|----------------------------|----------------------------|
@@ -499,8 +451,7 @@ The chance depends on the tier level of the farm and means "one bonus drop every
 ¹ On Minecraft 1.20.1 the Armadillo only exists with the "Vanilla Backport" mod installed.<br>
 ² The iron nugget of the zombie is rolled separately from its rotten flesh, with its own chance.
 
-The bonus drops could be adjusted over the `mob_farm_bonus.cfg` configuration file to fit your
-specific needs.
+You can change the bonus drops in `mob_farm_bonus.cfg`.
 
 > 💡 **Wool color**: The wool bonus drop of the Animal Plains Farm is configured as
 > `minecraft:white_wool`, but the farm drops the wool in the color of the captured sheep.
@@ -511,62 +462,52 @@ specific needs.
 
 ![Lucky Drop Farm](images/lucky_drop_farm.png)
 
-The Lucky Drop Farm is a one-of-a-kind Mob Farm that specializes in generating rare and valuable
-drops. However, it comes with a twist: There’s a 5% chance the mob might break free!
+The Lucky Drop Farm often adds chest treasure, like from a dungeon chest, to the normal drops. A
+rarer [card](Mob-Capture-Card#-rarity) gives better treasure. But be careful: each time there is a
+small chance (5%) that the mob breaks free. It then appears on top of the farm, and the
+catcher or card is gone.
 
-The rarity of the drops is influenced by both the mob’s rarity and the farm’s tier, making it an
-excellent choice for adventurous players looking to maximize their rewards.
-
-⚠️ Warning: The Lucky Drop Farm is a high-risk, high-reward setup. Careful planning and management
-are essential to make the most of its powerful potential while avoiding surprises! 🎲
+⚠️ Don't put a dangerous mob in here unless you are ready to fight it.
 
 <details>
     <summary>Configuration</summary>
 
-The Lucky Drop Farm can be customized to suit your playstyle and preferences. Adjust the settings in
-the `mob_farm.cfg` configuration file under `luckyDropFarmLuckPercentage` to fine-tune the farm’s
-behavior.
-
-A value of `100` means the farm will always succeed, while lower values like `95` introduce a 5%
-chance of failure.
+Set `luckyDropFarmLuckPercentage` in `mob_farm.cfg`. With `100` the mob never breaks free. The
+default `95` gives the 5% chance above.
 </details>
 
 ## 🔄 Automation
 
-The Mob Farm can be seamlessly automated with hoppers and other redstone components. Connect output
-slots to a hopper system to automatically transfer loot to your storage—hands-free collection for
-the ultimate farming setup!
+A hopper, a pipe or a storage mod can empty the farm for you. The [Automation](Automation) page
+shows working setups with Create, Applied Energistics 2, Refined Storage, Pipez, Sophisticated
+Storage and Storage Drawers.
+
+![A farm emptied by Storage Drawers](images/automation/storage_drawers.png)
 
 ### 🔴 Redstone Control
 
-The Mob Farm supports **redstone signal control** with three modes. Click the redstone icon on the
-left side of the farm screen to switch between them:
+You can turn a farm on and off with redstone. There are three modes. Click the redstone icon on the
+left side of the farm screen to switch:
 
 ![Redstone Mode](images/mob_farm_redstone_mode.png)
 
-- **🔦 Disabled by signal** (redstone torch icon, default): the farm stops processing while it
-  receives a redstone high signal from any side.
-- **🕹️ Enabled by signal** (lever icon): the farm only processes while it receives a redstone high
-  signal.
-- **🚫 Signal ignored** (barrier icon): the farm always processes, regardless of any redstone signal.
+- **Disabled by signal** (redstone torch icon, default): the farm stops while it gets a redstone
+  signal from any side.
+- **Enabled by signal** (lever icon): the farm only works while it gets a redstone signal.
+- **Signal ignored** (barrier icon): the farm always works, with or without a signal.
 
-The selected mode is stored per farm and stays after a world reload.
-
-This allows you to build smart automation systems that pause farms when storage is full or toggle
-farms on demand using levers, buttons, or redstone circuits.
+Each farm keeps its own mode, also after a world reload. You can use this to pause farms when your
+storage is full, or to switch them with a lever or button.
 
 ### 📤 Item Extraction
 
-Items can be extracted from the Mob Farm using **hoppers** or compatible **pipe systems** from other
-mods. Extraction works from the **bottom and sides** of the farm block.
-
-> 💡 **Tip**: For high-throughput setups, use fast transport systems like LaserIO, XNet, or
-> Integrated Dynamics to keep up with higher-tier farm output rates.
+Hoppers and pipes can take items out of the bottom and the sides of the farm. The top gives out
+nothing. For big setups, see the [tips on the Automation page](Automation#-tips).
 
 ### 👤 Owner-Based Processing
 
-Optionally, farms can be configured to **only process when the owner is online**. This can be useful
-for servers that want to prevent offline resource accumulation.
+A server can make farms work only while their owner is online, so nothing piles up while the owner
+is away. It is off by default:
 
 ```properties
 progressingRequiresOwnerToBeOnline=false
@@ -574,13 +515,9 @@ progressingRequiresOwnerToBeOnline=false
 
 ## 🏗️ How to Use Give Commands
 
-To obtain a Mob Farm with a specific tier level directly in-game, you can use the `/give` command.
-This command allows you to summon a customized Mob Farm item with the exact tier level and model you
-want.
+You can get a Mob Farm of a certain tier with the `/give` command.
 
 ### Command Syntax
-
-Use the following command format to get a Mob Farm with a particular tier and design:
 
 ```
 1.18.1 - 1.20.1:
@@ -593,13 +530,13 @@ Use the following command format to get a Mob Farm with a particular tier and de
 /give @p easy_mob_farm:<Mob_Farm_Name>[easy_mob_farm:mob_farm_data={tierLevel:<Tier_Level>}]
 ```
 
-- **`<Mob_Farm_Name>`**: The type of Mob Farm you want, such as `jungle_farm`, `desert_farm`, etc.
-- **`<Tier_Level>`**: The tier level of the Mob Farm, ranging from basic to advanced tiers.
-- **`<Model_Data>`**: Custom model data for visual differentiation between tiers.
+- `<Mob_Farm_Name>`: the farm type, such as `jungle_farm` or `desert_farm`.
+- `<Tier_Level>`: the tier, 0 to 3.
+- `<Model_Data>`: the model of the farm item, use the same number as the tier.
 
 ### Example Command
 
-To summon a Jungle-themed Mob Farm at Tier 1, use:
+A Tier 1 Jungle Farm:
 
 ```
 1.18.1 - 1.20.1:
@@ -612,5 +549,4 @@ To summon a Jungle-themed Mob Farm at Tier 1, use:
 /give @p easy_mob_farm:jungle_farm[easy_mob_farm:mob_farm_data={tierLevel:"tier_1"}]
 ```
 
-This command grants the player a Jungle Mob Farm with a basic Tier 1 design. Adjust the `TierLevel`
-and `CustomModelData` values to get higher-tier versions or different model appearances.
+Change `TierLevel` and `CustomModelData` to get another tier.
